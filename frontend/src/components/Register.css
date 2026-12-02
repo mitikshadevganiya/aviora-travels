@@ -1,0 +1,1105 @@
+/* navbar */
+.nav-bar{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 4%;   
+    width: 100%;
+    z-index: 100;
+    font-family: 'poppins',sans-serif;
+}
+.light-theme .nav-bar{
+    background: #ffffff;
+    box-shadow: 0 10px 10px rgba(0,0,0,.1);
+}
+.dark-theme .nav-bar{
+    background: #0b1f3a;
+    box-shadow: 0 2px 10px rgba(255,255,255,.1);
+}
+.light-theme .nav-bar a{
+    color:#111;
+}
+.dark-theme .nav-bar a{
+    color:white;
+}
+.nav-bar a:hover{
+    color:#2563eb;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+.logo h2{
+    color:black;
+    font-size: 35px;
+}
+.logo span{
+    color:#335fd0;
+    font-family: 'Great Vibes',cursive;
+    font-size: 42px;
+}
+.nav-bar ul{
+    display: flex;
+    list-style: none;
+    gap:18px;  /* 30px */
+}
+.nav-bar ul li a{
+    text-decoration: none;
+    color:black;
+    font-size: 19px;
+    transition: 1s;
+}
+.nav-bar ul li a:hover{
+    color:rgb(36, 82, 166);
+}
+.buttons{
+   display: flex;
+   align-items: center;
+   gap:30px;
+}
+.login{
+    background:#0b1f3a;
+    color:white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px;
+    cursor: pointer;
+    margin-right: 20px;
+    font-size: 18px;
+    transition: all .3s ease;
+}
+.login:hover{
+    background:#2d8cff;
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(45,140,255,.3);
+}
+
+.login-icon{
+    font-size: 25px;
+    display: block;
+}
+.light-theme{
+    background: #ffffff;
+    color:#111;
+    min-height: 100vh;
+    transition: 4s;
+}
+.dark-theme{
+    background: #081b29;
+    color:white;
+    min-height: 100vh;
+    transition: 4s;
+}
+.theme-btn{
+    width:48px;
+    height:48px;
+    border:2px solid #d9d9d9;
+    border-radius:50%;
+    background:white;
+    cursor:pointer;
+    font-size:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s;
+    margin-right: 30px;
+}
+.dark-theme .logo h2{
+    color:white;
+}
+
+.dark-theme .theme-btn{
+    background:#1b2d4d;
+    color:white;
+    border:2px solid #3b82f6;
+    font-size: 30px;
+}
+
+.theme-btn:hover{
+    transform:scale(1.1);
+}
+
+.light-theme .login{
+    background:#0b1f3a;
+    color:white;
+}
+
+.dark-theme .login{
+    background:white;
+    color:#0b1f3a;
+}
+.dark-theme .login:hover{
+    background:#2d8cff;
+    color:white;
+}
+
+.wishlist {
+    width: 50px;
+    height: 50px;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    color: #071d3a;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.wishlist:hover {
+    color: #ff3b6b;
+
+    border-color: #ff3b6b;
+
+    transform: scale(1.08);
+}
+
+
+/* register page */
+
+.register-page {
+    width: 100%;
+    min-height: 100vh;
+    display: block;
+    background: #eef7fb;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+.register-main {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+
+
+/* video-section */
+
+.register-video-section {
+    width: 50%;
+    height: auto;
+    border-radius: 40px;
+    min-height: 100vh;
+    position: relative;
+    flex-shrink: 0;
+    overflow: hidden;
+    align-self: stretch;
+}
+
+
+.register-video {
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    z-index:0;
+}
+
+/* VIDEO GRADIENT */
+
+.register-video-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 40, 75, 0.90) 0%,
+            rgba(0, 80, 120, 0.65) 50%,
+            rgba(0, 130, 180, 0.25) 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(0, 35, 65, 0.35) 0%,
+            rgba(0, 35, 65, 0.05) 50%,
+            rgba(0, 35, 65, 0.35) 100%
+        );
+}
+
+
+
+/* video content */
+.video-content {
+    position: absolute;
+    width:80%;
+    z-index: 2;
+    left: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+
+.video-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.video-logo svg {
+    font-size: 50px;
+}
+
+.video-content h1 {
+    font-size: 65px;
+    line-height: 1.15;
+    margin: 0 0 20px;
+    font-weight: 700;
+}
+
+
+.video-content p {
+    max-width: 480px;
+    font-size: 25px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.88);
+    margin: 0;
+}
+
+
+/* register section */
+
+.register-section {
+    width: 50%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+
+/* register card */
+
+.register-card {
+    width: 100%;
+    margin-top: 130px;
+    max-width: 660px;
+    padding: 35px 45px;
+    background: rgba(255,255,255,0.96);
+    border-radius: 22px;
+    box-shadow:
+        0 15px 45px rgba(20,80,110,0.16);
+    box-sizing: border-box;
+}
+
+
+/* logo */
+.register-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    color: #078bc4;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+
+.register-logo svg {
+    font-size: 25px;
+}
+
+/* heading */
+
+.register-card h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #173c55;
+    margin: 5px 0;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: #71828d;
+    font-size: 18px;
+    margin-bottom:22px;
+}
+
+
+/* name row */
+.name-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+
+.name-row .field {
+    width: 50%;
+}
+
+
+/* lable */
+
+.register-card form label {
+    color: #29485b;
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 14px;
+    margin-bottom: 7px;
+}
+
+
+/* input box */
+
+.register-input-box {
+    width: 100%;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    border: 1px solid #cbdde6;
+    border-radius: 9px;
+    background: #ffffff;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+
+.register-input-box:focus-within {
+    border-color: #079bd4;
+    box-shadow:
+        0 0 0 3px rgba(7,155,212,0.10);
+}
+
+
+/* icon */
+
+.register-icon {
+    color: #078fc7;
+    font-size: 17px;
+    margin-left: 13px;
+    flex-shrink: 0;
+}
+
+
+/* input */
+
+.register-input-box input,
+.register-input-box select {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 0 11px;
+    font-size: 15px;
+    color: #304a5b;
+    box-sizing: border-box;
+}
+
+
+.register-input-box input::placeholder {
+    color: #9aaab3;
+    font-size: 17px;
+}
+
+
+/* select */
+
+.register-input-box select {
+    cursor: pointer;
+
+    color: #607582;
+}
+
+
+.register-input-box select option {
+    color: #304a5b;
+}
+
+
+/* password-eye */
+
+.password-eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 13px;
+    color: #63808f;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+
+.password-eye:hover {
+    color: #078fc7;
+}
+
+
+/* terms */
+
+.terms-box {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 14px;
+}
+
+
+.register-card form .terms-box label {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #657984;
+    cursor: pointer;
+}
+
+
+.terms-box input {
+    width: 14px;
+    height: 14px;
+    accent-color: #078fc7;
+    cursor: pointer;
+}
+
+
+/* register button */
+
+.register-btn {
+    width: 100%;
+    height: 52px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 9px;
+    background:
+        linear-gradient(
+            135deg,
+            #087db7,
+            #12a6dc
+        );
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow:
+        0 7px 18px rgba(8,125,183,0.22);
+}
+
+
+.register-btn:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 10px 22px rgba(8,125,183,0.30);
+}
+
+
+/* login text */
+
+.login-text {
+    text-align: center;
+    color: #71818b;
+    font-size: 17px;
+    margin: 15px 0 0;
+}
+
+
+.login-text a {
+    color: #078bc4;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* tablet */
+
+@media (max-width: 900px) {
+
+    .register-video-section {
+        width: 42%;
+    }
+
+    .register-section {
+        width: 60%;
+        padding: 25px;
+    }
+
+    .register-card {
+        padding: 40px;
+    }
+
+    .video-content h1 {
+        font-size: 38px;
+    }
+
+    .video-content p {
+        font-size: 14px;
+    }
+}
+
+
+/* mobile */
+
+@media (max-width: 700px) {
+
+    .register-page {
+        flex-direction: column;
+    }
+
+
+    .register-video-section {
+        width: 100%;
+        height: 280px;
+        min-height: 280px;
+    }
+
+    .register-section {
+        width: 100%;
+        min-height: auto;
+        padding: 25px 15px;
+        align-items: flex-start;
+    }
+
+    .video-content {
+        left: 8%;
+        right: 8%;
+    }
+
+    .video-content h1 {
+        font-size: 34px;
+    }
+
+
+    .video-content p {
+        font-size: 13px;
+    }
+
+    .video-logo {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+
+    .register-card {
+        max-width: 520px;
+        padding: 25px 20px;
+    }
+
+}
+
+
+/* small mobile */
+
+@media (max-width: 450px) {
+
+    .register-video-section {
+        height: 240px;
+        min-height: 240px;
+    }
+
+
+    .video-content h1 {
+        font-size: 29px;
+    }
+
+
+    .video-content p {
+        display: none;
+    }
+
+
+    .name-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+
+    .name-row .field {
+        width: 100%;
+    }
+
+    .register-card {
+        border-radius: 16px;
+        padding: 23px 17px;
+    }
+
+}
+
+/* dark mode */
+
+.dark-theme .register-main {
+    background: #0f172a;
+}
+
+
+/* register section */
+
+.dark-theme .register-section {
+    background: #0f172a;
+}
+
+
+/* register card */
+.dark-theme .register-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.45);
+}
+
+
+/* register logo */
+
+.dark-theme .register-logo {
+    color: #12a6dc;
+}
+
+
+/* heading */
+
+.dark-theme .register-card h2 {
+    color: #f8fafc;
+}
+
+
+/* subtitle */
+
+.dark-theme .register-subtitle {
+    color: #94a3b8;
+}
+
+
+/* labels */
+
+.dark-theme .register-card form label {
+    color: #dbe7ef;
+}
+
+
+/* input box */
+
+.dark-theme .register-input-box {
+    background: #172235;
+    border-color: #3b5065;
+}
+
+
+/* input focus */
+
+.dark-theme .register-input-box:focus-within {
+    border-color: #12a6dc;
+    box-shadow:
+        0 0 0 3px rgba(18, 166, 220, 0.15);
+}
+
+
+/* input text*/
+
+.dark-theme .register-input-box input,
+.dark-theme .register-input-box select {
+    color: #ffffff;
+    background: transparent;
+}
+
+
+/* placeholder */
+
+.dark-theme .register-input-box input::placeholder {
+    color: #8192a3;
+}
+
+
+/* select */
+
+.dark-theme .register-input-box select {
+    color: #cbd5e1;
+}
+
+.dark-theme .register-input-box select option {
+    background: #1e293b;
+
+    color: #ffffff;
+}
+
+
+/* input icon */
+
+.dark-theme .register-icon {
+    color: #12a6dc;
+}
+
+
+/* password eye */
+
+.dark-theme .password-eye {
+    color: #94a3b8;
+}
+
+.dark-theme .password-eye:hover {
+    color: #12a6dc;
+}
+
+
+/* terms */
+
+.dark-theme .register-card form .terms-box label {
+    color: #94a3b8;
+}
+
+
+/* checkbox */
+
+.dark-theme .terms-box input {
+    accent-color: #12a6dc;
+}
+
+
+/* register button */
+
+.dark-theme .register-btn {
+    background:
+        linear-gradient(
+            135deg,
+            #087db7,
+            #12a6dc
+        );
+
+    box-shadow:
+        0 7px 20px rgba(18, 166, 220, 0.25);
+}
+
+
+/* login text */
+
+.dark-theme .login-text {
+    color: #94a3b8;
+}
+
+.dark-theme .login-text a {
+    color: #12a6dc;
+}
+
+/* navbar login button */
+
+.register-navbar .login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    height: 40px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        135deg,
+        #087db7,
+        #12a6dc
+    );
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow:
+        0 5px 15px rgba(8, 125, 183, 0.20);
+}
+
+
+/* ICON */
+
+.register-navbar .login-icon {
+    font-size: 17px;
+    color: white;
+}
+
+
+/* HOVER */
+
+.register-navbar .login:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(
+        135deg,
+        #076fa5,
+        #0d95c7
+    );
+    box-shadow:
+        0 8px 20px rgba(8, 125, 183, 0.30);
+}
+
+
+/* CLICK */
+
+.register-navbar .login:active {
+    transform: translateY(0);
+}
+
+
+/* reviwes */
+/* review section*/
+
+.reviews-section {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 85px 70px;
+
+    background: #eef7fb;
+
+    text-align: center;
+}
+
+
+/* review heading */
+
+.reviews-heading {
+    margin-bottom: 55px;
+}
+
+.reviews-small-title {
+    display: block;
+    color: #078fc7;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.reviews-heading h2 {
+    margin: 0;
+    color: #173c55;
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.reviews-heading p {
+    margin: 15px auto 0;
+    line-height: 1.6;
+    color: #71828d;
+    font-size: 18px;
+}
+
+
+/* review container */
+
+.reviews-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 35px;
+    text-align: left;
+}
+
+
+/* review card */
+
+.review-card {
+    min-height: 330px;
+    padding: 38px 38px;
+    display: flex;
+    background: rgba(255,255,255,0.96);
+    flex-direction: column;
+    border-radius: 24px;
+    border: 1px solid #dceaf0;
+    box-shadow:
+        0 10px 30px rgba(20,80,110,0.12);
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 18px 35px rgba(20,80,110,0.18);
+}
+
+
+/* stars */
+
+.review-stars {
+    color: #f5b301;
+    font-size: 25px;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+
+/* review message */
+
+.review-message {
+    color: #536b78;
+    font-size: 18px;
+    line-height: 1.8;
+    min-height: 135px;
+    margin: 0 0 30px;
+}
+
+
+/* review user */
+
+.review-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #e3edf1;
+    padding-top: 22px;
+}
+
+/* avatar */
+.user-avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(
+            135deg,
+            #087db7,
+            #12a6dc
+        );
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+
+/* user name */
+
+.review-user h4 {
+    margin: 0;
+    color: #173c55;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.review-user span {
+    display: block;
+    margin-top: 5px;
+    color: #8a9aa3;
+    font-size: 14px;
+}
+
+
+/* dark mode */
+
+.dark-theme .reviews-section {
+    background: #111827;
+}
+
+.dark-theme .reviews-heading h2 {
+    color: #f8fafc;
+}
+
+.dark-theme .reviews-heading p {
+    color: #94a3b8;
+}
+
+.dark-theme .review-card {
+    background: #182536;
+
+    border-color: #26364a;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.25);
+}
+
+.dark-theme .review-card:hover {
+    box-shadow:
+        0 18px 35px rgba(0,0,0,0.35);
+}
+
+.dark-theme .review-message {
+    color: #b6c3cf;
+}
+
+.dark-theme .review-user {
+    border-color: #2b3b4d;
+}
+
+.dark-theme .review-user h4 {
+    color: #f8fafc;
+}
+
+.dark-theme .review-user span {
+    color: #8495a5;
+}
+
+
+/* tablet */
+
+@media (max-width: 900px) {
+
+    .reviews-section {
+        padding: 60px 30px;
+    }
+
+    .reviews-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* mobile */
+
+@media (max-width: 600px) {
+
+    .reviews-section {
+        padding: 50px 20px;
+    }
+
+    .reviews-heading h2 {
+        font-size: 28px;
+    }
+
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+
+    .review-card {
+        padding: 25px;
+    }
+
+}

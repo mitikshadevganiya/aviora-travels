@@ -1,0 +1,2439 @@
+/* =========================================================
+   AVIORA — MANAGE USERS
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+* {
+    box-sizing: border-box;
+}
+
+.avi-users-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+
+    background: #f4f7f5;
+    color: #18332e;
+    font-family: "Inter", sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   EXTRACTED ADMIN SIDEBAR
+   ========================================================= */
+
+.avi-users-page > .avi-sidebar {
+    grid-column: 1;
+
+    width: 300px;
+    min-width: 300px;
+    max-width: 300px;
+}
+
+
+/* =========================================================
+   OLD SIDEBAR
+   ========================================================= */
+
+.avi-users-sidebar {
+    width: 245px;
+
+    min-width: 245px;
+
+    height: 100vh;
+
+    position: fixed;
+
+    left: 0;
+
+    top: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: #102a26;
+
+    color: #ffffff;
+
+    z-index: 1000;
+
+    box-shadow: 8px 0 25px rgba(16, 42, 38, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+
+/* =========================================================
+   SIDEBAR LOGO
+   ========================================================= */
+
+.avi-users-sidebar-logo {
+    height: 88px;
+
+    padding: 0 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+
+.avi-users-logo-mark {
+    width: 38px;
+
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-size: 19px;
+
+    font-weight: 900;
+}
+
+
+.avi-users-sidebar-logo strong {
+    display: block;
+
+    font-size: 17px;
+
+    letter-spacing: 2px;
+
+    line-height: 1.1;
+}
+
+
+.avi-users-sidebar-logo span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #aebdb8;
+
+    font-size: 8px;
+
+    letter-spacing: 2.2px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.avi-users-navigation {
+    flex: 1;
+
+    padding: 22px 13px;
+
+    overflow-y: auto;
+}
+
+
+.avi-users-nav-item {
+    height: 46px;
+
+    margin-bottom: 5px;
+
+    padding: 0 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    color: #aebdb8;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.avi-users-nav-item svg {
+    width: 17px;
+
+    height: 17px;
+
+    flex-shrink: 0;
+}
+
+
+.avi-users-nav-item:hover {
+    color: #ffffff;
+
+    background: rgba(255, 255, 255, 0.06);
+}
+
+
+.avi-users-nav-active {
+    color: #ffffff;
+
+    background: rgba(198, 161, 91, 0.16);
+
+    border-left: 3px solid #c6a15b;
+
+    padding-left: 12px;
+}
+
+
+.avi-users-nav-active svg {
+    color: #c6a15b;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+   ========================================================= */
+
+.avi-users-sidebar-bottom {
+    padding: 17px 14px 18px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+
+.avi-users-admin-profile {
+    padding: 9px 7px 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.avi-users-admin-avatar {
+    width: 35px;
+
+    height: 35px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(198, 161, 91, 0.18);
+
+    color: #d8bb82;
+
+    font-size: 13px;
+
+    font-weight: 800;
+}
+
+
+.avi-users-admin-info {
+    min-width: 0;
+}
+
+
+.avi-users-admin-info strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+.avi-users-admin-info span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #839792;
+
+    font-size: 9px;
+}
+
+
+.avi-users-logout {
+    width: 100%;
+
+    height: 39px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 12px;
+
+    border: 0;
+
+    border-radius: 9px;
+
+    background: transparent;
+
+    color: #899b95;
+
+    cursor: pointer;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.avi-users-logout svg {
+    width: 15px;
+}
+
+
+.avi-users-logout:hover {
+    background: rgba(255, 255, 255, 0.06);
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   MOBILE SIDEBAR
+   ========================================================= */
+
+.avi-users-mobile-close,
+.avi-users-menu-button {
+    display: none;
+}
+
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+.avi-users-main {
+    grid-column: 2;
+
+    width: auto;
+
+    min-width: 0;
+
+    min-height: 100vh;
+
+    margin-left: 0;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+.avi-users-topbar {
+    min-height: 88px;
+
+    padding: 18px 34px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: rgba(255, 255, 255, 0.94);
+
+    border-bottom: 1px solid #e4ebe7;
+}
+
+
+.avi-users-page-heading span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #9a7c43;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+}
+
+/* =========================================================
+   MANAGE USERS - MAIN HEADING ONLY
+========================================================= */
+
+.avi-users-page-heading h1 {
+    margin: 13px 0 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 42px;
+    font-weight: 600;
+
+    line-height: 1.15;
+}
+
+
+.avi-users-refresh-button {
+    height: 38px;
+
+    padding: 0 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border: 1px solid #dce6e1;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #42635a;
+
+    cursor: pointer;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.avi-users-refresh-button svg {
+    width: 14px;
+}
+
+
+.avi-users-refresh-button:hover {
+    border-color: #c6a15b;
+
+    background: #fffdf8;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.avi-users-content {
+    padding: 30px 34px 40px;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.avi-users-intro {
+    margin-bottom: 23px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.avi-users-intro h2 {
+    margin: 0 0 6px;
+
+    color: #18332e;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+.avi-users-intro p {
+    margin: 0;
+
+    color: #82918c;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.avi-users-search {
+    width: 280px;
+
+    height: 39px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 0 12px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe7e3;
+
+    border-radius: 9px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.avi-users-search svg {
+    width: 15px;
+
+    height: 15px;
+
+    flex-shrink: 0;
+
+    color: #8a9993;
+}
+
+
+.avi-users-search:focus-within {
+    border-color: rgba(198, 161, 91, 0.7);
+
+    box-shadow: 0 0 0 3px rgba(198, 161, 91, 0.08);
+}
+
+
+.avi-users-search input {
+    width: 100%;
+
+    border: 0;
+
+    outline: 0;
+
+    background: transparent;
+
+    color: #18332e;
+
+    font-size: 11px;
+}
+
+
+.avi-users-search input::placeholder {
+    color: #a4afab;
+}
+
+
+/* =========================================================
+   STAT CARDS
+   ========================================================= */
+
+.avi-users-stats {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+
+.avi-users-stat-card {
+    min-height: 93px;
+
+    padding: 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3ebe7;
+
+    border-radius: 13px;
+
+    box-shadow: 0 5px 18px rgba(31, 64, 56, 0.035);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.avi-users-stat-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 9px 23px rgba(31, 64, 56, 0.07);
+}
+
+
+.avi-users-stat-icon {
+    width: 41px;
+
+    height: 41px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 11px;
+}
+
+
+.avi-users-stat-icon svg {
+    width: 18px;
+
+    height: 18px;
+}
+
+
+.avi-users-stat-icon.total {
+    background: rgba(198, 161, 91, 0.12);
+
+    color: #9b7839;
+}
+
+
+.avi-users-stat-icon.online {
+    background: rgba(78, 156, 114, 0.12);
+
+    color: #347653;
+}
+
+
+.avi-users-stat-icon.offline {
+    background: rgba(132, 145, 140, 0.10);
+
+    color: #7c8984;
+}
+
+
+.avi-users-stat-icon.deactivated {
+    background: rgba(180, 102, 102, 0.09);
+
+    color: #a25d5d;
+}
+
+
+.avi-users-stat-card span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #84928d;
+
+    font-size: 9px;
+
+    font-weight: 650;
+}
+
+
+.avi-users-stat-card strong {
+    display: block;
+
+    color: #18332e;
+
+    font-size: 21px;
+
+    line-height: 1;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   TABLE CARD
+   ========================================================= */
+
+.avi-users-table-card {
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e9e5;
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(31, 64, 56, 0.035);
+}
+
+
+.avi-users-table-header {
+    min-height: 67px;
+
+    padding: 15px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #e8eeeb;
+}
+
+
+.avi-users-table-header h3 {
+    margin: 0 0 4px;
+
+    color: #203b35;
+
+    font-size: 13px;
+
+    font-weight: 750;
+}
+
+
+.avi-users-table-header span {
+    color: #99a49f;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.avi-users-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.avi-users-table {
+    width: 100%;
+
+    min-width: 1080px;
+
+    border-collapse: collapse;
+
+    text-align: left;
+}
+
+
+.avi-users-table thead {
+    background: #f8faf9;
+}
+
+
+.avi-users-table th {
+    height: 43px;
+
+    padding: 0 14px;
+
+    color: #83928c;
+
+    border-bottom: 1px solid #e4ebe8;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+    white-space: nowrap;
+}
+
+
+.avi-users-table th:first-child {
+    padding-left: 20px;
+}
+
+
+/* =========================================================
+   USER DATA — LARGE AND READABLE
+   ========================================================= */
+
+.avi-users-table td {
+    height: 70px;
+
+    padding: 9px 14px;
+
+    color: #53635d;
+
+    border-bottom: 1px solid #edf1ef;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+
+.avi-users-table td:first-child {
+    padding-left: 20px;
+}
+
+
+.avi-users-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+
+.avi-users-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+.avi-users-table tbody tr:hover {
+    background: #fbfcfc;
+}
+
+
+/* =========================================================
+   USER ID
+   ========================================================= */
+
+.avi-users-id {
+    color: #65766f !important;
+
+    font-size: 15px !important;
+
+    font-weight: 650 !important;
+}
+
+
+/* =========================================================
+   CUSTOMER
+   ========================================================= */
+
+.avi-users-customer {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.avi-users-customer-avatar {
+    width: 35px;
+
+    height: 35px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #edf2ef;
+
+    color: #536e64;
+
+    border: 1px solid #e0e8e4;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+.avi-users-customer-info {
+    min-width: 130px;
+}
+
+
+.avi-users-customer-info strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #24443c;
+
+    font-size: 15px;
+
+    line-height: 1.3;
+
+    font-weight: 700;
+}
+
+
+.avi-users-customer-info span {
+    display: block;
+
+    color: #899993;
+
+    font-size: 12px;
+
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   EMAIL
+   ========================================================= */
+
+.avi-users-email {
+    color: #557169;
+
+    font-size: 15px !important;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   MOBILE / COUNTRY / DOB
+   ========================================================= */
+
+.avi-users-mobile,
+.avi-users-country,
+.avi-users-dob {
+    font-size: 15px !important;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   ACTIVE / INACTIVE PRESENCE
+   ========================================================= */
+
+.avi-users-status-online,
+.avi-users-status-offline {
+    width: fit-content;
+
+    min-width: 76px;
+
+    height: 28px;
+
+    padding: 0 10px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.3px;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ONLINE */
+
+.avi-users-status-online {
+    color: #347653;
+
+    background: rgba(78, 156, 114, 0.10);
+
+    border: 1px solid rgba(78, 156, 114, 0.25);
+
+    box-shadow: 0 2px 7px rgba(78, 156, 114, 0.06);
+}
+
+
+.avi-users-status-online:hover {
+    background: rgba(78, 156, 114, 0.15);
+
+    border-color: rgba(78, 156, 114, 0.35);
+}
+
+
+/* OFFLINE */
+
+.avi-users-status-offline {
+    color: #7b8581;
+
+    background: rgba(132, 145, 140, 0.09);
+
+    border: 1px solid rgba(132, 145, 140, 0.22);
+
+    box-shadow: 0 2px 7px rgba(80, 95, 89, 0.035);
+}
+
+
+.avi-users-status-offline:hover {
+    background: rgba(132, 145, 140, 0.14);
+
+    border-color: rgba(132, 145, 140, 0.30);
+}
+
+
+/* STATUS DOT */
+
+.avi-users-status-dot {
+    width: 7px;
+
+    height: 7px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+
+.avi-users-status-online .avi-users-status-dot {
+    background: #4e9c72;
+
+    box-shadow:
+        0 0 0 3px rgba(78, 156, 114, 0.12),
+        0 0 7px rgba(78, 156, 114, 0.35);
+
+    animation: aviUsersActivePulse 2s infinite;
+}
+
+
+.avi-users-status-offline .avi-users-status-dot {
+    background: #a2aaa6;
+
+    box-shadow: 0 0 0 3px rgba(162, 170, 166, 0.10);
+}
+
+
+/* =========================================================
+   ACTIVE / INACTIVE ROW DIFFERENTIATION
+   ========================================================= */
+
+.avi-users-table-row:has(.avi-users-status-online) {
+    background: rgba(78, 156, 114, 0.035);
+}
+
+
+.avi-users-table-row:has(.avi-users-status-online):hover {
+    background: rgba(78, 156, 114, 0.075);
+}
+
+
+.avi-users-table-row:has(.avi-users-status-offline) {
+    background: rgba(113, 130, 124, 0.025);
+}
+
+
+.avi-users-table-row:has(.avi-users-status-offline):hover {
+    background: rgba(113, 130, 124, 0.065);
+}
+
+
+/* =========================================================
+   ACCOUNT STATUS
+   ========================================================= */
+
+.avi-users-account-active,
+.avi-users-account-deactivated {
+    min-width: 87px;
+
+    height: 27px;
+
+    padding: 0 10px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 18px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.25px;
+}
+
+
+/* ACTIVE ACCOUNT */
+
+.avi-users-account-active {
+    color: #3f765b;
+
+    background: rgba(78, 156, 114, 0.08);
+
+    border: 1px solid rgba(78, 156, 114, 0.19);
+}
+
+
+/* DEACTIVATED ACCOUNT */
+
+.avi-users-account-deactivated {
+    color: #a15f5f;
+
+    background: rgba(180, 102, 102, 0.08);
+
+    border: 1px solid rgba(180, 102, 102, 0.18);
+}
+
+
+/* =========================================================
+   ACTION BUTTON
+   ========================================================= */
+
+.avi-users-action-button {
+    min-width: 94px;
+
+    height: 30px;
+
+    padding: 0 10px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 10px;
+
+    font-weight: 750;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.avi-users-action-button svg {
+    width: 12px;
+
+    height: 12px;
+}
+
+
+/* DEACTIVATE */
+
+.avi-users-action-button.deactivate {
+    color: #9d6262;
+
+    background: #fffafa;
+
+    border: 1px solid #eddede;
+}
+
+
+.avi-users-action-button.deactivate:hover {
+    color: #8d4d4d;
+
+    background: #fff4f4;
+
+    border-color: #dfcaca;
+
+    box-shadow: 0 4px 10px rgba(150, 75, 75, 0.06);
+
+    transform: translateY(-1px);
+}
+
+
+/* ACTIVATE */
+
+.avi-users-action-button.activate {
+    color: #397355;
+
+    background: #f8fcf9;
+
+    border: 1px solid #d7e8dc;
+}
+
+
+.avi-users-action-button.activate:hover {
+    color: #2d6147;
+
+    background: #f0faf3;
+
+    border-color: #bddbc6;
+
+    box-shadow: 0 4px 10px rgba(60, 130, 85, 0.07);
+
+    transform: translateY(-1px);
+}
+
+
+/* DISABLED / LOADING */
+
+.avi-users-action-button:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none !important;
+}
+
+
+.avi-users-action-loading {
+    animation: aviUsersSpin 0.8s linear infinite;
+}
+
+
+/* =========================================================
+   INFO NOTE
+   ========================================================= */
+
+.avi-users-info-note {
+    margin-top: 17px;
+
+    padding: 13px 16px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 11px;
+
+    background: #fbfcfb;
+
+    border: 1px solid #e2e9e5;
+
+    border-radius: 10px;
+}
+
+
+.avi-users-info-icon {
+    width: 20px;
+
+    height: 20px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(198, 161, 91, 0.12);
+
+    color: #9c7a3f;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+.avi-users-info-note strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #52655e;
+
+    font-size: 9px;
+
+    font-weight: 750;
+}
+
+
+.avi-users-info-note p {
+    margin: 0;
+
+    color: #8d9994;
+
+    font-size: 9px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   LOADING / EMPTY STATE
+   ========================================================= */
+
+.avi-users-state {
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px;
+
+    text-align: center;
+}
+
+
+.avi-users-loader {
+    width: 29px;
+
+    height: 29px;
+
+    margin-bottom: 13px;
+
+    border: 3px solid #e3ebe7;
+
+    border-top-color: #c6a15b;
+
+    border-radius: 50%;
+
+    animation: aviUsersSpin 0.8s linear infinite;
+}
+
+
+.avi-users-empty-icon {
+    width: 48px;
+
+    height: 48px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #f1f5f3;
+
+    color: #9ba8a3;
+}
+
+
+.avi-users-empty-icon svg {
+    width: 21px;
+
+    height: 21px;
+}
+
+
+.avi-users-state h3 {
+    margin: 0 0 5px;
+
+    color: #52635d;
+
+    font-size: 13px;
+}
+
+
+.avi-users-state p {
+    margin: 0;
+
+    color: #9aa6a1;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes aviUsersSpin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes aviUsersActivePulse {
+
+    0% {
+        box-shadow:
+            0 0 0 3px rgba(78, 156, 114, 0.12),
+            0 0 7px rgba(78, 156, 114, 0.30);
+    }
+
+    50% {
+        box-shadow:
+            0 0 0 5px rgba(78, 156, 114, 0.06),
+            0 0 11px rgba(78, 156, 114, 0.42);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 3px rgba(78, 156, 114, 0.12),
+            0 0 7px rgba(78, 156, 114, 0.30);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .avi-users-content {
+        padding: 27px 25px 35px;
+    }
+
+
+    .avi-users-topbar {
+        padding: 18px 25px;
+    }
+
+
+    .avi-users-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — ADMIN SIDEBAR 1100px
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .avi-users-page {
+        grid-template-columns: 235px minmax(0, 1fr);
+    }
+
+
+    .avi-users-page > .avi-sidebar {
+        width: 235px;
+
+        min-width: 235px;
+
+        max-width: 235px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — ADMIN SIDEBAR 1400px
+   ========================================================= */
+
+@media (min-width: 1101px) and (max-width: 1400px) {
+
+    .avi-users-page {
+        grid-template-columns: 270px minmax(0, 1fr);
+    }
+
+
+    .avi-users-page > .avi-sidebar {
+        width: 270px;
+
+        min-width: 270px;
+
+        max-width: 270px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — LARGE DESKTOP
+   ========================================================= */
+
+@media (min-width: 1600px) {
+
+    .avi-users-page {
+        grid-template-columns: 320px minmax(0, 1fr);
+    }
+
+
+    .avi-users-page > .avi-sidebar {
+        width: 320px;
+
+        min-width: 320px;
+
+        max-width: 320px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .avi-users-page {
+        display: block;
+
+        width: 100%;
+    }
+
+
+    .avi-users-page > .avi-sidebar {
+        width: 100%;
+
+        min-width: 100%;
+
+        max-width: none;
+    }
+
+
+    .avi-users-main {
+        width: 100%;
+
+        margin-left: 0;
+
+        min-width: 0;
+    }
+
+
+    .avi-users-topbar {
+        min-height: 76px;
+
+        padding: 15px 18px;
+
+        gap: 12px;
+    }
+
+
+    .avi-users-menu-button {
+        width: 37px;
+
+        height: 37px;
+
+        flex-shrink: 0;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border: 1px solid #dfe7e3;
+
+        border-radius: 9px;
+
+        background: #ffffff;
+
+        color: #35564d;
+
+        cursor: pointer;
+    }
+
+
+    .avi-users-menu-button svg {
+        width: 17px;
+    }
+
+
+    .avi-users-mobile-close {
+        width: 30px;
+
+        height: 30px;
+
+        margin-left: auto;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border: 0;
+
+        background: transparent;
+
+        color: #aab8b3;
+
+        cursor: pointer;
+    }
+
+
+    .avi-users-mobile-close:hover {
+        color: #ffffff;
+    }
+
+
+    .avi-users-page-heading h1 {
+        font-size: 20px;
+    }
+
+
+    .avi-users-page-heading span {
+        font-size: 7px;
+    }
+
+
+    .avi-users-refresh-button {
+        width: 37px;
+
+        height: 37px;
+
+        padding: 0;
+
+        justify-content: center;
+    }
+
+
+    .avi-users-refresh-button span {
+        display: none;
+    }
+
+
+    .avi-users-content {
+        padding: 22px 17px 30px;
+    }
+
+
+    .avi-users-intro {
+        align-items: stretch;
+
+        flex-direction: column;
+
+        gap: 14px;
+    }
+
+
+    .avi-users-search {
+        width: 100%;
+    }
+
+
+    .avi-users-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+
+    .avi-users-stat-card {
+        min-height: 82px;
+
+        padding: 13px;
+    }
+
+
+    .avi-users-stat-icon {
+        width: 36px;
+
+        height: 36px;
+    }
+
+
+    .avi-users-stat-card strong {
+        font-size: 18px;
+    }
+
+
+    .avi-users-table-card {
+        border-radius: 11px;
+    }
+
+
+    .avi-users-table-header {
+        padding: 14px 15px;
+    }
+
+
+    .avi-users-info-note {
+        padding: 12px;
+    }
+
+
+    .avi-users-overlay {
+        position: fixed;
+
+        inset: 0;
+
+        background: rgba(7, 20, 18, 0.40);
+
+        z-index: 999;
+
+        backdrop-filter: blur(2px);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 500px) {
+
+    .avi-users-topbar {
+        padding: 13px 14px;
+    }
+
+
+    .avi-users-page-heading h1 {
+        font-size: 17px;
+    }
+
+
+    .avi-users-content {
+        padding: 19px 12px 25px;
+    }
+
+
+    .avi-users-stats {
+        grid-template-columns: 1fr;
+    }
+
+
+    .avi-users-stat-card {
+        min-height: 70px;
+    }
+
+
+    .avi-users-intro h2 {
+        font-size: 17px;
+    }
+
+
+    /* Keep user data readable on small screens too */
+
+    .avi-users-table td {
+        font-size: 15px;
+    }
+
+
+    .avi-users-customer-info strong {
+        font-size: 15px;
+    }
+
+
+    .avi-users-customer-info span {
+        font-size: 12px;
+    }
+
+
+    .avi-users-email,
+    .avi-users-mobile,
+    .avi-users-country,
+    .avi-users-dob,
+    .avi-users-id {
+        font-size: 15px !important;
+    }
+
+}
+/* =========================================================
+   MANAGE USERS — FINAL TYPOGRAPHY UPDATE
+   Matches the Manage Destinations design
+========================================================= */
+
+
+/* =========================================================
+   MAIN PAGE FONT
+========================================================= */
+
+.avi-users-page,
+.avi-users-main,
+.avi-users-main button,
+.avi-users-main input,
+.avi-users-main select,
+.avi-users-main textarea {
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* =========================================================
+   PAGE HEADING
+========================================================= */
+
+.avi-users-page-heading span {
+    font-family: "Poppins", sans-serif;
+
+    font-size: 11px !important;
+
+    font-weight: 700 !important;
+
+    letter-spacing: 2.5px !important;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   MAIN TITLE — MANAGE USERS
+   MUCH BIGGER
+========================================================= */
+
+.avi-users-page-heading h1 {
+    font-family: "Playfair Display", serif !important;
+
+    font-size: 52px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1.05 !important;
+
+    letter-spacing: -1px;
+
+    color: #18332e;
+}
+
+
+/* =========================================================
+   REGISTERED USERS / SECTION TITLES
+========================================================= */
+
+.avi-users-intro h2 {
+    font-family: "Playfair Display", serif !important;
+
+    font-size: 30px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1.15;
+}
+
+
+/* =========================================================
+   OTHER HEADINGS
+========================================================= */
+
+.avi-users-main h3 {
+    font-family: "Playfair Display", serif;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   NORMAL TEXT
+========================================================= */
+
+.avi-users-main p,
+.avi-users-main span,
+.avi-users-main td,
+.avi-users-main th,
+.avi-users-main input,
+.avi-users-main button {
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* =========================================================
+   TABLE HEADINGS
+========================================================= */
+
+.avi-users-main th {
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 700;
+
+    letter-spacing: 0.8px;
+}
+
+
+/* =========================================================
+   TABLE CONTENT
+========================================================= */
+
+.avi-users-main td {
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   STAT CARD TEXT
+========================================================= */
+
+.avi-users-stat-card {
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.avi-users-main button {
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.avi-users-search input {
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 400;
+}
+.avi-users-main {
+    background: #ffffff;
+}
+
+/* =========================================================
+   AVIORA — MANAGE USERS
+   ADMIN DARK MODE
+   =========================================================
+   ADD-ON ONLY
+   DO NOT REMOVE OR MODIFY THE CSS ABOVE
+========================================================= */
+
+
+/* =========================================================
+   MAIN PAGE
+========================================================= */
+
+.admin-dark .avi-users-page {
+    background: #111816;
+    color: #e8eee9;
+}
+.admin-dark .avi-users-main {
+    background: #1b2521;
+}
+
+/* =========================================================
+   OLD SIDEBAR
+   Kept compatible in case any old sidebar elements
+   are still present on this page
+========================================================= */
+
+.admin-dark .avi-users-sidebar {
+    background: #111816;
+    color: #edf2ef;
+    box-shadow: 8px 0 25px rgba(0, 0, 0, 0.25);
+}
+
+.admin-dark .avi-users-sidebar-logo {
+    border-bottom-color: rgba(255, 255, 255, 0.07);
+}
+
+.admin-dark .avi-users-sidebar-logo span {
+    color: #7f9088;
+}
+
+.admin-dark .avi-users-navigation {
+    background: transparent;
+}
+
+.admin-dark .avi-users-nav-item {
+    color: #aebbb5;
+}
+
+.admin-dark .avi-users-nav-item:hover {
+    color: #f1f4f1;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.admin-dark .avi-users-nav-active {
+    color: #f1f4f1;
+    background: rgba(198, 161, 91, 0.16);
+    border-left-color: #c6a15b;
+}
+
+.admin-dark .avi-users-nav-active svg {
+    color: #d3b36a;
+}
+
+.admin-dark .avi-users-sidebar-bottom {
+    border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.admin-dark .avi-users-admin-info strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-users-admin-info span {
+    color: #7f9088;
+}
+
+.admin-dark .avi-users-logout {
+    color: #899b95;
+}
+
+.admin-dark .avi-users-logout:hover {
+    background: rgba(198, 161, 91, 0.10);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   MAIN AREA
+========================================================= */
+
+.admin-dark .avi-users-main {
+    background: #111816;
+    color: #e8eee9;
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.admin-dark .avi-users-topbar {
+    background: #151e1b;
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avi-users-page-heading span {
+    color: #c6a15b;
+}
+
+.admin-dark .avi-users-page-heading h1 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avi-users-refresh-button {
+    background: #1b2521;
+    border-color: #34413b;
+    color: #c5d0ca;
+}
+
+.admin-dark .avi-users-refresh-button:hover {
+    background: #252f2a;
+    border-color: #c6a15b;
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.admin-dark .avi-users-intro h2 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avi-users-intro p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.admin-dark .avi-users-search {
+    background: #1b2521;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-users-search svg {
+    color: #899790;
+}
+
+.admin-dark .avi-users-search:focus-within {
+    border-color: rgba(198, 161, 91, 0.7);
+    box-shadow: 0 0 0 3px rgba(198, 161, 91, 0.08);
+}
+
+.admin-dark .avi-users-search input {
+    background: transparent;
+    color: #edf2ef;
+}
+
+.admin-dark .avi-users-search input::placeholder {
+    color: #718078;
+}
+
+
+/* =========================================================
+   STAT CARDS
+========================================================= */
+
+.admin-dark .avi-users-stat-card {
+    background: #1b2521;
+    border-color: #34413b;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avi-users-stat-card:hover {
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+.admin-dark .avi-users-stat-card span {
+    color: #899790;
+}
+
+.admin-dark .avi-users-stat-card strong {
+    color: #f1f4f1;
+}
+
+
+/* =========================================================
+   STAT ICONS
+========================================================= */
+
+.admin-dark .avi-users-stat-icon.total {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avi-users-stat-icon.online {
+    background: rgba(78, 156, 114, 0.14);
+    color: #67ae97;
+}
+
+.admin-dark .avi-users-stat-icon.offline {
+    background: rgba(132, 145, 140, 0.12);
+    color: #9aa8a1;
+}
+
+.admin-dark .avi-users-stat-icon.deactivated {
+    background: rgba(180, 102, 102, 0.13);
+    color: #d48679;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.admin-dark .avi-users-table-card {
+    background: #1b2521;
+    border-color: #34413b;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avi-users-table-header {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avi-users-table-header h3 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-users-table-header span {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-dark .avi-users-table thead {
+    background: #151e1b;
+}
+
+.admin-dark .avi-users-table th {
+    color: #8f9d96;
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avi-users-table td {
+    color: #aeb9b3;
+    border-bottom-color: #2b3631;
+}
+
+.admin-dark .avi-users-table tbody tr:hover {
+    background: #222d28;
+}
+
+
+/* =========================================================
+   USER ID
+========================================================= */
+
+.admin-dark .avi-users-id {
+    color: #a1afa8 !important;
+}
+
+
+/* =========================================================
+   CUSTOMER
+========================================================= */
+
+.admin-dark .avi-users-customer-avatar {
+    background: #293731;
+    color: #67ae97;
+    border-color: #394740;
+}
+
+.admin-dark .avi-users-customer-info strong {
+    color: #e0e8e3;
+}
+
+.admin-dark .avi-users-customer-info span {
+    color: #87958e;
+}
+
+
+/* =========================================================
+   EMAIL
+========================================================= */
+
+.admin-dark .avi-users-email {
+    color: #aebbb5;
+}
+
+
+/* =========================================================
+   MOBILE / COUNTRY / DOB
+========================================================= */
+
+.admin-dark .avi-users-mobile,
+.admin-dark .avi-users-country,
+.admin-dark .avi-users-dob {
+    color: #aebbb5;
+}
+
+
+/* =========================================================
+   ONLINE STATUS
+========================================================= */
+
+.admin-dark .avi-users-status-online {
+    color: #67ae97;
+    background: rgba(78, 156, 114, 0.14);
+    border-color: rgba(78, 156, 114, 0.28);
+}
+
+.admin-dark .avi-users-status-online:hover {
+    background: rgba(78, 156, 114, 0.20);
+    border-color: rgba(78, 156, 114, 0.38);
+}
+
+.admin-dark .avi-users-status-online .avi-users-status-dot {
+    background: #4e9c72;
+}
+
+
+/* =========================================================
+   OFFLINE STATUS
+========================================================= */
+
+.admin-dark .avi-users-status-offline {
+    color: #9aa5a0;
+    background: rgba(132, 145, 140, 0.11);
+    border-color: rgba(132, 145, 140, 0.24);
+}
+
+.admin-dark .avi-users-status-offline:hover {
+    background: rgba(132, 145, 140, 0.17);
+    border-color: rgba(132, 145, 140, 0.32);
+}
+
+.admin-dark .avi-users-status-offline .avi-users-status-dot {
+    background: #8e9994;
+}
+
+
+/* =========================================================
+   ACTIVE / INACTIVE ROWS
+========================================================= */
+
+.admin-dark .avi-users-table-row:has(.avi-users-status-online) {
+    background: rgba(78, 156, 114, 0.045);
+}
+
+.admin-dark .avi-users-table-row:has(.avi-users-status-online):hover {
+    background: rgba(78, 156, 114, 0.085);
+}
+
+.admin-dark .avi-users-table-row:has(.avi-users-status-offline) {
+    background: rgba(113, 130, 124, 0.035);
+}
+
+.admin-dark .avi-users-table-row:has(.avi-users-status-offline):hover {
+    background: rgba(113, 130, 124, 0.075);
+}
+
+
+/* =========================================================
+   ACCOUNT STATUS
+========================================================= */
+
+.admin-dark .avi-users-account-active {
+    color: #67ae97;
+    background: rgba(78, 156, 114, 0.12);
+    border-color: rgba(78, 156, 114, 0.23);
+}
+
+.admin-dark .avi-users-account-deactivated {
+    color: #d48679;
+    background: rgba(180, 102, 102, 0.12);
+    border-color: rgba(180, 102, 102, 0.23);
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.admin-dark .avi-users-action-button.deactivate {
+    color: #d48679;
+    background: #281f1f;
+    border-color: #4a3030;
+}
+
+.admin-dark .avi-users-action-button.deactivate:hover {
+    color: #e29a8f;
+    background: #302323;
+    border-color: #684040;
+}
+
+.admin-dark .avi-users-action-button.activate {
+    color: #67ae97;
+    background: #1d2a24;
+    border-color: #345044;
+}
+
+.admin-dark .avi-users-action-button.activate:hover {
+    color: #7cc5aa;
+    background: #22332b;
+    border-color: #426653;
+}
+
+
+/* =========================================================
+   INFO NOTE
+========================================================= */
+
+.admin-dark .avi-users-info-note {
+    background: #171f1c;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-users-info-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avi-users-info-note strong {
+    color: #b7c3bd;
+}
+
+.admin-dark .avi-users-info-note p {
+    color: #84918b;
+}
+
+
+/* =========================================================
+   LOADING / EMPTY STATE
+========================================================= */
+
+.admin-dark .avi-users-state h3 {
+    color: #c3cec8;
+}
+
+.admin-dark .avi-users-state p {
+    color: #87948e;
+}
+
+.admin-dark .avi-users-loader {
+    border-color: #34413b;
+    border-top-color: #c6a15b;
+}
+
+.admin-dark .avi-users-empty-icon {
+    background: #202a26;
+    color: #899790;
+}
+
+
+/* =========================================================
+   MOBILE CONTROLS
+========================================================= */
+
+.admin-dark .avi-users-menu-button {
+    background: #1b2521;
+    border-color: #34413b;
+    color: #b8c4be;
+}
+
+.admin-dark .avi-users-mobile-close {
+    color: #899790;
+}
+
+.admin-dark .avi-users-mobile-close:hover {
+    color: #f1f4f1;
+}
+
+
+/* =========================================================
+   MOBILE OVERLAY
+========================================================= */
+
+.admin-dark .avi-users-overlay {
+    background: rgba(0, 0, 0, 0.60);
+}

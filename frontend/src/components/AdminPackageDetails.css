@@ -1,0 +1,2132 @@
+/* =========================================================
+   AVIORA ADMIN PACKAGE DETAILS
+   UNIQUE CLASS NAMESPACE: avipd-
+   GREEN + GOLD LUXURY ADMIN THEME
+========================================================= */
+
+.avipd-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    background: #f5f7f4;
+    color: #19332d;
+
+    font-family: "Inter", sans-serif;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.avipd-sidebar {
+    width: 300px;
+    min-width: 300px;
+
+    min-height: 100vh;
+
+    background: #102a26;
+    color: #ffffff;
+
+    padding: 35px 22px 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    height: 100vh;
+
+    box-shadow:
+        8px 0 30px rgba(16, 42, 38, 0.08);
+
+    z-index: 20;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.avipd-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 0 12px;
+
+    margin-bottom: 55px;
+}
+
+.avipd-brand-icon {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c6a15b;
+    color: #102a26;
+
+    font-size: 25px;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.2);
+}
+
+.avipd-brand-text h2 {
+    color: #ffffff;
+
+    font-size: 27px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    line-height: 1;
+}
+
+.avipd-brand-text span {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #c6a15b;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   MENU
+========================================================= */
+
+.avipd-menu-heading {
+    padding: 0 15px;
+
+    margin-bottom: 15px;
+
+    color: #80918b;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.avipd-second-heading {
+    margin-top: 38px;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.avipd-navigation {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+.avipd-nav-item {
+    height: 58px;
+
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+
+    border-radius: 12px;
+
+    color: #bdcbc6;
+
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+.avipd-nav-item svg {
+    width: 22px;
+    height: 22px;
+
+    flex-shrink: 0;
+}
+
+.avipd-nav-item:hover {
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+
+    transform: translateX(3px);
+}
+
+.avipd-nav-active {
+    background: #c6a15b;
+
+    color: #102a26 !important;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.15);
+}
+
+.avipd-nav-active:hover {
+    background: #d2b16f;
+
+    color: #102a26 !important;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+========================================================= */
+
+.avipd-sidebar-bottom {
+    margin-top: auto;
+
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.avipd-admin-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 10px;
+}
+
+.avipd-user-avatar {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: #c6a15b;
+    color: #102a26;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.avipd-user-details h4 {
+    font-size: 15px;
+
+    color: #ffffff;
+}
+
+.avipd-user-details span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #899b95;
+
+    font-size: 12px;
+}
+
+.avipd-logout {
+    height: 50px;
+
+    margin-top: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 0 14px;
+
+    color: #bdcbc6;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.avipd-logout svg {
+    font-size: 20px;
+}
+
+.avipd-logout:hover {
+    background: rgba(198, 161, 91, 0.1);
+
+    color: #c6a15b;
+}
+
+
+/* =========================================================
+   MAIN AREA
+========================================================= */
+
+.avipd-main {
+    width: calc(100% - 300px);
+
+    min-width: 0;
+    min-height: 100vh;
+
+    margin-left: 300px;
+
+    padding: 40px 45px 50px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.avipd-header {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 30px;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #dfe6e2;
+}
+
+.avipd-breadcrumb {
+    color: #8a9993;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.avipd-breadcrumb span {
+    margin: 0 7px;
+
+    color: #c6a15b;
+}
+
+.avipd-header h1 {
+    margin-top: 13px;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 42px;
+    line-height: 1.15;
+
+    font-weight: 600;
+}
+
+.avipd-header-description {
+    margin-top: 10px;
+
+    color: #718079;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+.avipd-header-admin {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.avipd-header-avatar {
+    width: 50px;
+    height: 50px;
+
+    background: #16352f;
+
+    color: #c6a15b;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.avipd-header-admin strong {
+    display: block;
+
+    color: #263a34;
+
+    font-size: 14px;
+}
+
+.avipd-header-admin small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #89958f;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   ACTION BAR
+========================================================= */
+
+.avipd-action-bar {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.avipd-return-button,
+.avipd-edit-button,
+.avipd-back-button {
+    min-height: 45px;
+
+    padding: 0 18px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    border-radius: 9px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.avipd-return-button,
+.avipd-back-button {
+    background: #ffffff;
+
+    color: #49635b;
+
+    border: 1px solid #dfe6e2;
+}
+
+.avipd-return-button:hover,
+.avipd-back-button:hover {
+    background: #f7f9f7;
+
+    border-color: #c6a15b;
+
+    color: #8d6a32;
+}
+
+.avipd-edit-button {
+    background: #c6a15b;
+
+    color: #102a26;
+
+    border: 1px solid #c6a15b;
+
+    box-shadow:
+        0 6px 15px rgba(198, 161, 91, 0.15);
+}
+
+.avipd-edit-button:hover {
+    background: #d2b16f;
+
+    border-color: #d2b16f;
+}
+
+
+/* =========================================================
+   PACKAGE HEADER
+========================================================= */
+
+.avipd-package-header {
+    background: #ffffff;
+
+    border: 1px solid #e2e8e4;
+
+    border-radius: 18px;
+
+    padding: 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 8px 30px rgba(31, 56, 48, 0.035);
+}
+
+.avipd-package-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+}
+
+.avipd-package-icon {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    border-radius: 14px;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+}
+
+.avipd-package-code {
+    color: #9aa7a2;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.2px;
+
+    margin-bottom: 5px;
+}
+
+.avipd-package-heading h2 {
+    margin: 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 27px;
+
+    font-weight: 600;
+}
+
+.avipd-package-meta {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin-top: 11px;
+}
+
+.avipd-package-meta span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #718079;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+.avipd-package-meta svg {
+    color: #9b7638;
+}
+
+.avipd-package-statuses {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+.avipd-active-status,
+.avipd-inactive-status,
+.avipd-featured-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 8px 12px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+}
+
+.avipd-active-status {
+    background: #e5f1ec;
+
+    color: #2d6a5b;
+}
+
+.avipd-inactive-status {
+    background: #f4e5e2;
+
+    color: #a45d53;
+}
+
+.avipd-featured-status {
+    background: #f1e6c8;
+
+    color: #8d6a32;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.avipd-card {
+    background: #ffffff;
+
+    border: 1px solid #e2e8e4;
+
+    border-radius: 19px;
+
+    padding: 28px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 8px 30px rgba(31, 56, 48, 0.035);
+}
+
+.avipd-main-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.7fr)
+        minmax(330px, 0.8fr);
+
+    gap: 25px;
+
+    margin-bottom: 0;
+}
+
+.avipd-main-grid .avipd-card {
+    margin-bottom: 25px;
+}
+
+.avipd-card-heading {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 22px;
+}
+
+.avipd-card-heading h3 {
+    margin: 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+
+    font-weight: 600;
+}
+
+.avipd-card-heading h3 svg {
+    margin-right: 7px;
+
+    color: #9b7638;
+
+    vertical-align: -2px;
+}
+
+.avipd-card-heading p {
+    margin-top: 6px;
+
+    color: #87948f;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+.avipd-main-image {
+    width: 100%;
+    height: 350px;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #eef2ef;
+
+    border: 1px solid #e1e8e4;
+}
+
+.avipd-main-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+.avipd-thumbnail-row {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 13px;
+}
+
+.avipd-thumbnail {
+    width: 76px;
+    height: 60px;
+
+    padding: 0;
+
+    overflow: hidden;
+
+    border: 2px solid transparent;
+
+    border-radius: 8px;
+
+    background: #f1f4f2;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.avipd-thumbnail img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+.avipd-thumbnail:hover {
+    border-color: #c6a15b;
+}
+
+.avipd-thumbnail-active {
+    border-color: #c6a15b;
+
+    box-shadow:
+        0 0 0 2px rgba(198, 161, 91, 0.12);
+}
+
+.avipd-no-images {
+    min-height: 350px;
+
+    background: #f7f9f7;
+
+    border: 1px dashed #d6dfda;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+
+    color: #899b95;
+}
+
+.avipd-no-images svg {
+    font-size: 38px;
+
+    color: #c6a15b;
+
+    margin-bottom: 12px;
+}
+
+.avipd-no-images strong {
+    color: #52645c;
+
+    font-size: 14px;
+}
+
+.avipd-no-images span {
+    margin-top: 5px;
+
+    color: #899b95;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   INFORMATION
+========================================================= */
+
+.avipd-information-list {
+    border-top: 1px solid #edf1ee;
+}
+
+.avipd-information-item {
+    min-height: 57px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom: 1px solid #edf1ee;
+}
+
+.avipd-information-item span {
+    color: #7c8984;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.avipd-information-item strong {
+    text-align: right;
+
+    color: #30443c;
+
+    font-size: 13px;
+}
+
+.avipd-price-item strong {
+    color: #9b7638;
+
+    font-size: 22px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.avipd-description {
+    background: #f7f9f7;
+
+    border-left: 3px solid #c6a15b;
+
+    border-radius: 10px;
+
+    padding: 20px;
+}
+
+.avipd-description p,
+.avipd-itinerary p {
+    margin: 0;
+
+    color: #5e7068;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    white-space: pre-line;
+}
+
+.avipd-empty-value {
+    color: #9aa7a2;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   HOTEL / DETAIL GRID
+========================================================= */
+
+.avipd-detail-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.avipd-detail-box {
+    background: #fafcfb;
+
+    border: 1px solid #e1e8e4;
+
+    border-radius: 11px;
+
+    padding: 17px;
+}
+
+.avipd-detail-box span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #899b95;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+}
+
+.avipd-detail-box strong {
+    color: #30443c;
+
+    font-size: 14px;
+}
+
+.avipd-detail-full {
+    grid-column: 1 / -1;
+}
+
+.avipd-detail-box p {
+    margin: 0;
+
+    color: #60716a;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    white-space: pre-line;
+}
+
+.avipd-rating-value {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+.avipd-rating-value svg {
+    color: #c6a15b;
+}
+
+
+/* =========================================================
+   EXPERIENCE
+========================================================= */
+
+.avipd-experience-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.avipd-experience-box {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    padding: 18px;
+
+    background: #fafcfb;
+
+    border: 1px solid #e1e8e4;
+
+    border-radius: 11px;
+}
+
+.avipd-experience-icon {
+    width: 40px;
+    height: 40px;
+
+    min-width: 40px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+
+    font-size: 18px;
+}
+
+.avipd-experience-box span {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #30443c;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+.avipd-experience-box p {
+    margin: 0;
+
+    color: #667870;
+
+    font-size: 12px;
+
+    line-height: 1.65;
+
+    white-space: pre-line;
+}
+
+
+/* =========================================================
+   ITINERARY
+========================================================= */
+
+.avipd-itinerary {
+    background: #f7f9f7;
+
+    border-radius: 11px;
+
+    border-left: 3px solid #c6a15b;
+
+    padding: 20px;
+}
+
+
+/* =========================================================
+   SETTINGS
+========================================================= */
+
+.avipd-settings-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.avipd-setting-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 17px;
+
+    background: #fafcfb;
+
+    border: 1px solid #e1e8e4;
+
+    border-radius: 11px;
+}
+
+.avipd-setting-icon {
+    width: 42px;
+    height: 42px;
+
+    min-width: 42px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+
+    font-size: 19px;
+}
+
+.avipd-setting-item span {
+    display: block;
+
+    color: #899b95;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+.avipd-setting-item strong {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #30443c;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   BOTTOM
+========================================================= */
+
+.avipd-bottom-action {
+    display: flex;
+
+    justify-content: flex-start;
+
+    padding-top: 0;
+}
+
+
+/* =========================================================
+   LOADING / ERROR
+========================================================= */
+
+.avipd-loading-page,
+.avipd-error-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f5f7f4;
+
+    font-family: "Inter", sans-serif;
+}
+
+.avipd-loading-box,
+.avipd-error-box {
+    width: 440px;
+
+    padding: 45px 35px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8e4;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 40px rgba(31, 56, 48, 0.06);
+}
+
+.avipd-loading-icon,
+.avipd-error-icon {
+    font-size: 46px;
+
+    color: #c6a15b;
+
+    margin-bottom: 15px;
+}
+
+.avipd-error-icon {
+    color: #a45d53;
+}
+
+.avipd-loading-box h2,
+.avipd-error-box h2 {
+    margin: 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+}
+
+.avipd-loading-box p,
+.avipd-error-box p {
+    margin-top: 10px;
+
+    color: #718079;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    .avipd-sidebar {
+        width: 320px;
+        min-width: 320px;
+    }
+
+    .avipd-main {
+        width: calc(100% - 320px);
+
+        margin-left: 320px;
+
+        padding: 45px 55px 55px;
+    }
+
+    .avipd-header h1 {
+        font-size: 48px;
+    }
+
+    .avipd-header-description {
+        font-size: 17px;
+    }
+
+    .avipd-card {
+        padding: 30px;
+    }
+
+    .avipd-package-header {
+        padding: 30px;
+    }
+}
+
+
+@media (max-width: 1400px) {
+
+    .avipd-sidebar {
+        width: 270px;
+        min-width: 270px;
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .avipd-main {
+        width: calc(100% - 270px);
+
+        margin-left: 270px;
+
+        padding: 35px 30px 45px;
+    }
+
+    .avipd-main-grid {
+        grid-template-columns:
+            minmax(0, 1.5fr)
+            minmax(300px, 0.85fr);
+    }
+}
+
+
+@media (max-width: 1100px) {
+
+    .avipd-sidebar {
+        width: 235px;
+        min-width: 235px;
+
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .avipd-main {
+        width: calc(100% - 235px);
+
+        margin-left: 235px;
+
+        padding: 30px 22px 40px;
+    }
+
+    .avipd-brand-text h2 {
+        font-size: 22px;
+    }
+
+    .avipd-brand-text span {
+        font-size: 16px;
+    }
+
+    .avipd-nav-item {
+        font-size: 14px;
+
+        gap: 12px;
+    }
+
+    .avipd-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avipd-detail-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .avipd-page {
+        display: block;
+    }
+
+    .avipd-sidebar {
+        position: relative;
+
+        width: 100%;
+        min-width: 100%;
+
+        height: auto;
+        min-height: auto;
+
+        padding: 20px;
+    }
+
+    .avipd-brand {
+        margin-bottom: 25px;
+    }
+
+    .avipd-navigation {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .avipd-second-heading {
+        grid-column: 1 / -1;
+    }
+
+    .avipd-sidebar-bottom {
+        margin-top: 25px;
+    }
+
+    .avipd-main {
+        width: 100%;
+
+        margin-left: 0;
+
+        padding: 30px 20px 40px;
+    }
+
+    .avipd-header {
+        flex-direction: column;
+    }
+
+    .avipd-package-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .avipd-package-statuses {
+        justify-content: flex-start;
+    }
+
+    .avipd-experience-grid,
+    .avipd-settings-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .avipd-main {
+        padding: 25px 15px 30px;
+    }
+
+    .avipd-brand {
+        padding: 0 5px;
+    }
+
+    .avipd-brand-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .avipd-brand-text h2 {
+        font-size: 22px;
+    }
+
+    .avipd-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .avipd-nav-item {
+        height: 54px;
+
+        font-size: 15px;
+    }
+
+    .avipd-header h1 {
+        font-size: 34px;
+    }
+
+    .avipd-header-description {
+        font-size: 14px;
+    }
+
+    .avipd-header-admin {
+        display: none;
+    }
+
+    .avipd-action-bar {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .avipd-return-button,
+    .avipd-edit-button,
+    .avipd-back-button {
+        width: 100%;
+    }
+
+    .avipd-package-header {
+        padding: 22px;
+    }
+
+    .avipd-package-heading h2 {
+        font-size: 23px;
+    }
+
+    .avipd-card {
+        padding: 20px;
+    }
+
+    .avipd-card-heading h3 {
+        font-size: 22px;
+    }
+
+    .avipd-main-image {
+        height: 260px;
+    }
+
+    .avipd-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avipd-detail-full {
+        grid-column: auto;
+    }
+
+    .avipd-information-item {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 5px;
+
+        padding: 12px 0;
+    }
+
+    .avipd-information-item strong {
+        text-align: left;
+    }
+
+    .avipd-loading-box,
+    .avipd-error-box {
+        width: calc(100% - 30px);
+
+        padding: 35px 25px;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .avipd-header h1 {
+        font-size: 30px;
+    }
+
+    .avipd-package-heading {
+        align-items: flex-start;
+    }
+
+    .avipd-package-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .avipd-package-heading h2 {
+        font-size: 21px;
+    }
+
+    .avipd-card {
+        padding: 17px;
+    }
+
+    .avipd-card-heading h3 {
+        font-size: 20px;
+    }
+}
+/* =========================================================
+   AVIORA ADMIN PACKAGE DETAILS
+   DARK MODE ADD-ON
+   APPEND ONLY - DO NOT REMOVE EXISTING CSS
+========================================================= */
+
+
+/* =========================================================
+   MAIN PAGE
+========================================================= */
+
+.admin-dark .avipd-page {
+    background: #111816;
+    color: #e8eee9;
+}
+
+.admin-dark .avipd-main {
+    background: #111816;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.admin-dark .avipd-sidebar {
+    background: #102a26;
+    color: #edf2ef;
+
+    box-shadow:
+        8px 0 30px rgba(0, 0, 0, 0.25);
+}
+
+.admin-dark .avipd-brand-text h2 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avipd-brand-text span {
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-menu-heading {
+    color: #71817a;
+}
+
+.admin-dark .avipd-nav-item {
+    color: #aebbb5;
+}
+
+.admin-dark .avipd-nav-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f1f4f1;
+}
+
+.admin-dark .avipd-nav-active {
+    background: #c6a15b;
+    color: #102a26 !important;
+}
+
+.admin-dark .avipd-nav-active:hover {
+    background: #d2b16f;
+    color: #102a26 !important;
+}
+
+.admin-dark .avipd-sidebar-bottom {
+    border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.admin-dark .avipd-user-avatar {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avipd-user-details h4 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipd-user-details span {
+    color: #7f9088;
+}
+
+.admin-dark .avipd-logout {
+    color: #aebbb5;
+}
+
+.admin-dark .avipd-logout:hover {
+    background: rgba(198, 161, 91, 0.10);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-dark .avipd-header {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avipd-breadcrumb {
+    color: #7f8d86;
+}
+
+.admin-dark .avipd-breadcrumb span {
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-header h1 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avipd-header-description {
+    color: #899790;
+}
+
+.admin-dark .avipd-header-avatar {
+    background: #193f36;
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-header-admin strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avipd-header-admin small {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   ACTION BAR
+========================================================= */
+
+.admin-dark .avipd-return-button,
+.admin-dark .avipd-back-button {
+    background: #1b2521;
+    color: #aebbb5;
+    border-color: #34413b;
+}
+
+.admin-dark .avipd-return-button:hover,
+.admin-dark .avipd-back-button:hover {
+    background: #222d28;
+    border-color: #c6a15b;
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-edit-button {
+    background: #c6a15b;
+    color: #102a26;
+    border-color: #c6a15b;
+}
+
+.admin-dark .avipd-edit-button:hover {
+    background: #d2b16f;
+    border-color: #d2b16f;
+}
+
+
+/* =========================================================
+   PACKAGE HEADER
+========================================================= */
+
+.admin-dark .avipd-package-header {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avipd-package-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-package-code {
+    color: #7f8d86;
+}
+
+.admin-dark .avipd-package-heading h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipd-package-meta span {
+    color: #899790;
+}
+
+.admin-dark .avipd-package-meta svg {
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-active-status {
+    background: rgba(78, 156, 114, 0.14);
+    color: #67ae97;
+}
+
+.admin-dark .avipd-inactive-status {
+    background: rgba(180, 102, 102, 0.14);
+    color: #d48679;
+}
+
+.admin-dark .avipd-featured-status {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.admin-dark .avipd-card {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avipd-card-heading h3 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipd-card-heading h3 svg {
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-card-heading p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+.admin-dark .avipd-main-image {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avipd-thumbnail {
+    background: #202a26;
+}
+
+.admin-dark .avipd-thumbnail:hover {
+    border-color: #c6a15b;
+}
+
+.admin-dark .avipd-thumbnail-active {
+    border-color: #c6a15b;
+
+    box-shadow:
+        0 0 0 2px rgba(198, 161, 91, 0.12);
+}
+
+.admin-dark .avipd-no-images {
+    background: #151e1b;
+    border-color: #3a4741;
+    color: #7f8d86;
+}
+
+.admin-dark .avipd-no-images svg {
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-no-images strong {
+    color: #cbd6d0;
+}
+
+.admin-dark .avipd-no-images span {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   INFORMATION
+========================================================= */
+
+.admin-dark .avipd-information-list {
+    border-top-color: #303b36;
+}
+
+.admin-dark .avipd-information-item {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avipd-information-item span {
+    color: #899790;
+}
+
+.admin-dark .avipd-information-item strong {
+    color: #dce5df;
+}
+
+.admin-dark .avipd-price-item strong {
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.admin-dark .avipd-description {
+    background: #151e1b;
+    border-left-color: #c6a15b;
+}
+
+.admin-dark .avipd-description p,
+.admin-dark .avipd-itinerary p {
+    color: #aebbb5;
+}
+
+.admin-dark .avipd-empty-value {
+    color: #718078;
+}
+
+
+/* =========================================================
+   HOTEL / DETAIL GRID
+========================================================= */
+
+.admin-dark .avipd-detail-box {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avipd-detail-box span {
+    color: #7f8d86;
+}
+
+.admin-dark .avipd-detail-box strong {
+    color: #dce5df;
+}
+
+.admin-dark .avipd-detail-box p {
+    color: #9eada6;
+}
+
+.admin-dark .avipd-rating-value svg {
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   EXPERIENCE
+========================================================= */
+
+.admin-dark .avipd-experience-box {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avipd-experience-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-experience-box span {
+    color: #dce5df;
+}
+
+.admin-dark .avipd-experience-box p {
+    color: #9eada6;
+}
+
+
+/* =========================================================
+   ITINERARY
+========================================================= */
+
+.admin-dark .avipd-itinerary {
+    background: #151e1b;
+    border-left-color: #c6a15b;
+}
+
+
+/* =========================================================
+   SETTINGS
+========================================================= */
+
+.admin-dark .avipd-setting-item {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avipd-setting-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-setting-item span {
+    color: #7f8d86;
+}
+
+.admin-dark .avipd-setting-item strong {
+    color: #dce5df;
+}
+
+
+/* =========================================================
+   LOADING / ERROR
+========================================================= */
+
+.admin-dark .avipd-loading-page,
+.admin-dark .avipd-error-page {
+    background: #111816;
+}
+
+.admin-dark .avipd-loading-box,
+.admin-dark .avipd-error-box {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.30);
+}
+
+.admin-dark .avipd-loading-icon {
+    color: #d3b36a;
+}
+
+.admin-dark .avipd-error-icon {
+    color: #d48679;
+}
+
+.admin-dark .avipd-loading-box h2,
+.admin-dark .avipd-error-box h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipd-loading-box p,
+.admin-dark .avipd-error-box p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   DARK MODE SCROLLBAR
+========================================================= */
+
+.admin-dark .avipd-main::-webkit-scrollbar,
+.admin-dark .avipd-sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.admin-dark .avipd-main::-webkit-scrollbar-track,
+.admin-dark .avipd-sidebar::-webkit-scrollbar-track {
+    background: #111816;
+}
+
+.admin-dark .avipd-main::-webkit-scrollbar-thumb,
+.admin-dark .avipd-sidebar::-webkit-scrollbar-thumb {
+    background: #34413b;
+    border-radius: 10px;
+}
+
+.admin-dark .avipd-main::-webkit-scrollbar-thumb:hover,
+.admin-dark .avipd-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+/* =====================================================
+   HOTEL INFORMATION LAYOUT
+===================================================== */
+
+.avipd-hotel-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+
+/* =====================================================
+   HOTEL IMAGE
+===================================================== */
+
+.avipd-hotel-image-wrapper {
+    width: 280px;
+    height: 260px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #f5f7f9;
+}
+
+.avipd-hotel-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avipd-no-hotel-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #8a939b;
+}
+
+.avipd-no-hotel-image svg {
+    font-size: 42px;
+}
+
+
+/* =====================================================
+   HOTEL DETAILS
+===================================================== */
+
+.avipd-hotel-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.avipd-detail-box {
+    padding: 18px;
+    border-radius: 12px;
+    background: #f7f8fa;
+    border: 1px solid #e8ebee;
+}
+
+.avipd-detail-box span {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #7b858e;
+    margin-bottom: 7px;
+}
+
+.avipd-detail-box strong {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    color: #1d252c;
+}
+
+.avipd-detail-box p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4f5962;
+}
+
+.avipd-rating-value svg {
+    font-size: 17px;
+}
+
+
+/* Facilities takes full width */
+.avipd-detail-full {
+    grid-column: 1 / -1;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 800px) {
+
+    .avipd-hotel-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .avipd-hotel-image-wrapper {
+        width: 280px;
+        height: 240px;
+        margin: 0 auto;
+    }
+
+    .avipd-hotel-details {
+        grid-template-columns: 1fr;
+    }
+
+    .avipd-detail-full {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .avipd-hotel-image-wrapper {
+        width: 100%;
+        max-width: 280px;
+        height: 230px;
+    }
+}

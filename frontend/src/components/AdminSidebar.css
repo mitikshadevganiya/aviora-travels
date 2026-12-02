@@ -1,0 +1,629 @@
+/* =========================================================
+   AVIORA TRAVELS
+   ADMIN SIDEBAR
+   GREEN + GOLD LUXURY THEME
+========================================================= */
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.avi-sidebar { 
+    width: 300px; 
+    min-width: 300px; 
+    height: 100vh; 
+    min-height: 100vh; 
+
+    background: #102a26; 
+    color: #ffffff; 
+
+    padding: 35px 22px 25px; 
+
+    display: flex; 
+    flex-direction: column; 
+
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+
+    overflow-y: auto; 
+    overflow-x: hidden; 
+
+    box-shadow: 8px 0 30px rgba(16, 42, 38, 0.08); 
+    z-index: 1000; 
+
+    box-sizing: border-box;
+}
+
+
+/* SIDEBAR SCROLLBAR */
+
+.avi-sidebar::-webkit-scrollbar {
+    width: 10px;
+}
+
+.avi-sidebar::-webkit-scrollbar-track {
+    background: #102a26;
+}
+
+.avi-sidebar::-webkit-scrollbar-thumb {
+    background: #c6a15b;
+    border-radius: 10px;
+}
+
+.avi-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #d2b16f;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.avi-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 0 12px;
+
+    margin-bottom: 55px;
+}
+
+
+.avi-brand-icon {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-size: 30px;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.2);
+}
+
+
+.avi-brand-text h2 {
+    color: #ffffff;
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    line-height: 1;
+}
+
+
+.avi-brand-text span {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #c6a15b;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   MENU HEADING
+========================================================= */
+
+.avi-menu-heading {
+    padding: 0 15px;
+
+    margin-bottom: 15px;
+
+    color: #80918b;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.avi-second-heading {
+    margin-top: 38px;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.avi-navigation {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.avi-nav-item {
+    height: 58px;
+
+    padding: 0 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+
+    border-radius: 12px;
+
+    color: #bdcbc6;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+
+.avi-nav-item svg {
+    width: 22px;
+    height: 22px;
+
+    flex-shrink: 0;
+}
+
+
+.avi-nav-item:hover {
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+
+    transform: translateX(3px);
+}
+
+
+.avi-nav-active {
+    background: #c6a15b;
+
+    color: #102a26;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.15);
+}
+
+
+.avi-nav-active:hover {
+    background: #d2b16f;
+
+    color: #102a26;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+========================================================= */
+
+.avi-sidebar-bottom {
+    margin-top: auto;
+
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.avi-admin-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 10px;
+}
+
+
+.avi-user-avatar {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 18px;
+
+    font-weight: 800;
+}
+
+
+.avi-user-details h4 {
+    font-size: 15px;
+
+    color: #ffffff;
+}
+
+
+.avi-user-details span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #899b95;
+
+    font-size: 12px;
+}
+
+
+.avi-logout {
+    height: 50px;
+
+    margin-top: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 0 14px;
+
+    color: #bdcbc6;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+
+.avi-logout svg {
+    font-size: 20px;
+}
+
+
+.avi-logout:hover {
+    background: rgba(198,161,91,0.1);
+
+    color: #c6a15b;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    .avi-sidebar {
+        width: 320px;
+
+        min-width: 320px;
+    }
+
+}
+
+
+/* =========================================================
+   1400px
+========================================================= */
+
+@media (max-width: 1400px) {
+
+    .avi-sidebar {
+        width: 270px;
+
+        min-width: 270px;
+    }
+
+}
+
+
+/* =========================================================
+   1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .avi-sidebar {
+        width: 235px;
+
+        min-width: 235px;
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+    }
+
+
+    .avi-brand-text h2 {
+        font-size: 22px;
+    }
+
+
+    .avi-brand-text span {
+        font-size: 16px;
+    }
+
+
+    .avi-nav-item {
+        font-size: 14px;
+
+        gap: 12px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .avi-sidebar {
+        width: 100%;
+
+        min-width: 100%;
+
+        height: auto;
+
+        min-height: auto;
+
+        position: relative;
+
+        padding: 20px;
+    }
+
+
+    .avi-brand {
+        margin-bottom: 25px;
+    }
+
+
+    .avi-navigation {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .avi-second-heading {
+        grid-column: 1 / -1;
+    }
+
+
+    .avi-sidebar-bottom {
+        margin-top: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .avi-brand {
+        padding: 0 5px;
+    }
+
+
+    .avi-brand-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+
+    .avi-brand-text h2 {
+        font-size: 22px;
+    }
+
+
+    .avi-navigation {
+        grid-template-columns: 1fr;
+    }
+
+
+    .avi-nav-item {
+        height: 54px;
+
+        font-size: 15px;
+    }
+
+}
+
+/* =========================================================
+   ADMIN DARK MODE
+   ADD THIS AT THE VERY BOTTOM
+   EXISTING SIDEBAR CSS ABOVE IS UNCHANGED
+========================================================= */
+
+.admin-dark .avi-sidebar {
+    background: #111816;
+    color: #edf2ef;
+
+    box-shadow:
+        8px 0 30px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================================
+   DARK MODE SCROLLBAR
+========================================================= */
+
+.admin-dark .avi-sidebar::-webkit-scrollbar-track {
+    background: #111816;
+}
+
+.admin-dark .avi-sidebar::-webkit-scrollbar-thumb {
+    background: #c6a15b;
+}
+
+.admin-dark .avi-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #d2b16f;
+}
+
+
+/* =========================================================
+   DARK MODE BRAND
+========================================================= */
+
+.admin-dark .avi-brand-text h2 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avi-brand-text span {
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   DARK MODE MENU HEADING
+========================================================= */
+
+.admin-dark .avi-menu-heading {
+    color: #71817a;
+}
+
+
+/* =========================================================
+   DARK MODE NAVIGATION
+========================================================= */
+
+.admin-dark .avi-nav-item {
+    color: #aebbb5;
+}
+
+.admin-dark .avi-nav-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f1f4f1;
+}
+
+.admin-dark .avi-nav-active {
+    background: #c6a15b;
+    color: #102a26;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.18);
+}
+
+.admin-dark .avi-nav-active:hover {
+    background: #d2b16f;
+    color: #102a26;
+}
+
+
+/* =========================================================
+   DARK MODE SIDEBAR BOTTOM
+========================================================= */
+
+.admin-dark .avi-sidebar-bottom {
+    border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+
+/* =========================================================
+   DARK MODE ADMIN USER
+========================================================= */
+
+.admin-dark .avi-user-avatar {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avi-user-details h4 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-user-details span {
+    color: #7f9088;
+}
+
+
+/* =========================================================
+   DARK MODE LOGOUT
+========================================================= */
+
+.admin-dark .avi-logout {
+    color: #aebbb5;
+}
+
+.admin-dark .avi-logout:hover {
+    background: rgba(198, 161, 91, 0.10);
+    color: #d3b36a;
+}
+@media (min-width: 1600px) {
+    .admin-main-content {
+        margin-left: 320px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .admin-main-content {
+        margin-left: 270px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .admin-main-content {
+        margin-left: 235px;
+    }
+}
+
+@media (max-width: 800px) {
+    .admin-main-content {
+        margin-left: 0;
+    }
+}
+@media (max-width: 800px) {
+
+    .avi-sidebar { 
+        width: 100%; 
+        min-width: 100%; 
+
+        height: auto; 
+        min-height: auto; 
+
+        position: relative;
+        top: auto;
+        left: auto;
+
+        padding: 20px; 
+    }
+
+}

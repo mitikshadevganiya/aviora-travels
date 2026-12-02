@@ -1,0 +1,1294 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* =========================================
+   IMPORT SAME ADMIN DASHBOARD DESIGN
+========================================= */
+
+@import "./AdminDashboard.css";
+
+
+/* =========================================
+   PAYMENT STATISTICS
+========================================= */
+
+.avi-payment-statistics {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 22px;
+
+    margin-bottom: 28px;
+}
+
+
+.avi-payment-stat-card {
+    min-height: 125px;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8e4;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    box-shadow:
+        0 8px 30px rgba(31, 56, 48, 0.04);
+}
+
+
+.avi-payment-stat-icon {
+    width: 58px;
+    height: 58px;
+
+    min-width: 58px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+
+    font-size: 25px;
+}
+
+
+.avi-paid-icon {
+    background: #e5f1ec;
+
+    color: #2d6a5b;
+}
+
+
+.avi-pending-icon {
+    background: #f5eddc;
+
+    color: #a47d35;
+}
+
+
+.avi-revenue-icon {
+    background: #e8efeb;
+
+    color: #2d6a5b;
+}
+
+
+.avi-payment-stat-card span {
+    display: block;
+
+    color: #7c8984;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+
+.avi-payment-stat-card strong {
+    display: block;
+
+    margin-top: 7px;
+
+    color: #16352f;
+
+    font-size: 28px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   PAYMENT HISTORY
+========================================= */
+
+.avi-payment-history-section {
+    margin-bottom: 30px;
+}
+
+
+.avi-payment-history-card {
+    padding: 30px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8e4;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 30px rgba(31, 56, 48, 0.035);
+}
+
+
+/* =========================================
+   REFRESH BUTTON
+========================================= */
+
+.avi-payment-refresh {
+    height: 48px;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    border: 1px solid #c6a15b;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: #8d6a32;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+
+.avi-payment-refresh:hover {
+    background: #c6a15b;
+
+    color: #16352f;
+}
+
+
+.avi-payment-refresh svg {
+    font-size: 18px;
+}
+
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.avi-payment-search {
+    width: 370px;
+
+    height: 60px;
+
+    margin-top: 30px;
+
+    margin-bottom: 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 0 20px;
+
+    background: #fafcfb;
+
+    border: 1px solid #dbe3df;
+
+    border-radius: 13px;
+}
+
+
+.avi-payment-search svg {
+    color: #82918b;
+
+    font-size: 21px;
+}
+
+
+.avi-payment-search input {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #253a34;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 15px;
+}
+
+
+/* =========================================
+   TABLE WRAPPER
+   SAME HORIZONTAL SCROLLBAR STYLE
+========================================= */
+
+.avi-payment-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    padding-bottom: 12px;
+}
+
+
+/* SCROLLBAR */
+
+.avi-payment-table-wrapper::-webkit-scrollbar {
+    height: 12px;
+}
+
+
+.avi-payment-table-wrapper::-webkit-scrollbar-track {
+    background: #edf0ee;
+
+    border-radius: 20px;
+}
+
+
+.avi-payment-table-wrapper::-webkit-scrollbar-thumb {
+    background: #7d8585;
+
+    border-radius: 20px;
+}
+
+
+.avi-payment-table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #596462;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.avi-payment-table-head,
+.avi-payment-table-row {
+    min-width: 1250px;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1.8fr
+        1.7fr
+        1.2fr
+        1.1fr
+        1.1fr
+        1.1fr
+        70px;
+
+    align-items: center;
+
+    column-gap: 18px;
+}
+
+
+.avi-payment-table-head {
+    min-height: 58px;
+
+    padding: 0 22px;
+
+    background: #f5f7f5;
+
+    border-radius: 11px;
+
+    color: #73817c;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   TABLE ROW
+========================================= */
+
+.avi-payment-table-row {
+    min-height: 95px;
+
+    padding: 15px 22px;
+
+    border-bottom: 1px solid #edf1ee;
+
+    color: #5f7069;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+
+.avi-payment-table-row:hover {
+    background: #fafcfb;
+}
+
+
+.avi-payment-table-row:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   BOOKING NUMBER
+========================================= */
+
+.avi-booking-number {
+    color: #2d6a5b;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   CUSTOMER
+========================================= */
+
+.avi-payment-customer {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+}
+
+
+.avi-payment-avatar {
+    width: 46px;
+    height: 46px;
+
+    min-width: 46px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #e9f0ed;
+
+    color: #2d6a5b;
+
+    font-size: 15px;
+
+    font-weight: 800;
+}
+
+
+.avi-payment-customer strong {
+    display: block;
+
+    color: #263b34;
+
+    font-size: 14px;
+}
+
+
+.avi-payment-customer small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #9aa6a1;
+
+    font-size: 11px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    max-width: 180px;
+}
+
+
+/* =========================================
+   AMOUNT
+========================================= */
+
+.avi-payment-amount {
+    color: #16352f;
+
+    font-size: 15px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   PAYMENT STATUS
+========================================= */
+
+.avi-payment-paid,
+.avi-payment-pending,
+.avi-payment-failed {
+    width: fit-content;
+
+    padding: 8px 13px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    text-transform: capitalize;
+}
+
+
+.avi-payment-paid {
+    background: #e5f1ec;
+
+    color: #2d6a5b;
+}
+
+
+.avi-payment-pending {
+    background: #f5eddc;
+
+    color: #a47d35;
+}
+
+
+.avi-payment-failed {
+    background: #f4e5e2;
+
+    color: #a85b50;
+}
+
+
+/* =========================================
+   BOOKING STATUS
+========================================= */
+
+.avi-booking-confirmed,
+.avi-booking-pending {
+    width: fit-content;
+
+    padding: 8px 13px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+}
+
+
+.avi-booking-confirmed {
+    background: #e5f1ec;
+
+    color: #2d6a5b;
+}
+
+
+.avi-booking-pending {
+    background: #f5eddc;
+
+    color: #a47d35;
+}
+
+
+/* =========================================
+   VIEW BUTTON
+========================================= */
+
+.avi-payment-view {
+    width: 44px;
+    height: 44px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #edf2ef;
+
+    color: #49635b;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.avi-payment-view:hover {
+    background: #c6a15b;
+
+    color: #16352f;
+}
+
+
+.avi-payment-view svg {
+    font-size: 19px;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.avi-payment-loading {
+    min-width: 1250px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    color: #89968f;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .avi-payment-statistics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .avi-payment-statistics {
+        grid-template-columns: 1fr;
+    }
+
+
+    .avi-payment-history-card {
+        padding: 20px;
+    }
+
+
+    .avi-payment-search {
+        width: 100%;
+    }
+
+
+    .avi-card-heading {
+        flex-direction: column;
+    }
+
+}
+/* =========================================================
+   AVIORA ADMIN PAYMENTS
+   DARK MODE ADD-ON
+   APPEND ONLY - DO NOT REMOVE EXISTING CSS
+========================================================= */
+
+
+/* =========================================================
+   MAIN PAYMENT PAGE
+========================================================= */
+
+.admin-dark .avi-payment-statistics,
+.admin-dark .avi-payment-history-section {
+    color: #e8eee9;
+}
+
+
+/* =========================================================
+   PAYMENT STATISTICS
+========================================================= */
+
+.admin-dark .avi-payment-stat-card {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avi-payment-stat-card span {
+    color: #899790;
+}
+
+.admin-dark .avi-payment-stat-card strong {
+    color: #edf2ef;
+}
+
+
+/* STAT ICON */
+
+.admin-dark .avi-payment-stat-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avi-paid-icon {
+    background: rgba(45, 106, 91, 0.18);
+    color: #67ae97;
+}
+
+.admin-dark .avi-pending-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avi-revenue-icon {
+    background: rgba(45, 106, 91, 0.18);
+    color: #67ae97;
+}
+
+
+/* =========================================================
+   PAYMENT HISTORY CARD
+========================================================= */
+
+.admin-dark .avi-payment-history-card {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================================
+   REFRESH BUTTON
+========================================================= */
+
+.admin-dark .avi-payment-refresh {
+    background: #1b2521;
+    border-color: #c6a15b;
+    color: #d3b36a;
+}
+
+.admin-dark .avi-payment-refresh:hover {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.admin-dark .avi-payment-search {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-payment-search svg {
+    color: #7f8d86;
+}
+
+.admin-dark .avi-payment-search input {
+    color: #dce5df;
+}
+
+.admin-dark .avi-payment-search input::placeholder {
+    color: #718078;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER / SCROLLBAR
+========================================================= */
+
+.admin-dark .avi-payment-table-wrapper::-webkit-scrollbar-track {
+    background: #111816;
+}
+
+.admin-dark .avi-payment-table-wrapper::-webkit-scrollbar-thumb {
+    background: #34413b;
+    border-radius: 20px;
+}
+
+.admin-dark .avi-payment-table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.admin-dark .avi-payment-table-head {
+    background: #151e1b;
+    color: #899790;
+}
+
+
+/* =========================================================
+   TABLE ROW
+========================================================= */
+
+.admin-dark .avi-payment-table-row {
+    border-bottom-color: #303b36;
+    color: #aebbb5;
+}
+
+.admin-dark .avi-payment-table-row:hover {
+    background: #151e1b;
+}
+
+
+/* =========================================================
+   BOOKING NUMBER
+========================================================= */
+
+.admin-dark .avi-booking-number {
+    color: #67ae97;
+}
+
+
+/* =========================================================
+   CUSTOMER
+========================================================= */
+
+.admin-dark .avi-payment-avatar {
+    background: rgba(45, 106, 91, 0.18);
+    color: #67ae97;
+}
+
+.admin-dark .avi-payment-customer strong {
+    color: #dce5df;
+}
+
+.admin-dark .avi-payment-customer small {
+    color: #718078;
+}
+
+
+/* =========================================================
+   PAYMENT AMOUNT
+========================================================= */
+
+.admin-dark .avi-payment-amount {
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   PAYMENT STATUS
+========================================================= */
+
+.admin-dark .avi-payment-paid {
+    background: rgba(78, 156, 114, 0.14);
+    color: #67ae97;
+}
+
+.admin-dark .avi-payment-pending {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avi-payment-failed {
+    background: rgba(180, 102, 102, 0.14);
+    color: #d48679;
+}
+
+
+/* =========================================================
+   BOOKING STATUS
+========================================================= */
+
+.admin-dark .avi-booking-confirmed {
+    background: rgba(78, 156, 114, 0.14);
+    color: #67ae97;
+}
+
+.admin-dark .avi-booking-pending {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   VIEW BUTTON
+========================================================= */
+
+.admin-dark .avi-payment-view {
+    background: #202a26;
+    color: #aebbb5;
+}
+
+.admin-dark .avi-payment-view:hover {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.admin-dark .avi-payment-loading {
+    color: #899790;
+}
+
+
+/* =========================================================
+   DARK SCROLLBAR
+========================================================= */
+
+.admin-dark .avi-payment-table-wrapper {
+    scrollbar-color: #34413b #111816;
+}
+
+
+/* =========================================================
+   MOBILE / RESPONSIVE DARK MODE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .admin-dark .avi-payment-stat-card {
+        background: #1b2521;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .admin-dark .avi-payment-history-card {
+        background: #1b2521;
+        border-color: #34413b;
+    }
+
+    .admin-dark .avi-payment-search {
+        background: #151e1b;
+    }
+
+}
+
+
+/* =========================================================
+   GENERAL TEXT OVERRIDES
+   Useful because AdminDashboard.css is imported above
+========================================================= */
+
+.admin-dark .avi-payment-history-card h1,
+.admin-dark .avi-payment-history-card h2,
+.admin-dark .avi-payment-history-card h3,
+.admin-dark .avi-payment-history-card h4 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-payment-history-card p {
+    color: #899790;
+}
+/* =========================================================
+   PAYMENT DETAILS MODAL
+========================================================= */
+
+.avi-payment-modal-overlay {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    z-index: 9999;
+
+    backdrop-filter: blur(5px);
+
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.avi-payment-modal {
+
+    width: min(720px, 100%);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.30);
+
+    animation: aviPaymentModalOpen 0.22s ease;
+
+}
+
+
+/* =========================================================
+   MODAL ANIMATION
+========================================================= */
+
+@keyframes aviPaymentModalOpen {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px) scale(0.97);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.avi-payment-modal-header {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    padding: 25px 28px 20px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+}
+
+
+.avi-payment-modal-label {
+
+    display: block;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: #8b6b2f;
+
+    margin-bottom: 5px;
+
+}
+
+
+.avi-payment-modal-header h2 {
+
+    margin: 0;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    color: #17251f;
+
+}
+
+
+/* =========================================================
+   CLOSE X
+========================================================= */
+
+.avi-payment-modal-close {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f1f3f2;
+
+    color: #26352f;
+
+    font-size: 25px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition: 0.2s ease;
+
+}
+
+
+.avi-payment-modal-close:hover {
+
+    background: #17251f;
+
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.avi-payment-modal-status {
+
+    padding: 18px 28px 5px;
+
+}
+
+
+/* =========================================================
+   DETAIL SECTION
+========================================================= */
+
+.avi-payment-detail-section {
+
+    padding: 20px 28px;
+
+    border-bottom: 1px solid #edf0ee;
+
+}
+
+
+.avi-payment-detail-section h3 {
+
+    margin: 0 0 16px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    color: #17251f;
+
+}
+
+
+/* =========================================================
+   DETAIL GRID
+========================================================= */
+
+.avi-payment-detail-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+
+.avi-payment-detail-item {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+
+.avi-payment-detail-item span {
+
+    font-size: 12px;
+
+    color: #7b8580;
+
+}
+
+
+.avi-payment-detail-item strong {
+
+    font-size: 14px;
+
+    color: #25342e;
+
+    word-break: break-word;
+
+}
+
+
+/* =========================================================
+   AMOUNT
+========================================================= */
+
+.avi-payment-modal-amount {
+
+    color: #8b6b2f !important;
+
+    font-size: 17px !important;
+
+}
+
+
+/* =========================================================
+   MODAL FOOTER
+========================================================= */
+
+.avi-payment-modal-footer {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    padding: 18px 28px 24px;
+
+}
+
+
+.avi-payment-modal-close-btn {
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 8px;
+
+    background: #17251f;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+
+.avi-payment-modal-close-btn:hover {
+
+    background: #8b6b2f;
+
+}
+
+
+/* =========================================================
+   PACKAGE / DESTINATION TEXT
+========================================================= */
+
+.avi-payment-package-name {
+
+    display: block;
+
+    max-width: 180px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .avi-payment-modal-overlay {
+
+        padding: 12px;
+
+    }
+
+
+    .avi-payment-modal {
+
+        max-height: 94vh;
+
+        border-radius: 14px;
+
+    }
+
+
+    .avi-payment-detail-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .avi-payment-modal-header {
+
+        padding: 20px;
+
+    }
+
+
+    .avi-payment-detail-section {
+
+        padding: 18px 20px;
+
+    }
+
+
+    .avi-payment-modal-footer {
+
+        padding: 16px 20px 20px;
+
+    }
+
+}

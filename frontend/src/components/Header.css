@@ -1,0 +1,432 @@
+/* =========================================================
+NAVBAR
+========================================================= */
+
+.nav-bar {
+display: flex;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 92px;
+justify-content: space-between;
+align-items: center;
+padding: 12px 3.2%;
+z-index: 1000;
+font-family: 'Poppins', sans-serif;
+transition: .6s ease;
+
+}
+
+/* =========================================================
+LIGHT NAVBAR
+========================================================= */
+
+.light-theme .nav-bar {
+background: #ffffff;
+box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+/* =========================================================
+DARK NAVBAR
+========================================================= */
+
+.dark-theme .nav-bar {
+background: #0b1f3a;
+box-shadow: 0 4px 18px rgba(255, 255, 255, .08);
+}
+
+/* =========================================================
+LOGO
+========================================================= */
+
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+min-width: 360px;
+cursor: pointer;
+text-decoration: none;
+}
+
+.logo img {
+width: 62px;
+height: 62px;
+
+
+object-fit: contain;
+border-radius: 50%;
+
+}
+
+.logo h2 {
+font-family: 'Poppins', sans-serif;
+font-size: 28px;
+font-weight: 700;
+color: #111111;
+white-space: nowrap;
+}
+
+.logo span {
+margin-left: 3px;
+font-family: 'Great Vibes', cursive;
+font-size: 45px;
+font-weight: 400;
+color: #577ee1 !important;
+}
+
+/* =========================================================
+DARK LOGO
+========================================================= */
+
+.dark-theme .logo h2 {
+color: #ffffff;
+}
+
+.dark-theme .logo span {
+color: #7ec8ff;
+}
+
+/* =========================================================
+NAVIGATION LINKS
+========================================================= */
+
+.nav-bar ul {
+display: flex;
+align-items: center;
+list-style: none;
+gap: 25px;
+margin: 0;
+padding: 0;
+word-wrap: nowrap;
+}
+
+.nav-bar ul li{
+    position: relative;
+}
+.nav-bar ul li a {
+position: relative;
+display: inline-block;
+text-decoration: none !important;
+font-size: 19px;
+font-weight: 500;
+transition: color .0s ease;
+color:#111111;
+padding: 8px 0;
+
+}
+
+.light-theme .nav-bar ul li a {
+color: #111111 !important;
+}
+
+.light-theme .nav-bar ul li a:hover{
+    color:#61a8ff !important;
+}
+
+.dark-theme .nav-bar ul li a {
+color: #ffffff !important;
+}
+
+.dark-theme .nav-bar ul li a:hover{
+    color: #7ec8ff !important;
+}
+
+.nav-bar ul li a:hover {
+color: #082c57;
+}
+
+.nav-bar ul li a::after{
+    content:"";
+    position: absolute;
+    left:0;
+    bottom: 0;
+    width:0;
+    height:3px;
+    border-radius: 10px;
+    background: #61a8ff;
+    transition: width 0.3s ease;
+}
+.light-theme .nav-bar ul li a:hover{
+    color:#1556a6;
+}
+
+.light-theme .nav-bar ul li a:hover::after{
+        width:100%;
+}
+
+.dark-theme .nav-bar ul li a:hover {
+    color: #7ec8ff !important;
+}
+
+.dark-theme .nav-bar ul li a:hover::after {
+    background: #7ec8ff;
+}
+/* =========================================================
+RIGHT BUTTONS
+========================================================= */
+
+.buttons {
+display: flex;
+align-items: center;
+gap: 28px;
+
+}
+
+/* =========================================================
+THEME BUTTON
+========================================================= */
+
+.theme-btn {
+width: 47px;
+height: 47px;
+border: 1px solid #dddddd;
+border-radius: 50%;
+background: #ffffff;
+color: #071d3a;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 23px;
+cursor: pointer;
+transition: all 0.3s ease;
+
+}
+
+.theme-btn:hover {
+transform: scale(1.08);
+}
+
+.dark-theme .theme-btn {
+background: #1b2d4d;
+color: #ffffff;
+border-color: #3b82f6;
+}
+
+/* =========================================================
+LOGIN
+========================================================= */
+
+.login {
+background: #0b1f3a !important;
+color: #ffffff !important;
+text-decoration: none;
+min-width: 120px;
+height: 48px;
+padding: 10px 22px;
+border: none;
+border-radius: 13px;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 9px;
+font-family: 'Poppins', sans-serif;
+font-size: 17px;
+font-weight: 600;
+cursor: pointer;
+transition: .3s ease;
+
+}
+
+.login:hover {
+background: #2563eb !important;
+transform: translateY(-2px);
+}
+
+.login-icon {
+font-size: 21px;
+}
+
+/* =========================================================
+DARK LOGIN
+========================================================= */
+
+.dark-theme .login {
+background: #ffffff !important;
+color: #0b1f3a !important;
+}
+
+.dark-theme .login:hover {
+background: #0e50a6;
+}
+
+/* =========================================================
+WISHLIST BUTTON
+========================================================= */
+
+.wishlist-btn {
+width: 50px;
+height: 50px;
+border: 1px solid #dddddd;
+border-radius: 50%;
+background: #ffffff;
+color: #071d3a;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 20px;
+cursor: pointer;
+transition: all 0.3s ease;
+
+}
+
+.wishlist-btn:hover {
+color: #ff3b6b;
+border-color: #ff3b6b;
+transform: scale(1.08);
+
+}
+
+/* =========================================================
+RESPONSIVE HEADER
+========================================================= */
+
+@media (max-width: 1200px) {
+
+
+.nav-bar {
+    padding: 12px 2%;
+}
+
+.logo {
+    min-width: 280px;
+}
+
+.logo h2 {
+    font-size: 23px;
+}
+
+.logo span {
+    font-size: 38px;
+}
+
+.nav-bar ul {
+    gap: 14px;
+}
+
+.nav-bar ul li a {
+    font-size: 14px;
+}
+
+
+}
+
+@media (max-width: 992px) {
+
+.nav-bar {
+    height: 80px;
+}
+
+.logo {
+    min-width: auto;
+}
+
+.logo img {
+    width: 52px;
+    height: 52px;
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.logo span {
+    font-size: 34px;
+}
+
+.nav-bar ul {
+    gap: 10px;
+}
+
+.nav-bar ul li a {
+    font-size: 12px;
+}
+
+.buttons {
+    gap: 12px;
+}
+
+.theme-btn {
+    width: 45px;
+    height: 45px;
+}
+
+.login {
+    min-width: 90px;
+    height: 43px;
+    font-size: 14px;
+}
+
+
+}
+
+@media (max-width: 700px) {
+
+
+.nav-bar {
+    height: 72px;
+    padding: 8px 15px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+}
+
+.logo h2 {
+    font-size: 17px;
+}
+
+.logo span {
+    font-size: 29px;
+}
+
+.nav-bar ul {
+    display: none;
+}
+
+.buttons {
+    gap: 8px;
+}
+
+.theme-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+}
+
+.login {
+    min-width: 75px;
+    height: 40px;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+.login-icon {
+    font-size: 17px;
+}
+
+
+}
+
+@media (max-width: 430px) {
+
+.logo h2 {
+    font-size: 15px;
+}
+
+.logo span {
+    font-size: 25px;
+}
+
+.login {
+    min-width: 65px;
+    padding: 7px 8px;
+}
+
+.login-icon {
+    display: none;
+}
+
+
+}

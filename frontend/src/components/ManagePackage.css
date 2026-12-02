@@ -1,0 +1,3011 @@
+/* =========================================================
+   AVIORA TRAVELS
+   MANAGE PACKAGES
+   UNIQUE PACKAGE MANAGEMENT CSS
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+.avipkg-page,
+.avipkg-page * {
+    box-sizing: border-box;
+}
+
+.avipkg-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: flex-start;
+
+    background: #f5f7f4;
+
+    color: #19332d;
+
+    font-family: "Inter", sans-serif;
+
+    overflow-x: hidden;
+}
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.avipkg-sidebar {
+    width: 300px;
+    min-width: 300px;
+
+    height: 100vh;
+    min-height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 35px 22px 25px;
+
+    background: #102a26;
+
+    color: #ffffff;
+
+    box-shadow:
+        8px 0 30px rgba(16, 42, 38, 0.08);
+
+    z-index: 100;
+}
+
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.avipkg-brand {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 0 12px;
+
+    margin-bottom: 55px;
+}
+
+.avipkg-brand-icon {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-size: 25px;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.2);
+}
+
+.avipkg-brand-text h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 27px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    line-height: 1;
+}
+
+.avipkg-brand-text span {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #c6a15b;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   MENU
+========================================================= */
+
+.avipkg-menu-heading {
+    padding: 0 15px;
+
+    margin-bottom: 15px;
+
+    color: #80918b;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.avipkg-second-heading {
+    margin-top: 38px;
+}
+
+
+.avipkg-navigation {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.avipkg-nav-item {
+    height: 58px;
+
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+
+    border-radius: 12px;
+
+    color: #bdcbc6;
+
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+.avipkg-nav-item svg {
+    width: 22px;
+    height: 22px;
+
+    flex-shrink: 0;
+}
+
+.avipkg-nav-item:hover {
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+
+    transform: translateX(3px);
+}
+
+.avipkg-nav-active {
+    background: #c6a15b;
+
+    color: #102a26;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.15);
+}
+
+.avipkg-nav-active:hover {
+    background: #d2b16f;
+
+    color: #102a26;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+========================================================= */
+
+.avipkg-sidebar-bottom {
+    margin-top: auto;
+
+    padding-top: 25px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.1);
+}
+
+.avipkg-admin-user {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 10px;
+}
+
+.avipkg-user-avatar {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.avipkg-user-details h4 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 15px;
+}
+
+.avipkg-user-details span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #899b95;
+
+    font-size: 12px;
+}
+
+
+.avipkg-logout {
+    height: 50px;
+
+    margin-top: 14px;
+
+    padding: 0 14px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    border-radius: 10px;
+
+    color: #bdcbc6;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.avipkg-logout svg {
+    font-size: 20px;
+}
+
+.avipkg-logout:hover {
+    background: rgba(198, 161, 91, 0.1);
+
+    color: #c6a15b;
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.avipkg-main {
+    flex: 1;
+
+    width: auto;
+
+    min-width: 0;
+
+    padding: 40px 45px 30px;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.avipkg-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+.avipkg-breadcrumb {
+    margin: 0;
+
+    color: #8a9993;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.avipkg-breadcrumb span {
+    margin: 0 8px;
+
+    color: #c6a15b;
+}
+
+.avipkg-header h1 {
+    margin: 13px 0 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 42px;
+    font-weight: 600;
+
+    line-height: 1.15;
+}
+
+.avipkg-header-description {
+    margin: 10px 0 0;
+
+    color: #718079;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+.avipkg-header-admin {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.avipkg-header-avatar {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #16352f;
+
+    color: #c6a15b;
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.avipkg-header-admin strong {
+    display: block;
+
+    color: #263a34;
+
+    font-size: 14px;
+}
+
+.avipkg-header-admin small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #89958f;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   STATISTICS
+========================================================= */
+
+.avipkg-stat-row {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.avipkg-stat-card {
+    min-height: 105px;
+
+    padding: 21px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e2e8e4;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 30px rgba(31, 56, 48, 0.035);
+}
+
+.avipkg-stat-icon {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+
+    font-size: 22px;
+}
+
+.avipkg-stat-card span {
+    display: block;
+
+    color: #7c8984;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.avipkg-stat-card strong {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #16352f;
+
+    font-size: 27px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   MANAGEMENT CARD
+========================================================= */
+
+.avipkg-management-card {
+    background: #ffffff;
+
+    border:
+        1px solid #e2e8e4;
+
+    border-radius: 19px;
+
+    box-shadow:
+        0 8px 30px rgba(31, 56, 48, 0.035);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.avipkg-toolbar {
+    padding: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom:
+        1px solid #edf1ee;
+}
+
+.avipkg-toolbar h2 {
+    margin: 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.avipkg-toolbar p {
+    margin: 6px 0 0;
+
+    color: #87948f;
+
+    font-size: 13px;
+}
+
+
+.avipkg-add-button {
+    height: 48px;
+
+    padding: 0 19px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 18px rgba(198, 161, 91, 0.18);
+
+    transition: 0.25s;
+}
+
+.avipkg-add-button:hover {
+    background: #d2b16f;
+
+    transform: translateY(-2px);
+}
+
+.avipkg-add-button svg {
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   FILTER AREA
+========================================================= */
+
+.avipkg-filter-area {
+    padding: 20px 28px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    background: #fbfcfb;
+
+    border-bottom:
+        1px solid #edf1ee;
+}
+
+
+.avipkg-search-box {
+    height: 46px;
+
+    width: 330px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 14px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #dfe6e2;
+
+    border-radius: 9px;
+}
+
+.avipkg-search-box svg {
+    color: #82918b;
+
+    font-size: 19px;
+}
+
+.avipkg-search-box input {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #263a34;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+}
+
+.avipkg-search-box input::placeholder {
+    color: #9ca9a4;
+}
+
+
+.avipkg-filter-box {
+    height: 46px;
+
+    min-width: 170px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 0 13px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #dfe6e2;
+
+    border-radius: 9px;
+}
+
+.avipkg-filter-box svg {
+    color: #8b9993;
+}
+
+.avipkg-filter-box select {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #4b6058;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.avipkg-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.avipkg-table {
+    width: 100%;
+
+    min-width: 1120px;
+
+    border-collapse: collapse;
+}
+
+.avipkg-table th {
+    height: 58px;
+
+    padding: 0 15px;
+
+    text-align: left;
+
+    background: #f7f9f7;
+
+    color: #87948e;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.8px;
+
+    white-space: nowrap;
+}
+
+.avipkg-table td {
+    min-height: 88px;
+
+    padding: 15px;
+
+    border-bottom:
+        1px solid #edf1ee;
+
+    color: #52645c;
+
+    font-size: 12px;
+
+    vertical-align: middle;
+}
+
+.avipkg-table tbody tr {
+    transition: 0.2s;
+}
+
+.avipkg-table tbody tr:hover {
+    background: #fbfcfb;
+}
+
+
+/* =========================================================
+   PACKAGE CELL
+========================================================= */
+
+.avipkg-package-cell {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 240px;
+}
+
+.avipkg-package-image {
+    width: 62px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #e9f0ed;
+
+    color: #2d6a5b;
+}
+
+.avipkg-package-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.avipkg-package-cell strong {
+    display: block;
+
+    max-width: 200px;
+
+    color: #263b34;
+
+    font-size: 13px;
+
+    line-height: 1.35;
+}
+
+.avipkg-package-cell span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #9aa6a1;
+
+    font-size: 10px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   DESTINATION
+========================================================= */
+
+.avipkg-destination-name {
+    color: #40564d;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.avipkg-category-badge {
+    display: inline-flex;
+
+    padding: 6px 9px;
+
+    border-radius: 7px;
+
+    background: #f1e6c8;
+
+    color: #8d6a32;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   DURATION
+========================================================= */
+
+.avipkg-duration {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #64756d;
+}
+
+.avipkg-duration svg {
+    color: #9b7638;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.avipkg-price {
+    color: #263c34;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.avipkg-status-active,
+.avipkg-status-inactive {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 7px 9px;
+
+    border-radius: 7px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.avipkg-status-active {
+    background: #e6f2ed;
+
+    color: #2d6a5b;
+}
+
+.avipkg-status-inactive {
+    background: #f5e7e4;
+
+    color: #a45d53;
+}
+
+.avipkg-status-active svg,
+.avipkg-status-inactive svg {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   FEATURED
+========================================================= */
+
+.avipkg-featured {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 7px 9px;
+
+    border-radius: 7px;
+
+    background: #f5edda;
+
+    color: #99732f;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.avipkg-featured svg {
+    font-size: 13px;
+}
+
+.avipkg-not-featured {
+    color: #aab4b0;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.avipkg-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+}
+
+.avipkg-actions button {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.avipkg-action-view {
+    background: #edf3f0;
+
+    color: #2d6a5b;
+}
+
+.avipkg-action-edit {
+    background: #f5edda;
+
+    color: #99732f;
+}
+
+.avipkg-action-delete {
+    background: #f5e7e4;
+
+    color: #a45d53;
+}
+
+.avipkg-actions button:hover {
+    transform: translateY(-2px);
+}
+
+.avipkg-actions svg {
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   EMPTY TABLE
+========================================================= */
+
+.avipkg-empty {
+    height: 220px;
+
+    text-align: center !important;
+}
+
+.avipkg-empty svg {
+    display: block;
+
+    margin: 0 auto 12px;
+
+    font-size: 30px;
+
+    color: #c6a15b;
+}
+
+.avipkg-empty strong {
+    display: block;
+
+    color: #40564d;
+
+    font-size: 14px;
+}
+
+.avipkg-empty span {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #9aa6a1;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   TABLE FOOTER
+========================================================= */
+
+.avipkg-table-footer {
+    min-height: 65px;
+
+    padding: 12px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.avipkg-table-footer > span {
+    color: #8b9893;
+
+    font-size: 11px;
+}
+
+.avipkg-table-footer strong {
+    color: #4b6058;
+}
+
+
+.avipkg-pagination {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.avipkg-pagination button {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border:
+        1px solid #dfe6e2;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #64756d;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.avipkg-pagination button:hover {
+    background: #f4f7f5;
+}
+
+.avipkg-pagination .avipkg-page-active {
+    background: #c6a15b;
+
+    border-color: #c6a15b;
+
+    color: #102a26;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   FORM OVERLAY
+========================================================= */
+
+.avipkg-form-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        rgba(16, 42, 38, 0.62);
+
+    backdrop-filter: blur(5px);
+}
+
+
+/* =========================================================
+   FORM CONTAINER
+========================================================= */
+
+.avipkg-form-container {
+    width: min(1100px, 100%);
+
+    max-height: 94vh;
+
+    overflow-y: auto;
+
+    background: #f8faf8;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.22);
+}
+
+
+/* =========================================================
+   FORM HEADER
+========================================================= */
+
+.avipkg-form-header {
+    padding: 27px 32px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    background: #102a26;
+
+    color: #ffffff;
+}
+
+.avipkg-form-header p {
+    margin: 0 0 7px;
+
+    color: #c6a15b;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.avipkg-form-header h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.avipkg-form-close {
+    width: 40px;
+    height: 40px;
+
+    border:
+        1px solid rgba(255,255,255,0.15);
+
+    border-radius: 9px;
+
+    background:
+        rgba(255,255,255,0.06);
+
+    color: #ffffff;
+
+    font-size: 25px;
+
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.avipkg-form-close:hover {
+    background: #c6a15b;
+
+    color: #102a26;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.avipkg-form {
+    padding: 30px;
+}
+
+.avipkg-form-section {
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e2e8e4;
+
+    border-radius: 15px;
+}
+
+.avipkg-form-section-title {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 13px;
+
+    margin-bottom: 24px;
+
+    padding-bottom: 18px;
+
+    border-bottom:
+        1px solid #edf1ee;
+}
+
+.avipkg-form-section-title > svg {
+    width: 43px;
+    height: 43px;
+
+    flex-shrink: 0;
+
+    padding: 11px;
+
+    border-radius: 11px;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+}
+
+.avipkg-form-section-title h3 {
+    margin: 2px 0 0;
+
+    color: #263d35;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.avipkg-form-section-title p {
+    margin: 5px 0 0;
+
+    color: #8a9892;
+
+    font-size: 11px;
+}
+
+
+.avipkg-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 19px;
+}
+
+.avipkg-field {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+.avipkg-field-full {
+    grid-column: 1 / -1;
+}
+
+.avipkg-field label {
+    color: #4b6058;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.avipkg-field input,
+.avipkg-field select,
+.avipkg-field textarea {
+    width: 100%;
+
+    border:
+        1px solid #dfe6e2;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #fbfcfb;
+
+    color: #263a34;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.avipkg-field input,
+.avipkg-field select {
+    height: 45px;
+
+    padding: 0 13px;
+}
+.avipkg-field p{
+    font-size: x-small;
+}
+.avipkg-field textarea {
+    min-height: 95px;
+
+    padding: 12px 13px;
+
+    resize: vertical;
+
+    line-height: 1.5;
+}
+
+.avipkg-field input:focus,
+.avipkg-field select:focus,
+.avipkg-field textarea:focus {
+    border-color: #c6a15b;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.09);
+}
+
+
+/* =========================================================
+   SETTINGS
+========================================================= */
+
+.avipkg-settings-row {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.avipkg-switch-label {
+    min-height: 75px;
+
+    padding: 15px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    border:
+        1px solid #e2e8e4;
+
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    background: #fbfcfb;
+}
+
+.avipkg-switch-label input {
+    display: none;
+}
+
+.avipkg-switch {
+    width: 42px;
+    height: 23px;
+
+    flex-shrink: 0;
+
+    position: relative;
+
+    border-radius: 20px;
+
+    background: #ccd5d1;
+
+    transition: 0.2s;
+}
+
+.avipkg-switch::after {
+    content: "";
+
+    width: 17px;
+    height: 17px;
+
+    position: absolute;
+
+    left: 3px;
+    top: 3px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    transition: 0.2s;
+}
+
+.avipkg-switch-label input:checked + .avipkg-switch {
+    background: #2d6a5b;
+}
+
+.avipkg-switch-label input:checked + .avipkg-switch::after {
+    transform: translateX(19px);
+}
+
+.avipkg-switch-label strong {
+    display: block;
+
+    color: #30443c;
+
+    font-size: 12px;
+}
+
+.avipkg-switch-label small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #929e99;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.avipkg-form-actions {
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding-top: 5px;
+}
+
+.avipkg-cancel-button,
+.avipkg-save-button {
+    height: 47px;
+
+    padding: 0 20px;
+
+    border-radius: 9px;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.avipkg-cancel-button {
+    border:
+        1px solid #d7e0dc;
+
+    background: #ffffff;
+
+    color: #687870;
+}
+
+.avipkg-cancel-button:hover {
+    background: #f1f4f2;
+}
+
+.avipkg-save-button {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    border:
+        1px solid #c6a15b;
+
+    background: #c6a15b;
+
+    color: #102a26;
+}
+
+.avipkg-save-button:hover {
+    background: #d2b16f;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    .avipkg-sidebar {
+        width: 320px;
+        min-width: 320px;
+    }
+
+    .avipkg-main {
+        width: calc(100% - 320px);
+
+        padding: 45px 55px 30px;
+    }
+
+    .avipkg-header h1 {
+        font-size: 48px;
+    }
+
+    .avipkg-stat-card {
+        min-height: 115px;
+
+        padding: 25px;
+    }
+
+    .avipkg-stat-card strong {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =========================================================
+   1400px
+========================================================= */
+
+@media (max-width: 1400px) {
+
+    .avipkg-sidebar {
+        width: 270px;
+        min-width: 270px;
+    }
+
+    .avipkg-main {
+        width: calc(100% - 270px);
+
+        padding: 35px 30px 25px;
+    }
+
+    .avipkg-search-box {
+        width: 260px;
+    }
+
+}
+
+
+/* =========================================================
+   1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .avipkg-sidebar {
+        width: 235px;
+        min-width: 235px;
+
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .avipkg-main {
+        width: calc(100% - 235px);
+
+        padding: 30px 22px;
+    }
+
+    .avipkg-brand-text h2 {
+        font-size: 22px;
+    }
+
+    .avipkg-brand-text span {
+        font-size: 16px;
+    }
+
+    .avipkg-nav-item {
+        font-size: 14px;
+
+        gap: 12px;
+    }
+
+    .avipkg-stat-row {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .avipkg-filter-area {
+        flex-wrap: wrap;
+    }
+
+    .avipkg-search-box {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .avipkg-page {
+        display: block;
+    }
+
+    .avipkg-sidebar {
+        width: 100%;
+        min-width: 100%;
+
+        height: auto;
+        min-height: auto;
+
+        position: relative;
+
+        padding: 20px;
+    }
+
+    .avipkg-brand {
+        margin-bottom: 25px;
+    }
+
+    .avipkg-navigation {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .avipkg-second-heading {
+        grid-column: 1 / -1;
+    }
+
+    .avipkg-sidebar-bottom {
+        margin-top: 25px;
+    }
+
+    .avipkg-main {
+        width: 100%;
+
+        padding: 30px 20px;
+    }
+
+    .avipkg-header {
+        flex-direction: column;
+    }
+
+    .avipkg-header-admin {
+        margin-left: auto;
+    }
+
+    .avipkg-form-overlay {
+        padding: 15px;
+    }
+
+    .avipkg-form {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .avipkg-main {
+        padding: 25px 15px;
+    }
+
+    .avipkg-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .avipkg-nav-item {
+        height: 54px;
+
+        font-size: 15px;
+    }
+
+    .avipkg-header h1 {
+        font-size: 34px;
+    }
+
+    .avipkg-header-description {
+        font-size: 14px;
+    }
+
+    .avipkg-stat-row {
+        grid-template-columns: 1fr;
+    }
+
+    .avipkg-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .avipkg-add-button {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .avipkg-filter-area {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .avipkg-search-box,
+    .avipkg-filter-box {
+        width: 100%;
+    }
+
+    .avipkg-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avipkg-field-full {
+        grid-column: auto;
+    }
+
+    .avipkg-settings-row {
+        grid-template-columns: 1fr;
+    }
+
+    .avipkg-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .avipkg-cancel-button,
+    .avipkg-save-button {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .avipkg-header h1 {
+        font-size: 30px;
+    }
+
+    .avipkg-toolbar h2 {
+        font-size: 23px;
+    }
+
+    .avipkg-form-header h2 {
+        font-size: 25px;
+    }
+
+}
+/* =========================================================
+   EXTERNAL SIDEBAR + MAIN CONTENT LAYOUT FIX
+   ========================================================= */
+
+.avipkg-page {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Main content should always take the remaining space */
+.avipkg-main {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .avipkg-page {
+        display: block;
+    }
+
+    .avipkg-main {
+        width: 100%;
+    }
+}
+/* =========================================================
+   RESPONSIVE SIDEBAR + MAIN CONTENT FIX
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .avipkg-page {
+        flex-direction: column;
+    }
+
+    .avipkg-main {
+        width: 100%;
+        flex: none;
+    }
+
+}
+/* =========================================================
+   FINAL EXTERNAL SIDEBAR + MAIN CONTENT LAYOUT FIX
+   ========================================================= */
+
+/*
+   The page is the parent of:
+   1. <AdminSidebar />
+   2. <main className="avipkg-main">
+
+   CSS Grid guarantees that both stay side-by-side.
+*/
+
+.avipkg-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: grid !important;
+
+    grid-template-columns:
+        auto minmax(0, 1fr);
+
+    align-items: start;
+
+    background: #f5f7f4;
+
+    color: #19332d;
+
+    font-family: "Inter", sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   EXTERNAL ADMIN SIDEBAR
+   ========================================================= */
+
+.avipkg-page > .avi-sidebar {
+    grid-column: 1;
+
+    width: 300px;
+    min-width: 300px;
+
+    min-height: 100vh;
+
+    position: sticky;
+
+    top: 0;
+
+    align-self: start;
+
+    box-sizing: border-box;
+
+    z-index: 10;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.avipkg-main {
+    grid-column: 2;
+
+    width: 100% !important;
+
+    min-width: 0;
+
+    max-width: 100%;
+
+    margin: 0 !important;
+
+    padding: 40px 45px 30px;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+   Sidebar width must match AdminSidebar.css
+   ========================================================= */
+
+@media (min-width: 1600px) {
+
+    .avipkg-page > .avi-sidebar {
+        width: 320px;
+        min-width: 320px;
+    }
+
+}
+
+
+/* =========================================================
+   DESKTOP
+   Sidebar width must match AdminSidebar.css
+   ========================================================= */
+
+@media (max-width: 1400px) {
+
+    .avipkg-page > .avi-sidebar {
+        width: 270px;
+        min-width: 270px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL DESKTOP
+   Sidebar width must match AdminSidebar.css
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .avipkg-page > .avi-sidebar {
+        width: 235px;
+        min-width: 235px;
+    }
+
+
+    .avipkg-main {
+        padding: 30px 25px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+   Sidebar goes above the main content
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .avipkg-page {
+        display: block !important;
+    }
+
+
+    .avipkg-page > .avi-sidebar {
+        width: 100%;
+        min-width: 100%;
+
+        height: auto;
+        min-height: auto;
+
+        position: relative;
+
+        top: auto;
+    }
+
+
+    .avipkg-main {
+        width: 100% !important;
+
+        max-width: 100%;
+
+        padding: 25px 20px;
+
+        overflow-x: hidden;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .avipkg-main {
+        padding: 20px 15px;
+    }
+
+}
+/* =========================================================
+   FINAL STICKY SIDEBAR FIX
+   ========================================================= */
+
+@media (min-width: 801px) {
+
+    .avipkg-page {
+        display: flex !important;
+        align-items: flex-start !important;
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .avipkg-page > .avi-sidebar {
+        flex: 0 0 auto !important;
+
+        position: sticky !important;
+        top: 0 !important;
+
+        height: 100vh !important;
+        min-height: 100vh !important;
+
+        align-self: flex-start !important;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .avipkg-main {
+        flex: 1 1 0 !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+
+        align-self: stretch;
+
+        padding: 40px 45px 30px;
+    }
+
+}
+/* =========================================================
+   FINAL FIXED SIDEBAR + SCROLLING MAIN CONTENT
+   ========================================================= */
+
+/* Desktop layout */
+@media (min-width: 801px) {
+
+    /* Entire screen layout */
+    .avipkg-page {
+        width: 100%;
+        height: 100vh !important;
+        min-height: 100vh !important;
+
+        display: flex !important;
+        align-items: stretch !important;
+
+        overflow: hidden !important;
+    }
+
+
+    /* External Admin Sidebar */
+    .avipkg-page > .avi-sidebar {
+        flex-shrink: 0 !important;
+
+        height: 100vh !important;
+        min-height: 100vh !important;
+
+        position: relative !important;
+        top: auto !important;
+
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+
+        align-self: stretch !important;
+    }
+
+
+    /* Main content */
+    .avipkg-main {
+        flex: 1 !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+
+        height: 100vh !important;
+        max-height: 100vh !important;
+
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+
+        padding: 40px 45px 30px !important;
+
+        box-sizing: border-box !important;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET + MOBILE
+   Normal page scrolling
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .avipkg-page {
+        display: block !important;
+
+        height: auto !important;
+        min-height: 100vh !important;
+
+        overflow: visible !important;
+    }
+
+
+    .avipkg-page > .avi-sidebar {
+        width: 100% !important;
+        min-width: 100% !important;
+
+        height: auto !important;
+        min-height: auto !important;
+
+        position: relative !important;
+
+        overflow: visible !important;
+    }
+
+
+    .avipkg-main {
+        width: 100% !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        overflow: visible !important;
+
+        padding: 25px 20px !important;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .avipkg-main {
+        padding: 20px 15px !important;
+    }
+
+}
+/* =========================================================
+   FINAL ADMIN SIDEBAR LAYOUT
+   FIXED SIDEBAR + MAIN CONTENT BESIDE IT
+========================================================= */
+
+
+/* ---------------------------------------------------------
+   DEFAULT DESKTOP SIDEBAR WIDTH
+--------------------------------------------------------- */
+
+:root {
+    --admin-sidebar-width: 300px;
+}
+
+
+/* Large screens */
+
+@media (min-width: 1600px) {
+    :root {
+        --admin-sidebar-width: 320px;
+    }
+}
+
+
+/* Screens below 1400px */
+
+@media (max-width: 1400px) {
+    :root {
+        --admin-sidebar-width: 270px;
+    }
+}
+
+
+/* Screens below 1100px */
+
+@media (max-width: 1100px) {
+    :root {
+        --admin-sidebar-width: 235px;
+    }
+}
+
+
+/* =========================================================
+   DESKTOP
+========================================================= */
+
+@media (min-width: 801px) {
+
+    /* Page container */
+    .avipkg-page {
+        display: block !important;
+
+        width: 100% !important;
+        min-height: 100vh !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        overflow-x: hidden !important;
+    }
+
+
+    /* =====================================================
+       FIXED SIDEBAR
+    ===================================================== */
+
+    .avipkg-page > .avi-sidebar {
+        position: fixed !important;
+
+        top: 0 !important;
+        left: 0 !important;
+        bottom: 0 !important;
+
+        width: var(--admin-sidebar-width) !important;
+        min-width: var(--admin-sidebar-width) !important;
+
+        height: 100vh !important;
+
+        margin: 0 !important;
+
+        box-sizing: border-box !important;
+
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+
+        z-index: 9999 !important;
+
+        /* Reset previous layout rules */
+        grid-column: auto !important;
+        grid-row: auto !important;
+        flex: none !important;
+    }
+
+
+    /* =====================================================
+       MAIN CONTENT
+    ===================================================== */
+
+    .avipkg-page > .avipkg-main {
+        display: block !important;
+
+        /*
+           THIS pushes the content BESIDE the sidebar
+        */
+        margin-left: var(--admin-sidebar-width) !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        margin-right: 0 !important;
+
+        /*
+           Remaining screen width
+        */
+        width: calc(100vw - var(--admin-sidebar-width)) !important;
+
+        min-width: 0 !important;
+        min-height: 100vh !important;
+
+        box-sizing: border-box !important;
+
+        padding: 40px 45px 30px !important;
+
+        /*
+           Reset previous grid/flex rules
+        */
+        grid-column: auto !important;
+        grid-row: auto !important;
+
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+
+        float: none !important;
+        clear: none !important;
+    }
+}
+
+
+/* =========================================================
+   TABLET + MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .avipkg-page {
+        display: block !important;
+
+        width: 100% !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+
+    /* Sidebar returns to normal flow */
+
+    .avipkg-page > .avi-sidebar {
+        position: relative !important;
+
+        top: auto !important;
+        left: auto !important;
+        bottom: auto !important;
+
+        width: 100% !important;
+        min-width: 100% !important;
+
+        height: auto !important;
+        min-height: auto !important;
+
+        margin: 0 !important;
+
+        overflow: visible !important;
+
+        z-index: auto !important;
+    }
+
+
+    /* Main content below sidebar on mobile */
+
+    .avipkg-page > .avipkg-main {
+        display: block !important;
+
+        width: 100% !important;
+
+        min-width: 0 !important;
+        min-height: auto !important;
+
+        margin: 0 !important;
+
+        padding: 25px 20px !important;
+
+        box-sizing: border-box !important;
+
+        position: relative !important;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .avipkg-page > .avipkg-main {
+        padding: 20px 15px !important;
+    }
+
+}
+
+/* =========================================================
+   AVIORA TRAVELS
+   MANAGE PACKAGES — DARK MODE ADD-ON
+   APPEND ONLY — DO NOT REMOVE EXISTING CSS
+========================================================= */
+
+/* =========================================================
+   PAGE + MAIN
+========================================================= */
+
+.admin-dark .avipkg-page {
+    background: #111816;
+    color: #e8eee9;
+}
+
+.admin-dark .avipkg-main {
+    background: #111816;
+}
+
+
+/* =========================================================
+   PACKAGE SIDEBAR
+   NOTE:
+   The external AdminSidebar uses .avi-sidebar,
+   so its dark mode is already handled by AdminSidebar.css.
+========================================================= */
+
+.admin-dark .avipkg-sidebar {
+    background: #111816;
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-brand-text h2 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avipkg-brand-text span {
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-menu-heading {
+    color: #71817a;
+}
+
+.admin-dark .avipkg-nav-item {
+    color: #aebbb5;
+}
+
+.admin-dark .avipkg-nav-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f1f4f1;
+}
+
+.admin-dark .avipkg-nav-active {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avipkg-nav-active:hover {
+    background: #d2b16f;
+    color: #102a26;
+}
+
+.admin-dark .avipkg-sidebar-bottom {
+    border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.admin-dark .avipkg-user-details h4 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-user-details span {
+    color: #7f9088;
+}
+
+.admin-dark .avipkg-logout {
+    color: #aebbb5;
+}
+
+.admin-dark .avipkg-logout:hover {
+    background: rgba(198, 161, 91, 0.10);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-dark .avipkg-breadcrumb {
+    color: #7f8d86;
+}
+
+.admin-dark .avipkg-breadcrumb span {
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-header h1 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avipkg-header-description {
+    color: #899790;
+}
+
+.admin-dark .avipkg-header-avatar {
+    background: #193f36;
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-header-admin strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-header-admin small {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   STATISTICS
+========================================================= */
+
+.admin-dark .avipkg-stat-card {
+    background: #1b2521;
+    border-color: #34413b;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avipkg-stat-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-stat-card span {
+    color: #899790;
+}
+
+.admin-dark .avipkg-stat-card strong {
+    color: #f1f4f1;
+}
+
+
+/* =========================================================
+   MANAGEMENT CARD
+========================================================= */
+
+.admin-dark .avipkg-management-card {
+    background: #1b2521;
+    border-color: #34413b;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.admin-dark .avipkg-toolbar {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avipkg-toolbar h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-toolbar p {
+    color: #899790;
+}
+
+.admin-dark .avipkg-add-button {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avipkg-add-button:hover {
+    background: #d2b16f;
+}
+
+
+/* =========================================================
+   FILTER AREA
+========================================================= */
+
+.admin-dark .avipkg-filter-area {
+    background: #151e1b;
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avipkg-search-box {
+    background: #1b2521;
+    border-color: #34413b;
+}
+
+.admin-dark .avipkg-search-box svg {
+    color: #7f8d86;
+}
+
+.admin-dark .avipkg-search-box input {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-search-box input::placeholder {
+    color: #66756f;
+}
+
+.admin-dark .avipkg-filter-box {
+    background: #1b2521;
+    border-color: #34413b;
+}
+
+.admin-dark .avipkg-filter-box svg {
+    color: #7f8d86;
+}
+
+.admin-dark .avipkg-filter-box select {
+    color: #edf2ef;
+    background: transparent;
+}
+
+.admin-dark .avipkg-filter-box select option {
+    background: #151e1b;
+    color: #edf2ef;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-dark .avipkg-table {
+    background: #1b2521;
+}
+
+.admin-dark .avipkg-table th {
+    background: #151e1b;
+    color: #7f8d86;
+}
+
+.admin-dark .avipkg-table td {
+    border-bottom-color: #303b36;
+    color: #aebbb5;
+}
+
+.admin-dark .avipkg-table tbody tr:hover {
+    background: #202a26;
+}
+
+
+/* =========================================================
+   PACKAGE CELL
+========================================================= */
+
+.admin-dark .avipkg-package-image {
+    background: #202a26;
+    color: #67ae97;
+}
+
+.admin-dark .avipkg-package-cell strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-package-cell span {
+    color: #718078;
+}
+
+
+/* =========================================================
+   DESTINATION
+========================================================= */
+
+.admin-dark .avipkg-destination-name {
+    color: #cbd6d0;
+}
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.admin-dark .avipkg-category-badge {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   DURATION
+========================================================= */
+
+.admin-dark .avipkg-duration {
+    color: #aebbb5;
+}
+
+.admin-dark .avipkg-duration svg {
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.admin-dark .avipkg-price {
+    color: #e0e8e3;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.admin-dark .avipkg-status-active {
+    background: rgba(78, 156, 114, 0.14);
+    color: #67ae97;
+}
+
+.admin-dark .avipkg-status-inactive {
+    background: rgba(180, 102, 102, 0.14);
+    color: #d48679;
+}
+
+
+/* =========================================================
+   FEATURED
+========================================================= */
+
+.admin-dark .avipkg-featured {
+    background: rgba(198, 161, 91, 0.13);
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-not-featured {
+    color: #718078;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.admin-dark .avipkg-action-view {
+    background: rgba(78, 156, 114, 0.12);
+    color: #67ae97;
+}
+
+.admin-dark .avipkg-action-edit {
+    background: rgba(198, 161, 91, 0.13);
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-action-delete {
+    background: #281f1f;
+    color: #d48679;
+}
+
+.admin-dark .avipkg-actions button:hover {
+    filter: brightness(1.12);
+}
+
+
+/* =========================================================
+   EMPTY TABLE
+========================================================= */
+
+.admin-dark .avipkg-empty svg {
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-empty strong {
+    color: #dce5df;
+}
+
+.admin-dark .avipkg-empty span {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   TABLE FOOTER
+========================================================= */
+
+.admin-dark .avipkg-table-footer {
+    background: #1b2521;
+}
+
+.admin-dark .avipkg-table-footer > span {
+    color: #7f8d86;
+}
+
+.admin-dark .avipkg-table-footer strong {
+    color: #cbd6d0;
+}
+
+.admin-dark .avipkg-pagination button {
+    background: #151e1b;
+    border-color: #34413b;
+    color: #aebbb5;
+}
+
+.admin-dark .avipkg-pagination button:hover {
+    background: #222d28;
+}
+
+.admin-dark .avipkg-pagination .avipkg-page-active {
+    background: #c6a15b;
+    border-color: #c6a15b;
+    color: #102a26;
+}
+
+
+/* =========================================================
+   FORM OVERLAY
+========================================================= */
+
+.admin-dark .avipkg-form-overlay {
+    background: rgba(0, 0, 0, 0.68);
+}
+
+
+/* =========================================================
+   FORM CONTAINER
+========================================================= */
+
+.admin-dark .avipkg-form-container {
+    background: #151e1b;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45);
+}
+
+
+/* =========================================================
+   FORM HEADER
+========================================================= */
+
+.admin-dark .avipkg-form-header {
+    background: #102a26;
+}
+
+.admin-dark .avipkg-form-header p {
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-form-header h2 {
+    color: #ffffff;
+}
+
+.admin-dark .avipkg-form-close {
+    border-color: rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+}
+
+.admin-dark .avipkg-form-close:hover {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.admin-dark .avipkg-form-section {
+    background: #1b2521;
+    border-color: #34413b;
+}
+
+.admin-dark .avipkg-form-section-title {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avipkg-form-section-title > svg {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avipkg-form-section-title h3 {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-form-section-title p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   FORM FIELDS
+========================================================= */
+
+.admin-dark .avipkg-field label {
+    color: #dce5df;
+}
+
+.admin-dark .avipkg-field input,
+.admin-dark .avipkg-field select,
+.admin-dark .avipkg-field textarea {
+    background: #151e1b;
+    border-color: #34413b;
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-field input::placeholder,
+.admin-dark .avipkg-field textarea::placeholder {
+    color: #66756f;
+}
+
+.admin-dark .avipkg-field input:focus,
+.admin-dark .avipkg-field select:focus,
+.admin-dark .avipkg-field textarea:focus {
+    background: #1b2521;
+    border-color: #c6a15b;
+    box-shadow: 0 0 0 3px rgba(198, 161, 91, 0.10);
+}
+
+.admin-dark .avipkg-field select option {
+    background: #151e1b;
+    color: #edf2ef;
+}
+
+
+/* =========================================================
+   SETTINGS SWITCH
+========================================================= */
+
+.admin-dark .avipkg-switch-label {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avipkg-switch {
+    background: #3b4742;
+}
+
+.admin-dark .avipkg-switch::after {
+    background: #e8eee9;
+}
+
+.admin-dark .avipkg-switch-label input:checked + .avipkg-switch {
+    background: #2d6a5b;
+}
+
+.admin-dark .avipkg-switch-label strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avipkg-switch-label small {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.admin-dark .avipkg-cancel-button {
+    background: #151e1b;
+    border-color: #34413b;
+    color: #aebbb5;
+}
+
+.admin-dark .avipkg-cancel-button:hover {
+    background: #222d28;
+}
+
+.admin-dark .avipkg-save-button {
+    background: linear-gradient(135deg, #d7b875, #c6a15b);
+    border-color: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avipkg-save-button:hover {
+    background: #d2b16f;
+}
+
+
+/* =========================================================
+   DARK MODE SCROLLBARS
+========================================================= */
+
+.admin-dark .avipkg-main::-webkit-scrollbar,
+.admin-dark .avipkg-form-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.admin-dark .avipkg-main::-webkit-scrollbar-track,
+.admin-dark .avipkg-form-container::-webkit-scrollbar-track {
+    background: #111816;
+}
+
+.admin-dark .avipkg-main::-webkit-scrollbar-thumb,
+.admin-dark .avipkg-form-container::-webkit-scrollbar-thumb {
+    background: #34413b;
+    border-radius: 10px;
+}
+
+.admin-dark .avipkg-main::-webkit-scrollbar-thumb:hover,
+.admin-dark .avipkg-form-container::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   DATE / NUMBER INPUTS
+========================================================= */
+
+.admin-dark .avipkg-field input[type="date"],
+.admin-dark .avipkg-field input[type="number"] {
+    color-scheme: dark;
+}

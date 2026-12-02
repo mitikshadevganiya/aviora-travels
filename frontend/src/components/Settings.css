@@ -1,0 +1,2842 @@
+/* =========================================================
+   SETTINGS PAGE
+========================================================= */
+
+.avi-set-page {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+
+    display: flex;
+
+    overflow: hidden;
+
+    background: #f5f7f4;
+
+    color: #19332d;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* =========================================================
+   MAIN AREA
+   Main content scrolls independently.
+   Sidebar remains fixed.
+========================================================= */
+
+.avi-set-main {
+    width: calc(100% - 300px);
+    min-width: 0;
+
+    height: 100vh;
+
+    margin-left: 300px;
+
+    padding: 40px 45px 50px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scroll-behavior: smooth;
+}
+
+
+/* Main scrollbar */
+
+.avi-set-main::-webkit-scrollbar {
+    width: 8px;
+}
+
+.avi-set-main::-webkit-scrollbar-track {
+    background: #eef2ef;
+}
+
+.avi-set-main::-webkit-scrollbar-thumb {
+    background: #c6a15b;
+    border-radius: 10px;
+}
+
+.avi-set-main::-webkit-scrollbar-thumb:hover {
+    background: #aa8646;
+}
+
+
+/* =========================================================
+   FIXED AVIORA SIDEBAR
+   Same dashboard sidebar position.
+========================================================= */
+
+.avi-set-page .avi-sidebar {
+    position: fixed !important;
+
+    top: 0;
+    left: 0;
+
+    width: 300px;
+    min-width: 300px;
+
+    height: 100vh;
+    min-height: 100vh;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    z-index: 1000;
+
+    flex-shrink: 0;
+
+    background: #102a26;
+    color: #ffffff;
+}
+
+
+/* Sidebar scrollbar */
+
+.avi-set-page .avi-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.avi-set-page .avi-sidebar::-webkit-scrollbar-track {
+    background: #0d211e;
+}
+
+.avi-set-page .avi-sidebar::-webkit-scrollbar-thumb {
+    background: #36544c;
+    border-radius: 10px;
+}
+
+.avi-set-page .avi-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.avi-set-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+
+.avi-set-breadcrumb {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 10px;
+
+    color: #899791;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+.avi-set-breadcrumb span {
+    color: #c6a15b;
+}
+
+
+.avi-set-header h1 {
+    margin: 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 42px;
+    font-weight: 600;
+
+    line-height: 1.15;
+}
+
+
+.avi-set-header p {
+    margin-top: 10px;
+
+    color: #718079;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SAVE MESSAGE
+========================================================= */
+
+.avi-set-save-message {
+    min-height: 48px;
+
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    border: 1px solid rgba(198, 161, 91, 0.4);
+
+    border-radius: 12px;
+
+    background: rgba(198, 161, 91, 0.12);
+
+    color: #8d6b2f;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    animation: aviSetMessageIn 0.3s ease;
+}
+
+
+.avi-set-save-message svg {
+    width: 18px;
+    height: 18px;
+}
+
+
+@keyframes aviSetMessageIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   SETTINGS LAYOUT
+========================================================= */
+
+.avi-set-layout {
+    display: grid;
+
+    grid-template-columns: 285px minmax(0, 1fr);
+
+    gap: 28px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   INNER SETTINGS MENU
+========================================================= */
+
+.avi-set-menu {
+    position: sticky;
+    top: 30px;
+
+    padding: 18px;
+
+    border: 1px solid #dfe6e2;
+
+    border-radius: 18px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 10px 35px rgba(25, 51, 45, 0.05);
+}
+
+
+.avi-set-menu-title {
+    padding: 5px 12px 14px;
+
+    color: #899791;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+.avi-set-menu-item {
+    width: 100%;
+
+    padding: 13px 12px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: transparent;
+
+    color: #66766f;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.avi-set-menu-item:hover {
+    background: #f5f7f4;
+
+    color: #19332d;
+
+    transform: translateX(2px);
+}
+
+
+.avi-set-menu-active {
+    background: #c6a15b !important;
+
+    color: #102a26 !important;
+
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.18);
+}
+
+
+.avi-set-menu-icon {
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: rgba(16, 42, 38, 0.06);
+}
+
+
+.avi-set-menu-active .avi-set-menu-icon {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+.avi-set-menu-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+
+.avi-set-menu-text {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.avi-set-menu-text strong {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+.avi-set-menu-text span {
+    font-size: 11px;
+
+    opacity: 0.7;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.avi-set-content {
+    min-width: 0;
+}
+
+
+.avi-set-section {
+    min-width: 0;
+
+    padding: 32px;
+
+    border: 1px solid #dfe6e2;
+
+    border-radius: 20px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 10px 35px rgba(25, 51, 45, 0.04);
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.avi-set-section-heading {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 25px;
+
+    padding-bottom: 27px;
+
+    margin-bottom: 27px;
+
+    border-bottom: 1px solid #e5ebe8;
+}
+
+
+.avi-set-kicker {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #b18b49;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+.avi-set-section-heading h2 {
+    margin: 0;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 29px;
+    font-weight: 600;
+}
+
+
+.avi-set-section-heading p {
+    margin-top: 7px;
+
+    color: #77847f;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+.avi-set-heading-icon {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: rgba(198, 161, 91, 0.13);
+
+    color: #b18b49;
+}
+
+
+.avi-set-heading-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+
+/* =========================================================
+   PROFILE CARD
+========================================================= */
+
+.avi-set-profile-card {
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+
+    padding: 20px;
+
+    margin-bottom: 28px;
+
+    border: 1px solid #e1e8e4;
+
+    border-radius: 15px;
+
+    background: #f9faf9;
+}
+
+
+.avi-set-avatar-large {
+    width: 64px;
+    height: 64px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    box-shadow:
+        0 7px 18px rgba(198, 161, 91, 0.18);
+}
+
+
+.avi-set-profile-card h3 {
+    color: #19332d;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+.avi-set-profile-card p {
+    margin-top: 3px;
+
+    color: #52655e;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.avi-set-profile-card span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #8a9691;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   FORM GRID
+========================================================= */
+
+.avi-set-form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+.avi-set-field {
+    min-width: 0;
+}
+
+
+.avi-set-field label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #30463f;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+.avi-set-input-wrap {
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 14px;
+
+    gap: 10px;
+
+    border: 1px solid #dce5e1;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.avi-set-input-wrap:focus-within {
+    border-color: #c6a15b;
+
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.1);
+}
+
+
+.avi-set-input-wrap svg {
+    flex-shrink: 0;
+
+    color: #a98a56;
+
+    width: 17px;
+    height: 17px;
+}
+
+
+.avi-set-field input,
+.avi-set-field select,
+.avi-set-preference-row select {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #243d35;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 14px;
+}
+
+
+.avi-set-field input::placeholder {
+    color: #a1aaa6;
+}
+
+
+.avi-set-field input:read-only {
+    color: #7e8985;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   ACTION ROW
+========================================================= */
+
+.avi-set-action-row {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-top: 28px;
+
+    padding-top: 23px;
+
+    border-top: 1px solid #e5ebe8;
+}
+
+
+.avi-set-primary-btn {
+    min-height: 48px;
+
+    padding: 0 21px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #102a26;
+
+    color: #ffffff;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.avi-set-primary-btn:hover {
+    background: #1b4038;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(16, 42, 38, 0.14);
+}
+
+
+.avi-set-primary-btn svg {
+    width: 17px;
+    height: 17px;
+}
+
+
+/* =========================================================
+   SECURITY CARD
+========================================================= */
+
+.avi-set-security-card {
+    padding: 23px;
+
+    border: 1px solid #e0e7e3;
+
+    border-radius: 15px;
+
+    background: #fafbfa;
+}
+
+
+.avi-set-card-title {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 24px;
+}
+
+
+.avi-set-card-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: rgba(198, 161, 91, 0.13);
+
+    color: #aa8646;
+}
+
+
+.avi-set-card-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+
+.avi-set-card-title h3 {
+    color: #1c3931;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.avi-set-card-title p {
+    margin-top: 3px;
+
+    color: #81908a;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   OPTION CARD
+========================================================= */
+
+.avi-set-option-card {
+    min-height: 82px;
+
+    padding: 17px 19px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border: 1px solid #e0e7e3;
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    margin-top: 15px;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.avi-set-option-card:hover {
+    border-color: rgba(198, 161, 91, 0.5);
+
+    box-shadow:
+        0 6px 18px rgba(25, 51, 45, 0.04);
+}
+
+
+.avi-set-option-info {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+}
+
+
+.avi-set-option-icon {
+    width: 43px;
+    height: 43px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #f3f6f4;
+
+    color: #aa8646;
+}
+
+
+.avi-set-option-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+
+.avi-set-option-info h3 {
+    color: #213d35;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+.avi-set-option-info p {
+    margin-top: 4px;
+
+    color: #82908b;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   REAL APPLICATION TOGGLE
+   Used by:
+   - Notifications
+   - Other ON/OFF settings
+   - Light/Dark appearance switch
+========================================================= */
+
+.avi-set-toggle {
+    position: relative;
+
+    width: 54px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #cfd8d4;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 0 0 1px rgba(16, 42, 38, 0.08);
+
+    transition:
+        background-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.15s ease;
+}
+
+
+/* Toggle knob */
+
+.avi-set-toggle span {
+    position: absolute;
+
+    top: 4px;
+    left: 4px;
+
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.20);
+
+    transform: translateX(0);
+
+    transition:
+        transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+        width 0.15s ease,
+        height 0.15s ease;
+}
+
+
+/* OFF */
+
+.avi-set-toggle:not(.active) {
+    background: #cfd8d4;
+}
+
+
+/* ON */
+
+.avi-set-toggle.active {
+    background: #c6a15b;
+
+    box-shadow:
+        0 0 0 2px rgba(198, 161, 91, 0.15);
+}
+
+
+/* Move knob to RIGHT when ON */
+
+.avi-set-toggle.active span {
+    transform: translateX(24px);
+}
+
+
+/* Hover */
+
+.avi-set-toggle:hover {
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.12);
+}
+
+
+/* Click feedback */
+
+.avi-set-toggle:active {
+    transform: scale(0.95);
+}
+
+
+.avi-set-toggle:active span {
+    width: 24px;
+    height: 24px;
+}
+
+
+/* Keyboard focus */
+
+.avi-set-toggle:focus-visible {
+    outline: 2px solid #c6a15b;
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   APPEARANCE
+========================================================= */
+
+.avi-set-theme-card {
+    overflow: hidden;
+
+    border: 1px solid #dfe6e2;
+
+    border-radius: 17px;
+
+    background: #fafbfa;
+}
+
+
+.avi-set-theme-preview {
+    height: 205px;
+
+    display: flex;
+
+    background: #edf1ee;
+
+    border-bottom: 1px solid #dfe6e2;
+}
+
+
+.avi-set-preview-sidebar {
+    width: 25%;
+
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 13px;
+
+    background: #102a26;
+}
+
+
+.avi-set-preview-logo {
+    width: 35px;
+    height: 35px;
+
+    margin-bottom: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #c6a15b;
+
+    color: #102a26;
+
+    font-size: 17px;
+}
+
+
+.avi-set-preview-sidebar > div:not(.avi-set-preview-logo) {
+    width: 80%;
+    height: 8px;
+
+    border-radius: 5px;
+
+    background: rgba(255,255,255,0.15);
+}
+
+
+.avi-set-preview-content {
+    flex: 1;
+
+    padding: 25px;
+}
+
+
+.avi-set-preview-top {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+
+.avi-set-preview-top span {
+    height: 10px;
+
+    border-radius: 5px;
+
+    background: #b9c4bf;
+}
+
+
+.avi-set-preview-top span:first-child {
+    width: 28%;
+}
+
+
+.avi-set-preview-top span:last-child {
+    width: 15%;
+}
+
+
+.avi-set-preview-card {
+    height: 95px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+}
+
+
+.avi-set-preview-card span {
+    height: 7px;
+
+    border-radius: 4px;
+
+    background: #dce4e0;
+}
+
+
+.avi-set-preview-card span:first-child {
+    width: 45%;
+}
+
+
+.avi-set-preview-card span:nth-child(2) {
+    width: 70%;
+}
+
+
+.avi-set-preview-card span:last-child {
+    width: 30%;
+}
+
+
+.avi-set-theme-info {
+    padding: 23px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+
+.avi-set-theme-info h3 {
+    color: #19332d;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 23px;
+}
+
+
+.avi-set-theme-info p {
+    max-width: 520px;
+
+    margin-top: 5px;
+
+    color: #788780;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   THEME TOGGLE CARD
+========================================================= */
+
+.avi-set-theme-toggle {
+    min-width: 220px;
+
+    padding: 12px 14px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    border: 1px solid #dfe6e2;
+
+    border-radius: 13px;
+
+    background: #ffffff;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.avi-set-theme-toggle:hover {
+    border-color: #c6a15b;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 18px rgba(25, 51, 45, 0.06);
+}
+
+
+.avi-set-theme-toggle:active {
+    transform: translateY(0) scale(0.99);
+}
+
+
+.avi-set-theme-toggle-icon {
+    width: 39px;
+    height: 39px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: #f4f6f4;
+
+    color: #aa8646;
+}
+
+
+.avi-set-theme-toggle-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+
+.avi-set-theme-toggle strong {
+    display: block;
+
+    color: #203b33;
+
+    font-size: 13px;
+}
+
+
+.avi-set-theme-toggle span {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #8b9792;
+
+    font-size: 10px;
+}
+
+
+.avi-set-theme-toggle > .avi-set-toggle {
+    margin-left: auto;
+}
+
+
+/* =========================================================
+   INFO BOX
+========================================================= */
+
+.avi-set-info-box {
+    margin-top: 20px;
+
+    padding: 16px 18px;
+
+    display: flex;
+
+    gap: 12px;
+
+    border: 1px solid rgba(198, 161, 91, 0.35);
+
+    border-radius: 13px;
+
+    background: rgba(198, 161, 91, 0.08);
+}
+
+
+.avi-set-info-box > svg {
+    flex-shrink: 0;
+
+    margin-top: 2px;
+
+    color: #aa8646;
+
+    width: 18px;
+    height: 18px;
+}
+
+
+.avi-set-info-box strong {
+    color: #5c4a29;
+
+    font-size: 12px;
+}
+
+
+.avi-set-info-box p {
+    margin-top: 3px;
+
+    color: #887a5d;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   PREFERENCES
+========================================================= */
+
+.avi-set-preference-card {
+    overflow: hidden;
+
+    border: 1px solid #dfe6e2;
+
+    border-radius: 15px;
+}
+
+
+.avi-set-preference-row {
+    min-height: 88px;
+
+    padding: 18px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    border-bottom: 1px solid #e5ebe8;
+}
+
+
+.avi-set-preference-row:last-child {
+    border-bottom: none;
+}
+
+
+.avi-set-preference-row h3 {
+    color: #223e36;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+.avi-set-preference-row p {
+    margin-top: 4px;
+
+    color: #85918d;
+
+    font-size: 12px;
+}
+
+
+.avi-set-preference-row select {
+    width: 190px;
+
+    padding: 11px 12px;
+
+    border: 1px solid #dce5e1;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    outline: none;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.avi-set-preference-row select:focus {
+    border-color: #c6a15b;
+
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.1);
+}
+
+
+/* =========================================================
+   DANGER ZONE
+========================================================= */
+
+.avi-set-danger-zone {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border: 1px solid #eadfd8;
+
+    border-radius: 15px;
+
+    background: #fcf9f7;
+}
+
+
+.avi-set-danger-heading {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+.avi-set-danger-heading > svg {
+    width: 21px;
+    height: 21px;
+
+    flex-shrink: 0;
+
+    color: #a46d52;
+}
+
+
+.avi-set-danger-heading h3 {
+    color: #6d4737;
+
+    font-size: 14px;
+}
+
+
+.avi-set-danger-heading p {
+    margin-top: 4px;
+
+    color: #927d73;
+
+    font-size: 11px;
+}
+
+
+.avi-set-danger-btn {
+    padding: 10px 15px;
+
+    border: 1px solid #c9a99a;
+
+    border-radius: 9px;
+
+    background: transparent;
+
+    color: #8a5945;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.avi-set-danger-btn:hover {
+    background: #f4eae5;
+
+    border-color: #a46d52;
+}
+
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+.avi-set-dark {
+    background: #0b1715;
+
+    color: #e9efec;
+}
+
+
+/* MAIN */
+
+.avi-set-dark .avi-set-main {
+    background: #0b1715;
+}
+
+
+.avi-set-dark .avi-set-main::-webkit-scrollbar-track {
+    background: #0b1715;
+}
+
+.avi-set-dark .avi-set-main::-webkit-scrollbar-thumb {
+    background: #496157;
+}
+
+.avi-set-dark .avi-set-main::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* HEADER */
+
+.avi-set-dark .avi-set-header h1 {
+    color: #f1f4f2;
+}
+
+
+.avi-set-dark .avi-set-header p {
+    color: #91a39c;
+}
+
+
+.avi-set-dark .avi-set-breadcrumb {
+    color: #70837c;
+}
+
+
+/* INNER MENU */
+
+.avi-set-dark .avi-set-menu {
+    background: #12231f;
+
+    border-color: #29413a;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.18);
+}
+
+
+.avi-set-dark .avi-set-menu-item {
+    color: #aab8b2;
+}
+
+
+.avi-set-dark .avi-set-menu-item:hover {
+    background: #1a302a;
+
+    color: #ffffff;
+}
+
+
+.avi-set-dark .avi-set-menu-active {
+    background: #c6a15b !important;
+
+    color: #102a26 !important;
+}
+
+
+.avi-set-dark .avi-set-menu-icon {
+    background: rgba(255,255,255,0.06);
+}
+
+
+/* SECTION */
+
+.avi-set-dark .avi-set-section {
+    background: #12231f;
+
+    border-color: #29413a;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,0.15);
+}
+
+
+.avi-set-dark .avi-set-section-heading {
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-section-heading h2 {
+    color: #f1f4f2;
+}
+
+
+.avi-set-dark .avi-set-section-heading p {
+    color: #91a39c;
+}
+
+
+/* PROFILE */
+
+.avi-set-dark .avi-set-profile-card {
+    background: #172b26;
+
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-profile-card h3 {
+    color: #f1f4f2;
+}
+
+
+.avi-set-dark .avi-set-profile-card p {
+    color: #aab8b2;
+}
+
+
+.avi-set-dark .avi-set-profile-card span {
+    color: #748780;
+}
+
+
+/* FORM */
+
+.avi-set-dark .avi-set-field label {
+    color: #b9c6c0;
+}
+
+
+.avi-set-dark .avi-set-input-wrap {
+    background: #0e1c19;
+
+    border-color: #304840;
+}
+
+
+.avi-set-dark .avi-set-input-wrap input,
+.avi-set-dark .avi-set-input-wrap select {
+    color: #e7eeeb;
+}
+
+
+.avi-set-dark .avi-set-input-wrap input::placeholder {
+    color: #667a72;
+}
+
+
+.avi-set-dark .avi-set-field input:read-only {
+    color: #73857e;
+}
+
+
+/* BUTTON */
+
+.avi-set-dark .avi-set-primary-btn {
+    background: #c6a15b;
+
+    color: #102a26;
+}
+
+
+.avi-set-dark .avi-set-primary-btn:hover {
+    background: #d2b16f;
+}
+
+
+/* SECURITY */
+
+.avi-set-dark .avi-set-security-card {
+    background: #172b26;
+
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-card-title h3 {
+    color: #edf3f0;
+}
+
+
+.avi-set-dark .avi-set-card-title p {
+    color: #84968f;
+}
+
+
+/* OPTIONS */
+
+.avi-set-dark .avi-set-option-card {
+    background: #172b26;
+
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-option-card:hover {
+    border-color: rgba(198, 161, 91, 0.5);
+
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.avi-set-dark .avi-set-option-info h3 {
+    color: #e7eeeb;
+}
+
+
+.avi-set-dark .avi-set-option-info p {
+    color: #84968f;
+}
+
+
+.avi-set-dark .avi-set-option-icon {
+    background: #20352f;
+
+    color: #c6a15b;
+}
+
+
+/* =========================================================
+   DARK MODE TOGGLE
+========================================================= */
+
+.avi-set-dark .avi-set-toggle:not(.active) {
+    background: #40524c;
+}
+
+
+.avi-set-dark .avi-set-toggle.active {
+    background: #c6a15b;
+
+    box-shadow:
+        0 3px 10px rgba(198, 161, 91, 0.28);
+}
+
+
+.avi-set-dark .avi-set-toggle span {
+    background: #f7faf8;
+
+    box-shadow:
+        0 2px 7px rgba(0, 0, 0, 0.35);
+}
+
+
+/* APPEARANCE */
+
+.avi-set-dark .avi-set-theme-card {
+    background: #172b26;
+
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-theme-preview {
+    background: #0e1c19;
+
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-preview-card {
+    background: #1c302a;
+}
+
+
+.avi-set-dark .avi-set-preview-card span {
+    background: #355047;
+}
+
+
+.avi-set-dark .avi-set-theme-info h3 {
+    color: #f1f4f2;
+}
+
+
+.avi-set-dark .avi-set-theme-info p {
+    color: #899b94;
+}
+
+
+.avi-set-dark .avi-set-theme-toggle {
+    background: #10231f;
+
+    border-color: #355047;
+}
+
+
+.avi-set-dark .avi-set-theme-toggle:hover {
+    border-color: #c6a15b;
+}
+
+
+.avi-set-dark .avi-set-theme-toggle strong {
+    color: #f1f4f2;
+}
+
+
+.avi-set-dark .avi-set-theme-toggle span {
+    color: #84968f;
+}
+
+
+.avi-set-dark .avi-set-theme-toggle-icon {
+    background: #1d342d;
+
+    color: #c6a15b;
+}
+
+
+/* PREFERENCES */
+
+.avi-set-dark .avi-set-preference-card {
+    border-color: #29413a;
+
+    background: #172b26;
+}
+
+
+.avi-set-dark .avi-set-preference-row {
+    border-color: #29413a;
+}
+
+
+.avi-set-dark .avi-set-preference-row h3 {
+    color: #e8efec;
+}
+
+
+.avi-set-dark .avi-set-preference-row p {
+    color: #84968f;
+}
+
+
+.avi-set-dark .avi-set-preference-row select {
+    background: #0e1c19;
+
+    border-color: #355047;
+
+    color: #e8efec;
+}
+
+
+.avi-set-dark .avi-set-preference-row select option {
+    background: #12231f;
+
+    color: #e8efec;
+}
+
+
+/* INFO */
+
+.avi-set-dark .avi-set-info-box {
+    background: rgba(198, 161, 91, 0.08);
+
+    border-color: rgba(198, 161, 91, 0.25);
+}
+
+
+.avi-set-dark .avi-set-info-box strong {
+    color: #d8bd88;
+}
+
+
+.avi-set-dark .avi-set-info-box p {
+    color: #95896e;
+}
+
+
+/* DANGER */
+
+.avi-set-dark .avi-set-danger-zone {
+    background: #211b18;
+
+    border-color: #49362e;
+}
+
+
+.avi-set-dark .avi-set-danger-heading h3 {
+    color: #d3a68f;
+}
+
+
+.avi-set-dark .avi-set-danger-heading p {
+    color: #9d8073;
+}
+
+
+.avi-set-dark .avi-set-danger-btn {
+    color: #d3a68f;
+
+    border-color: #705143;
+}
+
+
+.avi-set-dark .avi-set-danger-btn:hover {
+    background: #33241f;
+
+    border-color: #a46d52;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1400px) {
+
+    .avi-set-main {
+        width: calc(100% - 300px);
+
+        margin-left: 300px;
+
+        padding: 35px 30px 45px;
+    }
+
+    .avi-set-layout {
+        grid-template-columns: 250px minmax(0, 1fr);
+    }
+
+}
+
+
+@media (max-width: 1100px) {
+
+    .avi-set-main {
+        width: calc(100% - 300px);
+
+        margin-left: 300px;
+
+        padding: 30px 25px 40px;
+    }
+
+    .avi-set-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .avi-set-section {
+        padding: 25px;
+    }
+
+    .avi-set-menu {
+        padding: 13px;
+    }
+
+    .avi-set-menu-text span {
+        display: none;
+    }
+
+    .avi-set-theme-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .avi-set-page .avi-sidebar {
+        width: 250px;
+        min-width: 250px;
+    }
+
+    .avi-set-main {
+        width: calc(100% - 250px);
+
+        margin-left: 250px;
+
+        padding: 30px 20px 40px;
+    }
+
+    .avi-set-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .avi-set-menu {
+        position: static;
+
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 5px;
+    }
+
+    .avi-set-menu-title {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .avi-set-page {
+        height: auto;
+        min-height: 100vh;
+
+        overflow: visible;
+
+        display: block;
+    }
+
+    /*
+       On mobile the sidebar becomes part of the normal layout
+       so the whole page can scroll naturally.
+    */
+
+    .avi-set-page .avi-sidebar {
+        position: relative !important;
+
+        top: auto;
+        left: auto;
+
+        width: 100%;
+        min-width: 100%;
+
+        height: auto;
+        min-height: auto;
+
+        overflow: visible;
+    }
+
+    .avi-set-page .avi-sidebar .avi-brand {
+        position: relative;
+
+        top: auto;
+    }
+
+    .avi-set-page .avi-sidebar .avi-sidebar-bottom {
+        position: relative;
+
+        bottom: auto;
+    }
+
+    .avi-set-main {
+        width: 100%;
+
+        height: auto;
+
+        margin-left: 0;
+
+        padding: 25px 18px 35px;
+
+        overflow: visible;
+    }
+
+    .avi-set-header {
+        flex-direction: column;
+    }
+
+    .avi-set-header h1 {
+        font-size: 34px;
+    }
+
+    .avi-set-section {
+        padding: 20px;
+    }
+
+    .avi-set-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avi-set-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .avi-set-section-heading {
+        gap: 15px;
+    }
+
+    .avi-set-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .avi-set-theme-preview {
+        height: 160px;
+    }
+
+    .avi-set-theme-info {
+        padding: 18px;
+    }
+
+    .avi-set-theme-toggle {
+        width: 100%;
+    }
+
+    .avi-set-preference-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .avi-set-preference-row select {
+        width: 100%;
+    }
+
+    .avi-set-danger-zone {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .avi-set-danger-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL DEVICES
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .avi-set-main {
+        padding: 20px 14px 30px;
+    }
+
+    .avi-set-section {
+        padding: 17px;
+        border-radius: 16px;
+    }
+
+    .avi-set-profile-card {
+        padding: 15px;
+    }
+
+    .avi-set-avatar-large {
+        width: 55px;
+        height: 55px;
+
+        border-radius: 15px;
+
+        font-size: 21px;
+    }
+
+    .avi-set-option-card {
+        padding: 15px;
+    }
+
+    .avi-set-option-info {
+        gap: 10px;
+    }
+
+    .avi-set-option-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .avi-set-toggle {
+        width: 50px;
+        height: 29px;
+    }
+
+    .avi-set-toggle span {
+        width: 21px;
+        height: 21px;
+
+        top: 4px;
+        left: 4px;
+    }
+
+    .avi-set-toggle.active span {
+        transform: translateX(21px);
+    }
+
+}
+
+/* =========================================================
+   AVIORA ADMIN SETTINGS
+   GLOBAL ADMIN DARK MODE ADD-ON
+   APPEND ONLY - DO NOT REMOVE EXISTING CSS
+========================================================= */
+
+
+/* =========================================================
+   SETTINGS PAGE
+========================================================= */
+
+.admin-dark .avi-set-page {
+    background: #111816;
+    color: #e8eee9;
+}
+
+
+/* =========================================================
+   MAIN AREA
+========================================================= */
+
+.admin-dark .avi-set-main {
+    background: #111816;
+}
+
+.admin-dark .avi-set-main::-webkit-scrollbar-track {
+    background: #111816;
+}
+
+.admin-dark .avi-set-main::-webkit-scrollbar-thumb {
+    background: #34413b;
+}
+
+.admin-dark .avi-set-main::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.admin-dark .avi-set-page .avi-sidebar {
+    background: #102a26;
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-page .avi-sidebar::-webkit-scrollbar-track {
+    background: #102a26;
+}
+
+.admin-dark .avi-set-page .avi-sidebar::-webkit-scrollbar-thumb {
+    background: #34413b;
+}
+
+.admin-dark .avi-set-page .avi-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-dark .avi-set-breadcrumb {
+    color: #7f8d86;
+}
+
+.admin-dark .avi-set-breadcrumb span {
+    color: #d3b36a;
+}
+
+.admin-dark .avi-set-header h1 {
+    color: #f1f4f1;
+}
+
+.admin-dark .avi-set-header p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   SAVE MESSAGE
+========================================================= */
+
+.admin-dark .avi-set-save-message {
+    background: rgba(198, 161, 91, 0.10);
+    border-color: rgba(198, 161, 91, 0.30);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   INNER SETTINGS MENU
+========================================================= */
+
+.admin-dark .avi-set-menu {
+    background: #1b2521;
+    border-color: #34413b;
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.20);
+}
+
+.admin-dark .avi-set-menu-title {
+    color: #718078;
+}
+
+.admin-dark .avi-set-menu-item {
+    color: #aebbb5;
+}
+
+.admin-dark .avi-set-menu-item:hover {
+    background: #222d28;
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-menu-active {
+    background: #c6a15b !important;
+    color: #102a26 !important;
+}
+
+.admin-dark .avi-set-menu-icon {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.admin-dark .avi-set-menu-active .avi-set-menu-icon {
+    background: rgba(255, 255, 255, 0.20);
+}
+
+
+/* =========================================================
+   CONTENT SECTION
+========================================================= */
+
+.admin-dark .avi-set-section {
+    background: #1b2521;
+    border-color: #34413b;
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.admin-dark .avi-set-section-heading {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avi-set-kicker {
+    color: #d3b36a;
+}
+
+.admin-dark .avi-set-section-heading h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-section-heading p {
+    color: #899790;
+}
+
+.admin-dark .avi-set-heading-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   PROFILE CARD
+========================================================= */
+
+.admin-dark .avi-set-profile-card {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-avatar-large {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avi-set-profile-card h3 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-profile-card p {
+    color: #aebbb5;
+}
+
+.admin-dark .avi-set-profile-card span {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.admin-dark .avi-set-field label {
+    color: #b9c6c0;
+}
+
+.admin-dark .avi-set-input-wrap {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-input-wrap:focus-within {
+    border-color: #c6a15b;
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.12);
+}
+
+.admin-dark .avi-set-input-wrap svg {
+    color: #c6a15b;
+}
+
+.admin-dark .avi-set-field input,
+.admin-dark .avi-set-field select,
+.admin-dark .avi-set-preference-row select {
+    color: #dce5df;
+}
+
+.admin-dark .avi-set-field input::placeholder {
+    color: #718078;
+}
+
+.admin-dark .avi-set-field input:read-only {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   ACTION ROW
+========================================================= */
+
+.admin-dark .avi-set-action-row {
+    border-top-color: #303b36;
+}
+
+.admin-dark .avi-set-primary-btn {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avi-set-primary-btn:hover {
+    background: #d2b16f;
+    box-shadow:
+        0 8px 20px rgba(198, 161, 91, 0.18);
+}
+
+
+/* =========================================================
+   SECURITY CARD
+========================================================= */
+
+.admin-dark .avi-set-security-card {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-card-icon {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+.admin-dark .avi-set-card-title h3 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-card-title p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   OPTION CARDS
+========================================================= */
+
+.admin-dark .avi-set-option-card {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-option-card:hover {
+    background: #1b2521;
+    border-color: rgba(198, 161, 91, 0.50);
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.15);
+}
+
+.admin-dark .avi-set-option-info h3 {
+    color: #e8eee9;
+}
+
+.admin-dark .avi-set-option-info p {
+    color: #899790;
+}
+
+.admin-dark .avi-set-option-icon {
+    background: #202a26;
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   TOGGLE
+========================================================= */
+
+.admin-dark .avi-set-toggle:not(.active) {
+    background: #40524c;
+}
+
+.admin-dark .avi-set-toggle.active {
+    background: #c6a15b;
+    box-shadow:
+        0 3px 10px rgba(198, 161, 91, 0.28);
+}
+
+.admin-dark .avi-set-toggle span {
+    background: #f7faf8;
+    box-shadow:
+        0 2px 7px rgba(0, 0, 0, 0.35);
+}
+
+.admin-dark .avi-set-toggle:hover {
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.12);
+}
+
+
+/* =========================================================
+   APPEARANCE CARD
+========================================================= */
+
+.admin-dark .avi-set-theme-card {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-theme-preview {
+    background: #0e1c19;
+    border-bottom-color: #34413b;
+}
+
+.admin-dark .avi-set-preview-sidebar {
+    background: #102a26;
+}
+
+.admin-dark .avi-set-preview-logo {
+    background: #c6a15b;
+    color: #102a26;
+}
+
+.admin-dark .avi-set-preview-top span {
+    background: #40524c;
+}
+
+.admin-dark .avi-set-preview-card {
+    background: #1b2a25;
+}
+
+.admin-dark .avi-set-preview-card span {
+    background: #344a42;
+}
+
+.admin-dark .avi-set-theme-info {
+    background: #151e1b;
+}
+
+.admin-dark .avi-set-theme-info h3 {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-theme-info p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   THEME TOGGLE CARD
+========================================================= */
+
+.admin-dark .avi-set-theme-toggle {
+    background: #1b2521;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-theme-toggle:hover {
+    background: #222d28;
+    border-color: #c6a15b;
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .avi-set-theme-toggle-icon {
+    background: #202f2a;
+    color: #d3b36a;
+}
+
+.admin-dark .avi-set-theme-toggle strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-theme-toggle span {
+    color: #899790;
+}
+
+
+/* =========================================================
+   INFO BOX
+========================================================= */
+
+.admin-dark .avi-set-info-box {
+    background: rgba(198, 161, 91, 0.08);
+    border-color: rgba(198, 161, 91, 0.28);
+}
+
+.admin-dark .avi-set-info-box > svg {
+    color: #d3b36a;
+}
+
+.admin-dark .avi-set-info-box strong {
+    color: #d8bd88;
+}
+
+.admin-dark .avi-set-info-box p {
+    color: #95896e;
+}
+
+
+/* =========================================================
+   PREFERENCES
+========================================================= */
+
+.admin-dark .avi-set-preference-card {
+    background: #151e1b;
+    border-color: #34413b;
+}
+
+.admin-dark .avi-set-preference-row {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .avi-set-preference-row h3 {
+    color: #e8eee9;
+}
+
+.admin-dark .avi-set-preference-row p {
+    color: #899790;
+}
+
+.admin-dark .avi-set-preference-row select {
+    background: #0e1c19;
+    border-color: #34413b;
+    color: #e8eee9;
+}
+
+.admin-dark .avi-set-preference-row select:focus {
+    border-color: #c6a15b;
+    box-shadow:
+        0 0 0 3px rgba(198, 161, 91, 0.12);
+}
+
+.admin-dark .avi-set-preference-row select option {
+    background: #1b2521;
+    color: #e8eee9;
+}
+
+
+/* =========================================================
+   DANGER ZONE
+========================================================= */
+
+.admin-dark .avi-set-danger-zone {
+    background: #211b18;
+    border-color: #49362e;
+}
+
+.admin-dark .avi-set-danger-heading > svg {
+    color: #d48679;
+}
+
+.admin-dark .avi-set-danger-heading h3 {
+    color: #d3a68f;
+}
+
+.admin-dark .avi-set-danger-heading p {
+    color: #9d8073;
+}
+
+.admin-dark .avi-set-danger-btn {
+    background: transparent;
+    color: #d3a68f;
+    border-color: #705143;
+}
+
+.admin-dark .avi-set-danger-btn:hover {
+    background: #33241f;
+    border-color: #a46d52;
+}
+
+
+/* =========================================================
+   RESPONSIVE DARK MODE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .admin-dark .avi-set-menu,
+    .admin-dark .avi-set-section {
+        background: #1b2521;
+        border-color: #34413b;
+    }
+
+    .admin-dark .avi-set-theme-info {
+        background: #151e1b;
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .admin-dark .avi-set-menu {
+        background: #1b2521;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .admin-dark .avi-set-page {
+        background: #111816;
+    }
+
+    .admin-dark .avi-set-main {
+        background: #111816;
+    }
+
+    .admin-dark .avi-set-section {
+        background: #1b2521;
+    }
+
+    .admin-dark .avi-set-menu {
+        background: #1b2521;
+    }
+
+    .admin-dark .avi-set-theme-toggle {
+        background: #1b2521;
+    }
+
+    .admin-dark .avi-set-preference-row {
+        background: #151e1b;
+    }
+}
+
+
+/* =========================================================
+   DARK MODE FORM CONTROLS
+========================================================= */
+
+.admin-dark .avi-set-field input,
+.admin-dark .avi-set-field select,
+.admin-dark .avi-set-preference-row select {
+    color-scheme: dark;
+}
+
+
+/* =========================================================
+   UNIVERSAL SETTINGS TEXT SAFETY
+========================================================= */
+
+.admin-dark .avi-set-page h1,
+.admin-dark .avi-set-page h2,
+.admin-dark .avi-set-page h3,
+.admin-dark .avi-set-page strong {
+    color: #edf2ef;
+}
+
+.admin-dark .avi-set-page p {
+    color: #899790;
+}
+/* =========================================================
+   SETTINGS SIDEBAR - GLOBAL ADMIN DARK MODE
+========================================================= */
+
+.admin-dark .avi-sidebar {
+    background: #111816 !important;
+    color: #edf2ef !important;
+}
+
+.admin-dark .avi-sidebar .avi-brand-text h2 {
+    color: #f1f4f1 !important;
+}
+
+.admin-dark .avi-sidebar .avi-brand-text span {
+    color: #d3b36a !important;
+}
+
+.admin-dark .avi-sidebar .avi-menu-heading {
+    color: #71817a !important;
+}
+
+.admin-dark .avi-sidebar .avi-nav-item {
+    color: #aebbb5 !important;
+}
+
+.admin-dark .avi-sidebar .avi-nav-item:hover {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: #f1f4f1 !important;
+}
+
+.admin-dark .avi-sidebar .avi-nav-active {
+    background: #c6a15b !important;
+    color: #102a26 !important;
+}
+
+.admin-dark .avi-sidebar .avi-nav-active:hover {
+    background: #d2b16f !important;
+    color: #102a26 !important;
+}
+
+.admin-dark .avi-sidebar .avi-sidebar-bottom {
+    border-top-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.admin-dark .avi-sidebar .avi-user-avatar {
+    background: #c6a15b !important;
+    color: #102a26 !important;
+}
+
+.admin-dark .avi-sidebar .avi-user-details h4 {
+    color: #edf2ef !important;
+}
+
+.admin-dark .avi-sidebar .avi-user-details span {
+    color: #7f9088 !important;
+}
+
+.admin-dark .avi-sidebar .avi-logout {
+    color: #aebbb5 !important;
+}
+
+.admin-dark .avi-sidebar .avi-logout:hover {
+    background: rgba(198, 161, 91, 0.10) !important;
+    color: #d3b36a !important;
+}
+.admin-dark .avi-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.admin-dark .avi-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.admin-dark .avi-sidebar::-webkit-scrollbar-thumb {
+    background: #34413b;
+    border-radius: 10px;
+}
+
+.admin-dark .avi-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}

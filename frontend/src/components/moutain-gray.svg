@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220">
+
+  <defs>
+    <linearGradient id="mountain" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8b8b8b"></stop>
+      <stop offset="100%" stop-color="#5f5f5f"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Back Mountains -->
+  <path d="M0 170
+       L90 110
+       L170 165
+       L280 70
+       L410 165
+       L560 90
+       L700 170
+       L860 120
+       L1000 165
+       L1120 80
+       L1200 170
+       L1200 220
+       L0 220Z" fill="#c8c8c8"></path>
+
+  <!-- Front Mountains -->
+  <path d="M0 185
+       L120 140
+       L250 195
+       L360 110
+       L500 195
+       L640 145
+       L760 200
+       L930 130
+       L1080 185
+       L1200 165
+       L1200 220
+       L0 220Z" fill="url(#mountain)"></path>
+
+  <!-- Pine Trees -->
+  <g fill="#4f4f4f">
+    <polygon points="40,180 55,145 70,180"></polygon>
+    <rect x="52" y="180" width="6" height="18"></rect>
+
+    <polygon points="100,185 116,145 132,185"></polygon>
+    <rect x="113" y="185" width="6" height="18"></rect>
+
+    <polygon points="1030,185 1046,145 1062,185"></polygon>
+    <rect x="1043" y="185" width="6" height="18"></rect>
+
+    <polygon points="1100,182 1116,145 1132,182"></polygon>
+    <rect x="1113" y="182" width="6" height="18"></rect>
+  </g>
+
+  <!-- Eiffel Tower -->
+  <g fill="#555">
+    <polygon points="790,195 810,120 830,195"></polygon>
+    <rect x="806" y="110" width="8" height="12"></rect>
+    <rect x="804" y="194" width="12" height="8"></rect>
+  </g>
+
+  <!-- Taj Mahal -->
+  <g fill="#666">
+    <rect x="560" y="155" width="70" height="40"></rect>
+    <ellipse cx="595" cy="145" rx="18" ry="18"></ellipse>
+    <rect x="550" y="145" width="6" height="50"></rect>
+    <rect x="634" y="145" width="6" height="50"></rect>
+  </g>
+
+  <!-- Leaning Tower -->
+  <g fill="#666">
+    <polygon points="900,145 920,145 930,195 910,195"></polygon>
+    <line x1="904" y1="155" x2="925" y2="155" stroke="#ffffff" stroke-width="2"></line>
+    <line x1="906" y1="167" x2="927" y2="167" stroke="#ffffff" stroke-width="2"></line>
+    <line x1="908" y1="179" x2="929" y2="179" stroke="#ffffff" stroke-width="2"></line>
+  </g>
+
+</svg>

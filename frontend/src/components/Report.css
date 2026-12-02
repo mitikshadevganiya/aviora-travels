@@ -1,0 +1,956 @@
+/* =========================================================
+   AVIORA TRAVELS - ADMIN REPORT
+   GREEN + GOLD LUXURY THEME
+   LARGE FONT DESIGN
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+.report-page {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 45px 55px 70px;
+
+    background: #f6f8f5;
+
+    color: #16352f;
+
+    font-family: "Inter", sans-serif;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.report-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 38px;
+}
+
+.report-label {
+    color: #b18a45;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.report-header h1 {
+    margin-top: 10px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 52px;
+
+    font-weight: 600;
+
+    color: #16352f;
+}
+
+.report-header p {
+    margin-top: 8px;
+
+    color: #718078;
+
+    font-size: 16px;
+}
+
+.report-date {
+    padding: 13px 22px;
+
+    border: 1px solid #c6a15b;
+
+    border-radius: 30px;
+
+    color: #9b7638;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   SUMMARY
+========================================================= */
+
+.report-summary {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 22px;
+
+    margin-bottom: 30px;
+}
+
+.report-card {
+    padding: 27px 28px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    border: 1px solid #e2e8e3;
+
+    box-shadow: 0 10px 30px rgba(22, 53, 47, 0.08);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.report-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 4px;
+
+    background: #c6a15b;
+}
+
+.report-card-label {
+    color: #7a8781;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.7px;
+}
+
+.report-card strong {
+    display: block;
+
+    margin-top: 12px;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 42px;
+
+    font-weight: 600;
+}
+
+.report-card p {
+    margin-top: 5px;
+
+    color: #89948f;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   GRAPH AREA
+========================================================= */
+
+.report-graphs {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+    margin-bottom: 28px;
+}
+
+.report-box {
+    background: #ffffff;
+
+    border: 1px solid #e2e8e3;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow: 0 10px 30px rgba(22, 53, 47, 0.07);
+}
+
+.report-box-header {
+    margin-bottom: 30px;
+}
+
+.report-box-header h2 {
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+
+    font-weight: 600;
+}
+
+.report-box-header p {
+    margin-top: 7px;
+
+    color: #89948f;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   STATUS GRAPH
+========================================================= */
+
+.status-chart {
+    padding-top: 8px;
+}
+
+.status-row {
+    margin-bottom: 28px;
+}
+
+.status-info {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+}
+
+.status-info span {
+    color: #30413b;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+.status-info strong {
+    color: #9b7638;
+
+    font-size: 18px;
+}
+
+.bar-background {
+    width: 100%;
+
+    height: 19px;
+
+    background: #edf1ed;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.active-bar {
+    height: 100%;
+
+    background: #2d6a5b;
+
+    border-radius: 20px;
+
+    transition: width 0.6s ease;
+}
+
+.inactive-bar {
+    height: 100%;
+
+    background: #c6a15b;
+
+    border-radius: 20px;
+
+    transition: width 0.6s ease;
+}
+
+
+/* =========================================================
+   COUNTRY GRAPH
+========================================================= */
+
+.country-row {
+    margin-bottom: 18px;
+}
+
+.country-info {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 7px;
+}
+
+.country-info span {
+    color: #30413b;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.country-info strong {
+    color: #9b7638;
+
+    font-size: 14px;
+}
+
+.country-bar-bg {
+    width: 100%;
+
+    height: 13px;
+
+    background: #edf1ed;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.country-bar {
+    height: 100%;
+
+    background: #2d6a5b;
+
+    border-radius: 20px;
+
+    transition: width 0.6s ease;
+}
+
+
+/* =========================================================
+   REPORT CONTENT
+========================================================= */
+
+.report-content {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+.content-box {
+    background: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border: 1px solid #e2e8e3;
+
+    box-shadow: 0 10px 30px rgba(22, 53, 47, 0.06);
+}
+
+.content-box h2 {
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 28px;
+
+    margin-bottom: 17px;
+}
+
+.content-box p {
+    color: #68766f;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 10px;
+}
+
+.content-box strong {
+    color: #2d6a5b;
+}
+
+
+/* =========================================================
+   USERS REPORT
+========================================================= */
+
+.users-report {
+    background: #ffffff;
+
+    border: 1px solid #e2e8e3;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(22, 53, 47, 0.07);
+
+    overflow: hidden;
+}
+
+.users-report-header {
+    padding: 28px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #e5e9e6;
+}
+
+.users-report-header h2 {
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 30px;
+}
+
+.users-report-header p {
+    margin-top: 5px;
+
+    color: #89948f;
+
+    font-size: 14px;
+}
+
+.users-report-header > span {
+    padding: 10px 17px;
+
+    border-radius: 25px;
+
+    background: #f1e6c8;
+
+    color: #9b7638;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.users-report table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 800px;
+}
+
+.users-report th {
+    padding: 18px 25px;
+
+    text-align: left;
+
+    background: #16352f;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+}
+
+.users-report td {
+    padding: 18px 25px;
+
+    border-bottom: 1px solid #edf0ed;
+
+    color: #4e5d56;
+
+    font-size: 14px;
+}
+
+.users-report tbody tr:hover {
+    background: #f8faf8;
+}
+
+.users-report td:first-child {
+    color: #16352f;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.status-active,
+.status-inactive {
+    display: inline-block;
+
+    padding: 6px 13px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+.status-active {
+    background: #e4f2ec;
+
+    color: #2d6a5b;
+}
+
+.status-inactive {
+    background: #f5ead3;
+
+    color: #9b7638;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.report-loading {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #16352f;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 32px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .report-page {
+        padding: 35px 30px 60px;
+    }
+
+    .report-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .report-graphs {
+        grid-template-columns: 1fr;
+    }
+
+    .report-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .report-page {
+        padding: 25px 17px 45px;
+    }
+
+    .report-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+    .report-header h1 {
+        font-size: 40px;
+    }
+
+    .report-header p {
+        font-size: 13px;
+    }
+
+    .report-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .report-box {
+        padding: 23px;
+    }
+
+    .report-box-header h2 {
+        font-size: 25px;
+    }
+
+    .content-box {
+        padding: 23px;
+    }
+
+    .content-box h2 {
+        font-size: 25px;
+    }
+
+    .users-report-header {
+        padding: 23px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+}
+/* =========================================================
+   AVIORA TRAVELS - ADMIN REPORT
+   DARK MODE ADD-ON
+   APPEND ONLY - DO NOT REMOVE EXISTING CSS
+========================================================= */
+
+
+/* =========================================================
+   MAIN REPORT PAGE
+========================================================= */
+
+.admin-dark .report-page {
+    background: #111816;
+    color: #e8eee9;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-dark .report-label {
+    color: #d3b36a;
+}
+
+.admin-dark .report-header h1 {
+    color: #f1f4f1;
+}
+
+.admin-dark .report-header p {
+    color: #899790;
+}
+
+.admin-dark .report-date {
+    background: #1b2521;
+    border-color: #c6a15b;
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+========================================================= */
+
+.admin-dark .report-card {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .report-card::before {
+    background: #c6a15b;
+}
+
+.admin-dark .report-card-label {
+    color: #899790;
+}
+
+.admin-dark .report-card strong {
+    color: #edf2ef;
+}
+
+.admin-dark .report-card p {
+    color: #7f8d86;
+}
+
+
+/* =========================================================
+   GRAPH BOXES
+========================================================= */
+
+.admin-dark .report-box {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .report-box-header h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .report-box-header p {
+    color: #899790;
+}
+
+
+/* =========================================================
+   STATUS GRAPH
+========================================================= */
+
+.admin-dark .status-info span {
+    color: #cbd6d0;
+}
+
+.admin-dark .status-info strong {
+    color: #d3b36a;
+}
+
+.admin-dark .bar-background {
+    background: #303b36;
+}
+
+.admin-dark .active-bar {
+    background: #2d6a5b;
+}
+
+.admin-dark .inactive-bar {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   COUNTRY GRAPH
+========================================================= */
+
+.admin-dark .country-info span {
+    color: #cbd6d0;
+}
+
+.admin-dark .country-info strong {
+    color: #d3b36a;
+}
+
+.admin-dark .country-bar-bg {
+    background: #303b36;
+}
+
+.admin-dark .country-bar {
+    background: #2d6a5b;
+}
+
+
+/* =========================================================
+   REPORT CONTENT
+========================================================= */
+
+.admin-dark .content-box {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .content-box h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .content-box p {
+    color: #9eada6;
+}
+
+.admin-dark .content-box strong {
+    color: #67ae97;
+}
+
+
+/* =========================================================
+   USERS REPORT
+========================================================= */
+
+.admin-dark .users-report {
+    background: #1b2521;
+    border-color: #34413b;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.admin-dark .users-report-header {
+    border-bottom-color: #303b36;
+}
+
+.admin-dark .users-report-header h2 {
+    color: #edf2ef;
+}
+
+.admin-dark .users-report-header p {
+    color: #899790;
+}
+
+.admin-dark .users-report-header > span {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-dark .users-report th {
+    background: #102a26;
+    color: #edf2ef;
+}
+
+.admin-dark .users-report td {
+    border-bottom-color: #303b36;
+    color: #aebbb5;
+}
+
+.admin-dark .users-report tbody tr:hover {
+    background: #151e1b;
+}
+
+.admin-dark .users-report td:first-child {
+    color: #dce5df;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.admin-dark .status-active {
+    background: rgba(78, 156, 114, 0.14);
+    color: #67ae97;
+}
+
+.admin-dark .status-inactive {
+    background: rgba(198, 161, 91, 0.14);
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.admin-dark .report-loading {
+    background: #111816;
+    color: #d3b36a;
+}
+
+
+/* =========================================================
+   TABLE SCROLLBAR
+========================================================= */
+
+.admin-dark .table-wrapper {
+    scrollbar-color: #34413b #111816;
+}
+
+.admin-dark .table-wrapper::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.admin-dark .table-wrapper::-webkit-scrollbar-track {
+    background: #111816;
+}
+
+.admin-dark .table-wrapper::-webkit-scrollbar-thumb {
+    background: #34413b;
+    border-radius: 10px;
+}
+
+.admin-dark .table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #c6a15b;
+}
+
+
+/* =========================================================
+   RESPONSIVE DARK MODE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .admin-dark .report-page {
+        background: #111816;
+    }
+
+    .admin-dark .report-card,
+    .admin-dark .report-box,
+    .admin-dark .content-box {
+        background: #1b2521;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .admin-dark .report-page {
+        background: #111816;
+    }
+
+    .admin-dark .report-date {
+        background: #1b2521;
+    }
+
+    .admin-dark .users-report-header {
+        background: #1b2521;
+    }
+
+}
+
+
+/* =========================================================
+   GENERAL DARK TEXT SAFETY
+========================================================= */
+
+.admin-dark .report-page h1,
+.admin-dark .report-page h2,
+.admin-dark .report-page h3,
+.admin-dark .report-page strong {
+    color: #edf2ef;
+}
+
+.admin-dark .report-page p {
+    color: #899790;
+}

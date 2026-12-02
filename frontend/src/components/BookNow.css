@@ -1,0 +1,2938 @@
+/* =====================================================
+   AVIORA BOOK NOW PAGE
+   COMPLETE RESPONSIVE DESIGN
+===================================================== */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   ROOT
+===================================================== */
+
+.booknow-page {
+   --primary: #16496f;
+  --primary-dark: #103a59;
+  --primary-light: #edf3f6;
+  --accent: #d09a32;
+  --text: #182b3a;
+  --muted: #71808d;
+  --border: #e2e0dc;
+  --background: #ffffff;
+  --card: #ffffff;
+  --success: #16a34a;
+  --danger: #ef476f;
+
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.booknow-page * {
+  box-sizing: border-box;
+}
+
+.booknow-page button,
+.booknow-page input,
+.booknow-page textarea {
+  font-family: inherit;
+}
+
+.booknow-page button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.booking-header {
+  height: 76px;
+  background: rgba(255, 255, 255, 0.96);
+
+  border-bottom: 1px solid #e9edf3;
+
+  display: flex;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+
+  z-index: 100;
+
+  backdrop-filter: blur(12px);
+}
+
+.booking-navbar {
+  width: min(1240px, 94%);
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.booking-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.booking-logo img {
+  width: 43px;
+  height: 43px;
+
+  object-fit: contain;
+}
+
+.booking-logo h2 {
+  margin: 0;
+
+  color: var(--primary-dark);
+
+  font-size: 20px;
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1;
+}
+
+.booking-logo span {
+  margin-top: 5px;
+
+  color: var(--accent);
+
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 2px;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.booking-nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 32px;
+}
+
+.booking-nav-links a {
+  position: relative;
+
+  text-decoration: none;
+
+  color: #52606d;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.booking-nav-links a::after {
+  content: "";
+
+  position: absolute;
+
+  width: 0;
+  height: 2px;
+
+  left: 0;
+  bottom: -8px;
+
+  background: var(--accent);
+
+  border-radius: 10px;
+
+  transition: 0.3s ease;
+}
+
+.booking-nav-links a:hover {
+  color: var(--accent);
+}
+
+.booking-nav-links a:hover::after {
+  width: 100%;
+}
+
+
+/* =====================================================
+   HEADER ACTIONS
+===================================================== */
+
+.booking-header-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.booking-theme-btn,
+.booking-menu-btn {
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid #e1e7ef;
+
+  background: #ffffff;
+
+  border-radius: 12px;
+
+  color: var(--primary);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  transition: 0.3s ease;
+}
+
+.booking-theme-btn:hover,
+.booking-menu-btn:hover {
+  background: var(--primary-light);
+
+  border-color: var(--accent);
+
+  transform: translateY(-2px);
+}
+
+.booking-profile-link {
+  min-height: 42px;
+
+  padding: 0 17px;
+
+  border-radius: 12px;
+
+  background: var(--primary);
+  color: #ffffff;
+
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.booking-profile-link:hover {
+  background: var(--primary-dark);
+
+  transform: translateY(-2px);
+}
+
+.booking-menu-btn {
+  display: none;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.booking-hero {
+  min-height: 330px;
+
+  display: flex;
+  align-items: center;
+
+  position: relative;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(12, 35, 60, 0.95),
+      rgba(23, 58, 99, 0.82)
+    ),
+    url("./bookbg.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  overflow: hidden;
+}
+
+.booking-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  border-radius: 50%;
+
+  right: -120px;
+  top: -200px;
+
+  background: rgba(103, 178, 255, 0.12);
+}
+
+.booking-hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  left: -100px;
+  bottom: -180px;
+
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.booking-hero-content {
+  width: min(1240px, 94%);
+  margin: auto;
+
+  position: relative;
+  z-index: 2;
+
+  color: #ffffff;
+}
+
+.booking-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 9px 14px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  border-radius: 30px;
+
+  font-size: 12px;
+
+  color: #d5e7ff;
+
+  margin-bottom: 18px;
+}
+
+.booking-breadcrumb svg {
+  color: #8fc2ff;
+}
+
+.booking-hero h1 {
+  max-width: 650px;
+
+  margin: 0;
+
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 700;
+
+  line-height: 1.12;
+}
+
+.booking-hero h1 span {
+  color: #8fc2ff;
+}
+
+.booking-hero p {
+  max-width: 600px;
+
+  margin: 18px 0 0;
+
+  color: #d5e4f5;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.booking-content {
+  padding: 55px 0 80px;
+}
+
+.booking-container {
+  width: min(1240px, 94%);
+  margin: auto;
+}
+
+.booking-layout {
+  display: grid;
+
+  /* LEFT FORM + WIDER SUMMARY */
+  grid-template-columns: minmax(0, 1fr) minmax(460px, 520px);
+
+  gap: 30px;
+
+  align-items: start;
+
+  width: 100%;
+  max-width: 100%;
+}
+
+
+/* =====================================================
+   LEFT SECTION
+===================================================== */
+
+.booking-left {
+  min-width: 0;
+}
+
+
+/* =====================================================
+   TRIP CARD
+===================================================== */
+
+.trip-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 16px;
+
+  display: grid;
+  grid-template-columns: 135px minmax(0, 1fr) 250px;
+  align-items: center;
+
+  gap: 18px;
+  margin-bottom: 24px;
+
+  box-shadow: 0 12px 35px rgba(16, 40, 70, 0.06);
+  transition: 0.3s ease;
+}
+
+.trip-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 45px rgba(16, 40, 70, 0.1);
+}
+
+.trip-image {
+  flex-shrink: 0;
+}
+
+.trip-image img {
+  width: 135px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+.trip-info {
+  min-width: 0;
+}
+
+.trip-info > span {
+  display: block;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+
+.trip-info h2 {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.trip-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.trip-details p {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.trip-details svg {
+  color: var(--accent);
+}
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.booking-form-card {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 22px;
+
+  padding: 34px;
+
+  box-shadow:
+    0 12px 40px rgba(16, 40, 70, 0.06);
+}
+
+
+/* =====================================================
+   FORM HEADING
+===================================================== */
+
+.form-heading {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding-bottom: 25px;
+
+  margin-bottom: 28px;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.form-icon {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 14px;
+
+  background: var(--primary-light);
+
+  color: var(--accent);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 21px;
+
+  flex-shrink: 0;
+}
+
+.form-heading h2 {
+  margin: 0;
+
+  font-size: 21px;
+
+  color: var(--text);
+}
+
+.form-heading p {
+  margin: 4px 0 0;
+
+  color: var(--muted);
+
+  font-size: 12px;
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.booking-form-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 0 20px;
+}
+
+.booking-field {
+  margin-bottom: 21px;
+}
+
+.booking-field label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #344054;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.booking-input {
+  height: 52px;
+
+  border: 1px solid #dce3ec;
+
+  border-radius: 12px;
+
+  padding: 0 15px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  background: #ffffff;
+
+  transition: all 0.25s ease;
+}
+
+.booking-input:hover {
+  border-color: #b9c7d8;
+}
+
+.booking-input:focus-within {
+  border-color: var(--accent);
+
+  box-shadow:
+    0 0 0 4px rgba(79, 147, 230, 0.1);
+}
+
+.booking-input svg {
+  flex-shrink: 0;
+
+  color: #7b8794;
+
+  font-size: 17px;
+}
+
+.booking-input input {
+  width: 100%;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-size: 13px;
+}
+
+.booking-input input::placeholder {
+  color: #98a2b3;
+}
+
+
+/* DATE INPUT */
+
+.booking-input input[type="date"] {
+  cursor: pointer;
+}
+
+
+/* NUMBER INPUT */
+
+.booking-input input[type="number"] {
+  appearance: auto;
+}
+
+
+/* =====================================================
+   TEXTAREA
+===================================================== */
+
+.booking-textarea {
+  min-height: 140px;
+
+  border: 1px solid #dce3ec;
+
+  border-radius: 14px;
+
+  padding: 15px;
+
+  display: flex;
+
+  gap: 10px;
+
+  background: #ffffff;
+
+  transition: 0.25s ease;
+}
+
+.booking-textarea:focus-within {
+  border-color: var(--accent);
+
+  box-shadow:
+    0 0 0 4px rgba(79, 147, 230, 0.1);
+}
+
+.booking-textarea svg {
+  color: #7b8794;
+
+  flex-shrink: 0;
+
+  margin-top: 4px;
+}
+
+.booking-textarea textarea {
+  width: 100%;
+  min-height: 105px;
+
+  resize: vertical;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+.booking-textarea textarea::placeholder {
+  color: #98a2b3;
+}
+
+
+/* =====================================================
+   CONTINUE BUTTON
+===================================================== */
+
+.continue-booking-btn {
+  width: 100%;
+  min-height: 56px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #173a63,
+      #24588e
+    );
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  box-shadow:
+    0 10px 25px rgba(23, 58, 99, 0.2);
+
+  transition: all 0.3s ease;
+}
+
+.continue-booking-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 15px 30px rgba(23, 58, 99, 0.28);
+}
+
+.continue-booking-btn:active {
+  transform: translateY(0);
+}
+
+.continue-booking-btn svg {
+  font-size: 18px;
+}
+/* =====================================================
+   PERFECT BOOKING SUMMARY
+===================================================== */
+
+.booking-right {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+
+  position: sticky;
+  top: 95px;
+
+  overflow: visible;
+}
+
+
+/* MAIN CARD */
+
+.booking-summary {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  background: #1d3858;
+  color: white;
+
+  padding: 28px;
+
+  border-radius: 24px;
+
+  position: relative;
+  overflow: hidden;
+
+  box-shadow: 0 18px 45px rgba(16, 38, 65, 0.18);
+}
+
+/* BACKGROUND DECORATION */
+
+.booking-summary::before {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  top: -90px;
+  right: -60px;
+
+  pointer-events: none;
+}
+
+
+/* KEEP CONTENT ABOVE DECORATION */
+
+.booking-summary > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.summary-top {
+  width: 100%;
+
+  display: flex !important;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-bottom: 28px;
+}
+
+
+.summary-top span {
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+
+  color: #a9c7e8;
+
+  white-space: nowrap;
+}
+
+
+.summary-check {
+  width: 40px;
+
+  height: 40px;
+
+  min-width: 40px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: rgba(71, 126, 190, 0.3);
+
+  border: 1px solid rgba(130, 180, 240, 0.4);
+
+  color: #91c4ff;
+}
+
+
+/* =====================================================
+   DESTINATION TITLE
+===================================================== */
+
+.booking-summary h2 {
+  display: block !important;
+
+  width: 100%;
+
+  margin: 0 0 8px !important;
+
+  padding: 0 !important;
+
+  font-size: 30px;
+
+  line-height: 1.2;
+
+  color: #ffffff;
+
+  font-weight: 700;
+
+  text-align: left;
+
+  position: relative;
+
+  clear: both;
+}
+
+
+.summary-package-name {
+  display: block;
+
+  margin: 0 0 15px;
+
+  color: #c0cee0;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =====================================================
+   LOCATION
+===================================================== */
+
+.summary-location {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  gap: 8px;
+
+  margin: 0 0 22px;
+
+  color: #9fb5cf;
+
+  font-size: 13px;
+
+  text-align: left;
+}
+
+
+.summary-location svg {
+  flex-shrink: 0;
+
+  color: #8ebcf2;
+}
+
+
+/* =====================================================
+   DIVIDER
+===================================================== */
+
+.summary-line {
+  display: block;
+
+  width: 100%;
+
+  height: 1px;
+
+  margin: 20px 0;
+
+  padding: 0;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  border: none;
+}
+
+
+/* =====================================================
+   PRICE DETAILS
+===================================================== */
+
+.price-row {
+  width: 100%;
+
+  display: flex !important;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 7px 0;
+
+  margin: 0;
+
+  background: transparent;
+}
+
+
+.price-row span {
+  display: block;
+
+  color: #aebfd3;
+
+  font-size: 13px;
+
+  text-align: left;
+}
+
+
+.price-row strong {
+  display: block;
+
+  margin-left: auto;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  text-align: right;
+
+  white-space: nowrap;
+}
+
+
+/* =====================================================
+   TOTAL AMOUNT
+===================================================== */
+
+.total-row {
+  width: 100%;
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  justify-content: flex-start;
+
+  gap: 10px;
+
+  margin: 0;
+}
+
+
+.total-row span {
+  display: block;
+
+  color: #c6d1df;
+
+  font-size: 15px;
+
+  font-weight: 600;
+}
+
+
+.total-row strong {
+  display: block;
+
+  color: #9ecaff;
+
+  font-size: 38px;
+
+  font-weight: 700;
+
+  line-height: 1.1;
+
+  white-space: nowrap;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* =====================================================
+   BENEFITS
+===================================================== */
+
+.summary-benefits {
+  width: 100%;
+
+  display: flex !important;
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin-top: 24px;
+
+  box-sizing: border-box;
+}
+
+
+.summary-benefits p {
+  width: 100%;
+
+  display: flex !important;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin: 0;
+
+  color: #c4d2e2;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+
+  white-space: normal;
+
+  overflow-wrap: break-word;
+
+  box-sizing: border-box;
+}
+
+
+.summary-benefits svg {
+  flex-shrink: 0;
+
+  margin-top: 2px;
+
+  color: #72dda9;
+
+  font-size: 14px;
+}
+
+
+/* LAST BENEFIT FULL WIDTH */
+
+.summary-benefits p:last-child {
+  grid-column: 1 / -1;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 950px) {
+
+  .booking-right {
+    position: static;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .booking-summary {
+    padding: 25px 22px;
+
+    border-radius: 20px;
+  }
+
+
+  .booking-summary h2 {
+    font-size: 26px;
+  }
+
+
+  .total-row strong {
+    font-size: 32px;
+  }
+
+
+  .summary-benefits {
+    grid-template-columns: 1fr;
+  }
+
+
+  .summary-benefits p:last-child {
+    grid-column: auto;
+  }
+
+}
+
+
+@media (max-width: 400px) {
+
+  .booking-summary {
+    padding: 22px 18px;
+  }
+
+
+  .summary-top span {
+    font-size: 10px;
+
+    letter-spacing: 1.2px;
+  }
+
+
+  .summary-check {
+    width: 36px;
+
+    height: 36px;
+
+    min-width: 36px;
+  }
+
+
+  .total-row strong {
+    font-size: 28px;
+  }
+
+}
+
+/* =====================================================
+   BOOKING MESSAGE
+===================================================== */
+
+.booking-success-message {
+  padding: 14px 16px;
+
+  margin-bottom: 18px;
+
+  background: #ecfdf3;
+
+  border: 1px solid #abefc6;
+
+  border-radius: 12px;
+
+  color: #067647;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  font-size: 13px;
+}
+
+
+
+
+
+/* =====================================================
+   WISHLIST BUTTON
+===================================================== */
+
+.wishlist-main-btn {
+  width: 100%;
+  min-height: 52px;
+
+  margin-top: 0;
+
+  border: 1px solid #dbe4ef;
+  border-radius: 13px;
+
+  background: #ffffff;
+  color: var(--primary);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  transition: all 0.3s ease;
+}
+.wishlist-main-btn:hover {
+  border-color: #ef476f;
+
+  color: #ef476f;
+
+  background: #fff5f7;
+}
+
+.wishlist-main-btn.saved {
+  border-color: #ffb7c6;
+
+  background: #fff1f4;
+
+  color: #ef476f;
+}
+
+.wishlist-main-btn:disabled {
+  opacity: 0.7;
+
+  cursor: not-allowed;
+}
+
+
+/* =====================================================
+   PROFILE HISTORY BUTTON
+===================================================== */
+
+.profile-history-link {
+  min-height: 54px;
+
+  margin-top: 15px;
+
+  padding: 0 16px;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe6ee;
+
+  border-radius: 13px;
+
+  color: #52606d;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  transition: 0.3s ease;
+}
+
+.profile-history-link:hover {
+  color: var(--primary);
+
+  border-color: var(--accent);
+
+  transform: translateY(-2px);
+}
+
+.profile-history-link svg:last-child {
+  margin-left: auto;
+
+  color: var(--accent);
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.booking-sidebar {
+  position: fixed;
+
+  top: 0;
+  left: -310px;
+
+  width: 295px;
+  height: 100vh;
+
+  background:
+    linear-gradient(
+      180deg,
+      #173a63,
+      #0d233b
+    );
+
+  z-index: 2000;
+
+  padding: 25px;
+
+  transition: left 0.35s ease;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow:
+    20px 0 50px rgba(0, 0, 0, 0.2);
+}
+
+.booking-sidebar.open {
+  left: 0;
+}
+
+
+/* =====================================================
+   SIDEBAR TOP
+===================================================== */
+
+.sidebar-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-brand {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #ffffff;
+}
+
+.sidebar-brand img {
+  width: 42px;
+  height: 42px;
+
+  object-fit: contain;
+}
+
+.sidebar-brand div {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.sidebar-brand strong {
+  font-size: 17px;
+
+  letter-spacing: 0.5px;
+}
+
+.sidebar-brand span {
+  margin-top: 3px;
+
+  color: #8fc2ff;
+
+  font-size: 11px;
+
+  letter-spacing: 1.5px;
+}
+
+.sidebar-close {
+  width: 40px;
+  height: 40px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  font-size: 20px;
+}
+
+
+/* =====================================================
+   SIDEBAR NAV
+===================================================== */
+
+.booking-sidebar-nav {
+  margin-top: 50px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.booking-sidebar-nav a,
+.sidebar-logout {
+  min-height: 50px;
+
+  padding: 0 15px;
+
+  border-radius: 12px;
+
+  color: #cbd9e8;
+
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: 0.25s ease;
+}
+
+.booking-sidebar-nav a:hover {
+  background: rgba(255, 255, 255, 0.1);
+
+  color: #ffffff;
+}
+
+.booking-sidebar-nav a svg,
+.sidebar-logout svg {
+  font-size: 18px;
+}
+
+.sidebar-logout {
+  width: 100%;
+
+  margin-top: auto;
+
+  border: none;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  color: #ffc5cc;
+
+  cursor: pointer;
+
+  text-align: left;
+}
+
+
+/* =====================================================
+   SIDEBAR OVERLAY
+===================================================== */
+
+.booking-sidebar-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(5, 15, 28, 0.65);
+
+  z-index: 1500;
+
+  backdrop-filter: blur(2px);
+}
+
+
+/* =====================================================
+   CONFIRMATION MODAL
+===================================================== */
+
+.confirmation-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(5, 15, 28, 0.7);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  z-index: 3000;
+
+  backdrop-filter: blur(5px);
+}
+
+.confirmation-modal {
+  width: min(520px, 100%);
+
+  max-height: calc(100vh - 40px);
+
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border-radius: 24px;
+
+  padding: 34px;
+
+  position: relative;
+
+  box-shadow:
+    0 30px 90px rgba(0, 0, 0, 0.3);
+
+  animation: modalShow 0.35s ease;
+}
+
+@keyframes modalShow {
+
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+}
+
+
+/* =====================================================
+   MODAL CLOSE
+===================================================== */
+
+.confirmation-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 38px;
+  height: 38px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #f2f5f8;
+
+  color: #667085;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.confirmation-close:hover {
+  background: #ffe8ed;
+
+  color: var(--danger);
+}
+
+
+/* =====================================================
+   MODAL ICON
+===================================================== */
+
+.confirmation-icon {
+  width: 62px;
+  height: 62px;
+
+  border-radius: 18px;
+
+  background: var(--primary-light);
+
+  color: var(--accent);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 29px;
+}
+
+.confirmation-modal h2 {
+  margin: 22px 0 8px;
+
+  color: var(--text);
+
+  font-size: 25px;
+}
+
+.confirmation-text {
+  margin: 0;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   CONFIRMATION DETAILS
+===================================================== */
+
+.confirmation-details {
+  margin-top: 25px;
+
+  padding: 8px 18px;
+
+  background: #f7f9fc;
+
+  border: 1px solid #e8edf3;
+
+  border-radius: 15px;
+}
+
+.confirmation-details > div {
+  padding: 15px 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  border-bottom: 1px solid #e5e9ef;
+
+  font-size: 12px;
+}
+
+.confirmation-details > div:last-child {
+  border-bottom: none;
+}
+
+.confirmation-details span {
+  color: var(--muted);
+
+  flex-shrink: 0;
+}
+
+.confirmation-details strong {
+  color: var(--text);
+
+  text-align: right;
+
+  font-weight: 600;
+}
+
+.confirmation-total {
+  margin: 0 -18px -8px;
+
+  padding: 18px !important;
+
+  background: #eef5ff;
+
+  border-radius: 0 0 15px 15px;
+
+  border-bottom: none !important;
+}
+
+.confirmation-total strong {
+  color: var(--accent);
+
+  font-size: 19px;
+}
+
+
+/* =====================================================
+   MODAL ACTIONS
+===================================================== */
+
+.confirmation-actions {
+  display: flex;
+
+  gap: 13px;
+
+  margin-top: 25px;
+}
+
+.confirmation-actions button {
+  flex: 1;
+
+  min-height: 52px;
+
+  border-radius: 12px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.confirmation-cancel {
+  border: 1px solid #d9e1ea;
+
+  background: #ffffff;
+
+  color: #52606d;
+}
+
+.confirmation-cancel:hover {
+  background: #f5f7fa;
+}
+
+.confirmation-submit {
+  border: none;
+
+  background:
+    linear-gradient(
+      135deg,
+      #173a63,
+      #24588e
+    );
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  box-shadow:
+    0 8px 20px rgba(23, 58, 99, 0.18);
+}
+
+.confirmation-submit:hover {
+  transform: translateY(-2px);
+}
+
+.confirmation-actions button:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+
+/* =====================================================
+   SUCCESS MODAL
+===================================================== */
+
+.success-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(5, 15, 28, 0.72);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  z-index: 4000;
+
+  backdrop-filter: blur(5px);
+}
+
+.success-modal {
+  width: min(500px, 100%);
+
+  max-height: calc(100vh - 40px);
+
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border-radius: 25px;
+
+  padding: 40px 32px;
+
+  text-align: center;
+
+  box-shadow:
+    0 30px 90px rgba(0, 0, 0, 0.3);
+
+  animation: successPopup 0.4s ease;
+}
+
+@keyframes successPopup {
+
+  from {
+    opacity: 0;
+    transform: scale(0.85) translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+
+}
+
+.success-check-circle {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 24px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #22c55e,
+      #16a34a
+    );
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 45px;
+
+  box-shadow:
+    0 15px 30px rgba(34, 197, 94, 0.25);
+
+  animation: checkBounce 0.6s ease;
+}
+
+@keyframes checkBounce {
+
+  0% {
+    transform: scale(0);
+  }
+
+  70% {
+    transform: scale(1.12);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+
+}
+
+.success-modal h2 {
+  margin: 0 0 10px;
+
+  color: var(--text);
+
+  font-size: 28px;
+}
+
+.success-modal > p {
+  margin: 0 0 25px;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   SUCCESS DETAILS
+===================================================== */
+
+.success-booking-details {
+  margin-bottom: 24px;
+
+  padding: 12px 20px;
+
+  background: #f6f9fc;
+
+  border: 1px solid #e7edf3;
+
+  border-radius: 16px;
+
+  text-align: left;
+}
+
+.success-booking-details div {
+  padding: 13px 0;
+
+  display: flex;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  border-bottom: 1px solid #e5eaf0;
+
+  font-size: 12px;
+}
+
+.success-booking-details div:last-child {
+  border-bottom: none;
+}
+
+.success-booking-details span {
+  color: var(--muted);
+}
+
+.success-booking-details strong {
+  color: var(--text);
+
+  text-align: right;
+}
+
+
+/* =====================================================
+   SUCCESS BUTTONS
+===================================================== */
+
+.success-done-btn {
+  width: 100%;
+  min-height: 54px;
+
+  border: none;
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #173a63,
+      #24588e
+    );
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  transition: 0.3s ease;
+}
+
+.success-done-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 25px rgba(23, 58, 99, 0.2);
+}
+
+.success-home-btn {
+  width: 100%;
+
+  min-height: 48px;
+
+  margin-top: 10px;
+
+  border: none;
+
+  background: transparent;
+
+  color: var(--muted);
+
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.success-home-btn:hover {
+  color: var(--primary);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.booking-footer {
+  background:
+    linear-gradient(
+      135deg,
+      #102943,
+      #081b2e
+    );
+
+  color: #ffffff;
+
+  padding: 35px 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 20px;
+}
+
+.booking-footer strong {
+  font-size: 19px;
+}
+
+.booking-footer strong span {
+  color: #8fc2ff;
+
+  font-weight: 400;
+}
+
+.booking-footer p {
+  margin: 5px 0;
+
+  color: #9eb1c5;
+
+  font-size: 12px;
+}
+
+
+/* =====================================================
+   DARK MODE
+===================================================== */
+
+.dark-theme {
+  --background: #101923;
+  --card: #172330;
+  --text: #edf3fa;
+  --muted: #a5b1bf;
+  --border: #293949;
+  --primary-light: #1d3145;
+}
+
+.dark-theme .booking-header {
+  background: rgba(18, 29, 42, 0.97);
+
+  border-color: #293949;
+}
+
+.dark-theme .booking-logo h2 {
+  color: #edf3fa;
+}
+
+.dark-theme .booking-nav-links a {
+  color: #b5c1ce;
+}
+
+.dark-theme .booking-theme-btn,
+.dark-theme .booking-menu-btn {
+  background: #1a2836;
+
+  border-color: #314354;
+
+  color: #dce8f5;
+}
+
+.dark-theme .trip-card,
+.dark-theme .booking-form-card,
+.dark-theme .profile-history-link {
+  background: #172330;
+
+  border-color: #293949;
+}
+
+.dark-theme .trip-info h2,
+.dark-theme .form-heading h2 {
+  color: #edf3fa;
+}
+
+.dark-theme .booking-field label {
+  color: #dce6f0;
+}
+
+.dark-theme .booking-input,
+.dark-theme .booking-textarea {
+  background: #111c27;
+
+  border-color: #334556;
+}
+
+.dark-theme .booking-input input,
+.dark-theme .booking-textarea textarea {
+  color: #edf3fa;
+}
+
+.dark-theme .confirmation-modal,
+.dark-theme .success-modal {
+  background: #172330;
+
+  color: #edf3fa;
+}
+
+.dark-theme .confirmation-modal h2,
+.dark-theme .success-modal h2,
+.dark-theme .confirmation-details strong,
+.dark-theme .success-booking-details strong {
+  color: #edf3fa;
+}
+
+.dark-theme .confirmation-details,
+.dark-theme .success-booking-details {
+  background: #111c27;
+
+  border-color: #2c3d4e;
+}
+
+.dark-theme .confirmation-cancel {
+  background: #1a2836;
+
+  color: #dce6f0;
+
+  border-color: #334556;
+}
+
+.dark-theme .confirmation-total {
+  background: #19304a;
+}
+
+
+/* =====================================================
+   LOADING PAGE
+===================================================== */
+
+.booking-loading-page,
+.booking-error-page {
+  min-height: 100vh;
+
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background: #f5f8fc;
+
+  font-family: "Poppins", sans-serif;
+}
+
+.booking-spinner {
+  width: 52px;
+  height: 52px;
+
+  border: 4px solid #dce8f5;
+  border-top-color: #3576d3;
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+
+  margin-bottom: 18px;
+}
+
+@keyframes spin {
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+.booking-loading-page h2 {
+  margin: 0 0 7px;
+
+  color: #173a63;
+}
+
+.booking-loading-page p {
+  margin: 0;
+
+  color: #667085;
+
+  font-size: 13px;
+}
+
+.booking-error-page svg {
+  font-size: 55px;
+
+  color: #ef476f;
+
+  margin-bottom: 15px;
+}
+
+.booking-error-page h2 {
+  margin: 0 0 8px;
+
+  color: #1d2939;
+}
+
+.booking-error-page p {
+  max-width: 500px;
+
+  color: #667085;
+}
+
+.booking-error-page button {
+  margin-top: 18px;
+
+  min-height: 48px;
+
+  padding: 0 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #173a63;
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-right {
+    position: static;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+  }
+
+  .booking-summary {
+    grid-column: span 2;
+  }
+
+  .wishlist-main-btn,
+  .profile-history-link {
+    margin-top: 0;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL TABLET
+===================================================== */
+
+@media (max-width: 850px) {
+
+  .booking-nav-links {
+    display: none;
+  }
+
+  .booking-menu-btn {
+    display: flex;
+  }
+
+  .booking-navbar {
+    gap: 12px;
+  }
+
+  .booking-header-actions {
+    margin-left: auto;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .booking-header {
+    height: 68px;
+  }
+
+  .booking-navbar {
+    width: 93%;
+  }
+
+  .booking-hero {
+    min-height: 280px;
+
+    padding: 45px 0;
+  }
+
+  .booking-hero h1 {
+    font-size: 36px;
+  }
+
+  .booking-content {
+    padding: 30px 0 55px;
+  }
+
+  .booking-form-card {
+    padding: 22px 18px;
+
+    border-radius: 18px;
+  }
+
+  .booking-form-grid {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+  .trip-card {
+  display: grid;
+  grid-template-columns: 105px minmax(0, 1fr);
+  align-items: start;
+  gap: 13px;
+}
+
+.trip-image img {
+  width: 105px;
+  height: 85px;
+}
+
+.trip-info h2 {
+  font-size: 16px;
+}
+
+.wishlist-main-btn {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-top: 2px;
+}
+  .booking-right {
+    display: flex;
+
+    flex-direction: column;
+  }
+
+  .booking-summary {
+    width: 100%;
+  }
+
+  .confirmation-actions {
+    flex-direction: column;
+  }
+
+  .confirmation-actions button {
+    width: 100%;
+  }
+
+  .booking-footer {
+    flex-direction: column;
+
+    text-align: center;
+
+    justify-content: center;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 500px) {
+
+  .booking-logo img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .booking-logo h2 {
+    font-size: 16px;
+  }
+
+  .booking-logo span {
+    font-size: 9px;
+
+    letter-spacing: 1.3px;
+  }
+
+  .booking-profile-link {
+    width: 42px;
+
+    padding: 0;
+
+    justify-content: center;
+  }
+
+  .booking-profile-link span {
+    display: none;
+  }
+
+  .booking-theme-btn,
+  .booking-menu-btn {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 10px;
+  }
+
+  .booking-header-actions {
+    gap: 7px;
+  }
+
+  .booking-hero {
+    min-height: 250px;
+  }
+
+  .booking-hero h1 {
+    font-size: 31px;
+  }
+
+  .booking-hero p {
+    font-size: 12px;
+
+    line-height: 1.7;
+  }
+
+  .booking-breadcrumb {
+    font-size: 10px;
+
+    padding: 8px 11px;
+  }
+
+  .trip-card {
+    padding: 13px;
+
+    gap: 13px;
+  }
+
+  .trip-image img {
+    width: 85px;
+    height: 75px;
+
+    border-radius: 12px;
+  }
+
+  .trip-info > span {
+    font-size: 8px;
+  }
+
+  .trip-info h2 {
+    font-size: 14px;
+
+    margin-bottom: 8px;
+  }
+
+  .trip-details p {
+    font-size: 10px;
+  }
+
+  .form-heading {
+    margin-bottom: 22px;
+
+    padding-bottom: 20px;
+  }
+
+  .form-icon {
+    width: 43px;
+    height: 43px;
+
+    font-size: 18px;
+  }
+
+  .form-heading h2 {
+    font-size: 17px;
+  }
+
+  .booking-input {
+    height: 50px;
+  }
+
+  .booking-summary {
+    padding: 24px 20px;
+
+    border-radius: 18px;
+  }
+
+  .booking-summary h2 {
+    font-size: 21px;
+  }
+
+  .total-row strong {
+    font-size: 22px;
+  }
+
+  .confirmation-modal {
+    padding: 28px 18px;
+
+    border-radius: 20px;
+  }
+
+  .confirmation-modal h2 {
+    font-size: 21px;
+  }
+
+  .confirmation-details {
+    padding: 7px 14px;
+  }
+
+  .confirmation-details > div {
+    gap: 10px;
+
+    font-size: 11px;
+  }
+
+  .success-modal {
+    padding: 32px 20px;
+
+    border-radius: 20px;
+  }
+
+  .success-check-circle {
+    width: 75px;
+    height: 75px;
+
+    font-size: 37px;
+  }
+
+  .success-modal h2 {
+    font-size: 23px;
+  }
+
+  .success-booking-details div {
+    flex-direction: column;
+
+    gap: 5px;
+  }
+
+  .success-booking-details strong {
+    text-align: left;
+  }
+
+}
+
+
+/* =====================================================
+   EXTRA SMALL DEVICES
+===================================================== */
+
+@media (max-width: 360px) {
+
+  .booking-navbar {
+    width: 95%;
+  }
+
+  .booking-logo h2 {
+    display: none;
+  }
+
+  .booking-hero h1 {
+    font-size: 27px;
+  }
+
+  .booking-form-card {
+    padding: 18px 13px;
+  }
+
+  .booking-summary {
+    padding: 20px 16px;
+  }
+
+  .continue-booking-btn {
+    font-size: 12px;
+  }
+
+}
+
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+.confirmation-modal::-webkit-scrollbar,
+.success-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.confirmation-modal::-webkit-scrollbar-thumb,
+.success-modal::-webkit-scrollbar-thumb {
+  background: #c9d4df;
+
+  border-radius: 10px;
+}
+
+
+/* =====================================================
+   PREMIUM CREAM BACKGROUND
+   INSPIRED BY THE REFERENCE DESIGN
+===================================================== */
+
+.booknow-page {
+  --background: #ffffff;
+  --card: #ffffff;
+  --primary: #16496f;
+  --primary-dark: #103a59;
+  --primary-light: #edf3f6;
+  --accent: #d09a32;
+  --text: #182b3a;
+  --muted: #71808d;
+  --border: #e2e0d9;
+
+  min-height: 100vh;
+
+  background: #ffffff !important;
+
+  color: var(--text);
+}
+
+
+/* MAIN CONTENT */
+
+.booking-content {
+  background: transparent;
+}
+
+
+/* CONTAINER */
+
+.booking-container {
+  position: relative;
+}
+
+
+/* Subtle decorative glow */
+
+.booking-container::before {
+  content: "";
+
+  position: absolute;
+
+  width: 420px;
+  height: 420px;
+
+  top: 40px;
+  right: -180px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  filter: blur(10px);
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+
+/* Keep actual content above decoration */
+
+.booking-layout {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* =====================================================
+   CREAM TRIP CARD
+===================================================== */
+
+.trip-card {
+  background: rgba(255, 255, 255, 0.96);
+
+  border-color: #e4e0d9;
+
+  box-shadow:
+    0 12px 35px rgba(60, 52, 42, 0.07);
+}
+
+.trip-card:hover {
+  box-shadow:
+    0 20px 45px rgba(60, 52, 42, 0.11);
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.booking-form-card {
+  background: rgba(255, 255, 255, 0.97);
+
+  border-color: #e4e0d9;
+
+  box-shadow:
+    0 12px 40px rgba(60, 52, 42, 0.07);
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.booking-input,
+.booking-textarea {
+  background: #fffefa;
+
+  border-color: #ddd9d2;
+}
+
+.booking-input:hover {
+  border-color: #c9c2b8;
+}
+
+.booking-input:focus-within,
+.booking-textarea:focus-within {
+  border-color: #6f9bb5;
+
+  box-shadow:
+    0 0 0 4px rgba(111, 155, 181, 0.10);
+}
+
+
+/* =====================================================
+   FORM ICON
+===================================================== */
+
+.form-icon {
+  background: #f1f4f3;
+
+  color: #d09a32;
+}
+
+
+/* =====================================================
+   BOOKING SUMMARY
+===================================================== */
+
+.booking-summary {
+  background:
+    linear-gradient(
+      145deg,
+      #183f60,
+      #123653
+    );
+
+  box-shadow:
+    0 18px 45px rgba(35, 45, 55, 0.16);
+}
+
+
+/* =====================================================
+   WISHLIST
+===================================================== */
+
+.wishlist-main-btn {
+  background: rgba(255, 255, 255, 0.96);
+
+  border-color: #dedbd5;
+}
+
+
+/* =====================================================
+   PROFILE HISTORY
+===================================================== */
+
+.profile-history-link {
+  background: rgba(255, 255, 255, 0.96);
+
+  border-color: #dedbd5;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.booking-footer {
+  background:
+    linear-gradient(
+      135deg,
+      #173a55,
+      #0d293f
+    );
+}
+
+
+/* =====================================================
+   LOADING / ERROR
+===================================================== */
+
+.booking-loading-page,
+.booking-error-page {
+  background: #ffffff !important;
+}
+/* =====================================================
+   BLUE PREMIUM CARD BORDER & SHADOW
+===================================================== */
+
+/* Traveler Information box */
+.booking-form-card {
+  background: #ffffff;
+
+  border: 1px solid #c9dced;
+
+  box-shadow:
+      0 20px 55px rgba(22, 73, 111, 0.20),
+  0 8px 20px rgba(22, 73, 111, 0.12);
+
+  transition: all 0.3s ease;
+}
+
+.booking-form-card:hover {
+  border-color: #2080ce;
+
+  box-shadow:
+    0 14px 35px rgba(22, 73, 111, 0.12),
+    0 4px 12px rgba(22, 73, 111, 0.06);
+}
+
+
+/* Journey / Trip Information box */
+.trip-card {
+  background: #ffffff;
+
+  border: 1px solid #c9dced;
+
+  box-shadow:
+     0 20px 55px rgba(22, 73, 111, 0.20),
+  0 8px 20px rgba(22, 73, 111, 0.12);
+
+  transition: all 0.3s ease;
+}
+
+.trip-card:hover {
+  border-color: #9fc1dc;
+
+  box-shadow:
+    0 14px 35px rgba(22, 73, 111, 0.12),
+    0 4px 12px rgba(22, 73, 111, 0.06);
+}
